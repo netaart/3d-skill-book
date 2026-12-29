@@ -1,21 +1,21 @@
-[← Home](../README.md) · [中文](../README.zh-CN.md)
+[← Home](../README.md)
 
-# 写实与光影 · Lighting (27)
+# Lighting (27)
 
-[雨夜森林惊悚](#alanwake) · [冷灰单光源剪影](#inside) · [多层发光环境](#lumen) · [粒子磷光点阵](#lab-phosphor) · [霓虹流行乐](#sayonara) · [荧光粒子](#glow) · [体积光](#lab-godray) · [归墟灯门](#works-canyon) · [萤灯深林](#house-fungi) · [白模产品图](#works-switch) · [东方神话写实](#wukong) · [极光峡湾](#polar-fjord) · [梦核泳池](#lab-dreamcore) · [随身记录仪](#lab-bodycam) · [月夜](#night) · [异星生物光滑](#cocoon) · [浮鳞夜航](#house-pearl) · [全息闪卡](#works-holo) · [风与草的写意写实](#ghost) · [单色霓虹灵魂](#hauntii) · [金秋](#autumn) · [低饱和戏剧光影](#drama) · [蓝调夜城](#works-bluehour) · [科幻荒原写实](#ds2) · [海风丘暮色](#works-railway) · [夜光涂鸦精灵](#concretegenie) · [魔幻现实舞台](#award-kentucky)
+[Rainy Forest Thriller](#alanwake) · [Cool Gray Silhouettes](#inside) · [Layered Glow](#lumen) · [Phosphor Dots](#lab-phosphor) · [Neon Pop](#sayonara) · [Glowing Particles](#glow) · [Volumetric Light](#lab-godray) · [Gate of Lights](#works-canyon) · [Firefly Forest](#house-fungi) · [White Model](#works-switch) · [Eastern Mythology](#wukong) · [Aurora Fjord](#polar-fjord) · [Dream Pool](#lab-dreamcore) · [Body Camera](#lab-bodycam) · [Moonlit Night](#night) · [Alien Gloss](#cocoon) · [Night Voyage](#house-pearl) · [Holographic Foil](#works-holo) · [Wind in the Grass](#ghost) · [Neon Souls](#hauntii) · [Golden Autumn](#autumn) · [Muted Drama](#drama) · [Blue City Nights](#works-bluehour) · [Sci-Fi Wasteland](#ds2) · [Seaside Hill at Dusk](#works-railway) · [Glow Graffiti](#concretegenie) · [Magical Realism](#award-kentucky)
 
 <a name="alanwake"></a>
 
-## 雨夜森林惊悚
+## Rainy Forest Thriller
 
-[![雨夜森林惊悚](../images/alanwake.jpg)](https://neta.art/app/3d-skill-book?model=alanwake)
+[![Rainy Forest Thriller](../images/alanwake.jpg)](https://neta.art/app/3d-skill-book?lang=en&model=alanwake)
 
-[View in 3D · 旋转查看](https://neta.art/app/3d-skill-book?model=alanwake) · 诡异 / 压抑 / 暗调 / 夜景
+[View in 3D](https://neta.art/app/3d-skill-book?lang=en&model=alanwake) · 诡异 / 压抑 / 暗调 / 夜景
 
-Inspiration · 灵感来源：《心灵杀手 2》
+Inspiration：《心灵杀手 2》
 
 <details>
-<summary>Copy prompt · 展开后点击代码块右上角复制</summary>
+<summary>Copy prompt (Chinese)</summary>
 
 ```text
 请交付一个可直接运行的 HTML，用 Three.js 实现可自由环视的「雨夜森林惊悚」。固定库版本，程序生成几何与材质，不依赖本地素材。若附参考图，只用它校对构图与光色，不能把图片当作岛屿或背景贴片。
@@ -42,16 +42,16 @@ Y 轴向上，海面 y=0。沿角度 t 取岛岸半径 r=5.3+0.23sin(3t+0.24)+0.
 
 <a name="inside"></a>
 
-## 冷灰单光源剪影
+## Cool Gray Silhouettes
 
-[![冷灰单光源剪影](../images/inside.jpg)](https://neta.art/app/3d-skill-book?model=inside)
+[![Cool Gray Silhouettes](../images/inside.jpg)](https://neta.art/app/3d-skill-book?lang=en&model=inside)
 
-[View in 3D · 旋转查看](https://neta.art/app/3d-skill-book?model=inside) · 压抑 / 神秘 / 单色 / 限色 / 阴雨雾
+[View in 3D](https://neta.art/app/3d-skill-book?lang=en&model=inside) · 压抑 / 神秘 / 单色 / 限色 / 阴雨雾
 
-Inspiration · 灵感来源：《Inside》
+Inspiration：《Inside》
 
 <details>
-<summary>Copy prompt · 展开后点击代码块右上角复制</summary>
+<summary>Copy prompt (Chinese)</summary>
 
 ```text
 请交付一个可直接运行的 HTML，用 Three.js 实现可自由环视的「冷灰单光源剪影」。固定库版本，程序生成几何与材质，不依赖本地素材。若附参考图，只用它校对构图与光色，不能把图片当作岛屿或背景贴片。
@@ -78,16 +78,16 @@ Y 轴向上，海面 y=0。沿角度 t 取岛岸半径 r=5.3+0.23sin(3t+0.24)+0.
 
 <a name="lumen"></a>
 
-## 多层发光环境
+## Layered Glow
 
-[![多层发光环境](../images/lumen.jpg)](https://neta.art/app/3d-skill-book?model=lumen)
+[![Layered Glow](../images/lumen.jpg)](https://neta.art/app/3d-skill-book?lang=en&model=lumen)
 
-[View in 3D · 旋转查看](https://neta.art/app/3d-skill-book?model=lumen) · 温暖 / 梦幻 / 自然色 / 黄昏暖光
+[View in 3D](https://neta.art/app/3d-skill-book?lang=en&model=lumen) · 温暖 / 梦幻 / 自然色 / 黄昏暖光
 
-Inspiration · 灵感来源：《奥日与黑暗森林》《奥日与萤火意志》
+Inspiration：《奥日与黑暗森林》《奥日与萤火意志》
 
 <details>
-<summary>Copy prompt · 展开后点击代码块右上角复制</summary>
+<summary>Copy prompt (Chinese)</summary>
 
 ```text
 请交付一个可直接运行的 HTML，用 Three.js 实现可自由环视的「多层发光环境」。固定库版本，程序生成几何与材质，不依赖本地素材。若附参考图，只用它校对构图与光色，不能把图片当作岛屿或背景贴片。
@@ -114,16 +114,16 @@ Y 轴向上，海面 y=0。沿角度 t 取岛岸半径 r=5.3+0.23sin(3t+0.24)+0.
 
 <a name="lab-phosphor"></a>
 
-## 粒子磷光点阵
+## Phosphor Dots
 
-[![粒子磷光点阵](../images/lab-phosphor.jpg)](https://neta.art/app/3d-skill-book?model=lab-phosphor)
+[![Phosphor Dots](../images/lab-phosphor.jpg)](https://neta.art/app/3d-skill-book?lang=en&model=lab-phosphor)
 
-[View in 3D · 旋转查看](https://neta.art/app/3d-skill-book?model=lab-phosphor) · 神秘 / 梦幻 / 单色 / 限色 / 夜景
+[View in 3D](https://neta.art/app/3d-skill-book?lang=en&model=lab-phosphor) · 神秘 / 梦幻 / 单色 / 限色 / 夜景
 
-Inspiration · 灵感来源：小丫小二郎《Winter Phosphor · 冬夜磷光》 · 小丫小二郎
+Inspiration：小丫小二郎《Winter Phosphor · 冬夜磷光》 · 小丫小二郎
 
 <details>
-<summary>Copy prompt · 展开后点击代码块右上角复制</summary>
+<summary>Copy prompt (Chinese)</summary>
 
 ```text
 请交付一个可直接运行的 HTML，用 Three.js 实现可自由环视的「粒子磷光点阵」。固定库版本，程序生成几何与材质，不依赖本地素材。若附参考图，只用它校对构图与光色，不能把图片当作岛屿或背景贴片。
@@ -150,16 +150,16 @@ Y 轴向上，海面 y=0。沿角度 t 取岛岸半径 r=5.3+0.23sin(3t+0.24)+0.
 
 <a name="sayonara"></a>
 
-## 霓虹流行乐
+## Neon Pop
 
-[![霓虹流行乐](../images/sayonara.jpg)](https://neta.art/app/3d-skill-book?model=sayonara)
+[![Neon Pop](../images/sayonara.jpg)](https://neta.art/app/3d-skill-book?lang=en&model=sayonara)
 
-[View in 3D · 旋转查看](https://neta.art/app/3d-skill-book?model=sayonara) · 热烈 / 梦幻 / 高饱和 / 夜景
+[View in 3D](https://neta.art/app/3d-skill-book?lang=en&model=sayonara) · 热烈 / 梦幻 / 高饱和 / 夜景
 
-Inspiration · 灵感来源：《Sayonara Wild Hearts》
+Inspiration：《Sayonara Wild Hearts》
 
 <details>
-<summary>Copy prompt · 展开后点击代码块右上角复制</summary>
+<summary>Copy prompt (Chinese)</summary>
 
 ```text
 请交付一个可直接运行的 HTML，用 Three.js 实现可自由环视的「霓虹流行乐」。固定库版本，程序生成几何与材质，不依赖本地素材。若附参考图，只用它校对构图与光色，不能把图片当作岛屿或背景贴片。
@@ -186,16 +186,16 @@ Y 轴向上，海面 y=0。沿角度 t 取岛岸半径 r=5.3+0.23sin(3t+0.24)+0.
 
 <a name="glow"></a>
 
-## 荧光粒子
+## Glowing Particles
 
-[![荧光粒子](../images/glow.jpg)](https://neta.art/app/3d-skill-book?model=glow)
+[![Glowing Particles](../images/glow.jpg)](https://neta.art/app/3d-skill-book?lang=en&model=glow)
 
-[View in 3D · 旋转查看](https://neta.art/app/3d-skill-book?model=glow) · 梦幻 / 神秘 / 暗调 / 夜景
+[View in 3D](https://neta.art/app/3d-skill-book?lang=en&model=glow) · 梦幻 / 神秘 / 暗调 / 夜景
 
-Inspiration · 灵感来源：自制 · 3D 风格库
+Inspiration：自制 · 3D 风格库
 
 <details>
-<summary>Copy prompt · 展开后点击代码块右上角复制</summary>
+<summary>Copy prompt (Chinese)</summary>
 
 ```text
 请交付一个可直接运行的 HTML，用 Three.js 实现可自由环视的「荧光粒子」。固定库版本，程序生成几何与材质，不依赖本地素材。若附参考图，只用它校对构图与光色，不能把图片当作岛屿或背景贴片。
@@ -222,16 +222,16 @@ Y 轴向上，海面 y=0。沿角度 t 取岛岸半径 r=5.3+0.23sin(3t+0.24)+0.
 
 <a name="lab-godray"></a>
 
-## 体积光
+## Volumetric Light
 
-[![体积光](../images/lab-godray.jpg)](https://neta.art/app/3d-skill-book?model=lab-godray)
+[![Volumetric Light](../images/lab-godray.jpg)](https://neta.art/app/3d-skill-book?lang=en&model=lab-godray)
 
-[View in 3D · 旋转查看](https://neta.art/app/3d-skill-book?model=lab-godray) · 宁静 / 神秘 / 低饱和 / 黄昏暖光
+[View in 3D](https://neta.art/app/3d-skill-book?lang=en&model=lab-godray) · 宁静 / 神秘 / 低饱和 / 黄昏暖光
 
-Inspiration · 灵感来源：安诺涅《观察单间 207 · 风格化渲染小样》 · 安诺涅
+Inspiration：安诺涅《观察单间 207 · 风格化渲染小样》 · 安诺涅
 
 <details>
-<summary>Copy prompt · 展开后点击代码块右上角复制</summary>
+<summary>Copy prompt (Chinese)</summary>
 
 ```text
 请交付一个可直接运行的 HTML，用 Three.js 实现可自由环视的「体积光」。固定库版本，程序生成几何与材质，不依赖本地素材。若附参考图，只用它校对构图与光色，不能把图片当作岛屿或背景贴片。
@@ -258,16 +258,16 @@ Y 轴向上，海面 y=0。沿角度 t 取岛岸半径 r=5.3+0.23sin(3t+0.24)+0.
 
 <a name="works-canyon"></a>
 
-## 归墟灯门
+## Gate of Lights
 
-[![归墟灯门](../images/works-canyon.jpg)](https://neta.art/app/3d-skill-book?model=works-canyon)
+[![Gate of Lights](../images/works-canyon.jpg)](https://neta.art/app/3d-skill-book?lang=en&model=works-canyon)
 
-[View in 3D · 旋转查看](https://neta.art/app/3d-skill-book?model=works-canyon) · 庄重 / 清冷 / 低饱和 / 阴雨雾
+[View in 3D](https://neta.art/app/3d-skill-book?lang=en&model=works-canyon) · 庄重 / 清冷 / 低饱和 / 阴雨雾
 
-Inspiration · 灵感来源：jiyuan《星铃屿》 · 归墟灯门
+Inspiration：jiyuan《星铃屿》 · 归墟灯门
 
 <details>
-<summary>Copy prompt · 展开后点击代码块右上角复制</summary>
+<summary>Copy prompt (Chinese)</summary>
 
 ```text
 用 Three.js 交付可直接打开、可环视的三维场景「归墟灯门」。采用写实与光影，以雪中石门 · 冷灰逆光为辨识点。不把参考图贴成背景，也不把模型压成平面。
@@ -289,16 +289,16 @@ Inspiration · 灵感来源：jiyuan《星铃屿》 · 归墟灯门
 
 <a name="house-fungi"></a>
 
-## 萤灯深林
+## Firefly Forest
 
-[![萤灯深林](../images/house-fungi.jpg)](https://neta.art/app/3d-skill-book?model=house-fungi)
+[![Firefly Forest](../images/house-fungi.jpg)](https://neta.art/app/3d-skill-book?lang=en&model=house-fungi)
 
-[View in 3D · 旋转查看](https://neta.art/app/3d-skill-book?model=house-fungi) · 神秘 / 梦幻 / 暗调 / 夜景
+[View in 3D](https://neta.art/app/3d-skill-book?lang=en&model=house-fungi) · 神秘 / 梦幻 / 暗调 / 夜景
 
-Inspiration · 灵感来源：jiyuan《星铃屿》 · 萤灯深林
+Inspiration：jiyuan《星铃屿》 · 萤灯深林
 
 <details>
-<summary>Copy prompt · 展开后点击代码块右上角复制</summary>
+<summary>Copy prompt (Chinese)</summary>
 
 ```text
 用 Three.js 交付可直接打开、可环视的三维场景「萤灯深林」。采用写实与光影，以林间萤灯 · 蓝夜倒影为辨识点。不把参考图贴成背景，也不把模型压成平面。
@@ -320,16 +320,16 @@ Inspiration · 灵感来源：jiyuan《星铃屿》 · 萤灯深林
 
 <a name="works-switch"></a>
 
-## 白模产品图
+## White Model
 
-[![白模产品图](../images/works-switch.jpg)](https://neta.art/app/3d-skill-book?model=works-switch)
+[![White Model](../images/works-switch.jpg)](https://neta.art/app/3d-skill-book?lang=en&model=works-switch)
 
-[View in 3D · 旋转查看](https://neta.art/app/3d-skill-book?model=works-switch) · 清冷 / 宁静 / 单色 / 限色 / 日光
+[View in 3D](https://neta.art/app/3d-skill-book?lang=en&model=works-switch) · 清冷 / 宁静 / 单色 / 限色 / 日光
 
-Inspiration · 灵感来源：《Nintendo Switch · 三代解剖》
+Inspiration：《Nintendo Switch · 三代解剖》
 
 <details>
-<summary>Copy prompt · 展开后点击代码块右上角复制</summary>
+<summary>Copy prompt (Chinese)</summary>
 
 ```text
 请交付一个可直接运行的 HTML，用 Three.js 实现可自由环视的「白模产品图」。固定库版本，程序生成几何与材质，不依赖本地素材。若附参考图，只用它校对构图与光色，不能把图片当作岛屿或背景贴片。
@@ -356,16 +356,16 @@ Y 轴向上，海面 y=0。沿角度 t 取岛岸半径 r=5.3+0.23sin(3t+0.24)+0.
 
 <a name="wukong"></a>
 
-## 东方神话写实
+## Eastern Mythology
 
-[![东方神话写实](../images/wukong.jpg)](https://neta.art/app/3d-skill-book?model=wukong)
+[![Eastern Mythology](../images/wukong.jpg)](https://neta.art/app/3d-skill-book?lang=en&model=wukong)
 
-[View in 3D · 旋转查看](https://neta.art/app/3d-skill-book?model=wukong) · 庄重 / 神秘 / 低饱和 / 阴雨雾
+[View in 3D](https://neta.art/app/3d-skill-book?lang=en&model=wukong) · 庄重 / 神秘 / 低饱和 / 阴雨雾
 
-Inspiration · 灵感来源：《黑神话：悟空》
+Inspiration：《黑神话：悟空》
 
 <details>
-<summary>Copy prompt · 展开后点击代码块右上角复制</summary>
+<summary>Copy prompt (Chinese)</summary>
 
 ```text
 请交付一个可直接运行的 HTML，用 Three.js 实现可自由环视的「东方神话写实」。固定库版本，程序生成几何与材质，不依赖本地素材。若附参考图，只用它校对构图与光色，不能把图片当作岛屿或背景贴片。
@@ -392,16 +392,16 @@ Y 轴向上，海面 y=0。沿角度 t 取岛岸半径 r=5.3+0.23sin(3t+0.24)+0.
 
 <a name="polar-fjord"></a>
 
-## 极光峡湾
+## Aurora Fjord
 
-[![极光峡湾](../images/polar-fjord.jpg)](https://neta.art/app/3d-skill-book?model=polar-fjord)
+[![Aurora Fjord](../images/polar-fjord.jpg)](https://neta.art/app/3d-skill-book?lang=en&model=polar-fjord)
 
-[View in 3D · 旋转查看](https://neta.art/app/3d-skill-book?model=polar-fjord) · 清冷 / 梦幻 / 暗调 / 夜景
+[View in 3D](https://neta.art/app/3d-skill-book?lang=en&model=polar-fjord) · 清冷 / 梦幻 / 暗调 / 夜景
 
-Inspiration · 灵感来源：自制 · 星铃屿
+Inspiration：自制 · 星铃屿
 
 <details>
-<summary>Copy prompt · 展开后点击代码块右上角复制</summary>
+<summary>Copy prompt (Chinese)</summary>
 
 ```text
 请交付一个可直接运行的 HTML，用 Three.js 实现可自由环视的「极光峡湾」。固定库版本，程序生成几何与材质，不依赖本地素材。若附参考图，只用它校对构图与光色，不能把图片当作岛屿或背景贴片。
@@ -428,16 +428,16 @@ Y 轴向上，海面 y=0。沿角度 t 取岛岸半径 r=5.3+0.23sin(3t+0.24)+0.
 
 <a name="lab-dreamcore"></a>
 
-## 梦核泳池
+## Dream Pool
 
-[![梦核泳池](../images/lab-dreamcore.jpg)](https://neta.art/app/3d-skill-book?model=lab-dreamcore)
+[![Dream Pool](../images/lab-dreamcore.jpg)](https://neta.art/app/3d-skill-book?lang=en&model=lab-dreamcore)
 
-[View in 3D · 旋转查看](https://neta.art/app/3d-skill-book?model=lab-dreamcore) · 梦幻 / 诡异 / 明亮粉彩 / 日光
+[View in 3D](https://neta.art/app/3d-skill-book?lang=en&model=lab-dreamcore) · 梦幻 / 诡异 / 明亮粉彩 / 日光
 
-Inspiration · 灵感来源：Sira《同一场梦》 等 4 件 · Sira · 霜糖
+Inspiration：Sira《同一场梦》 等 4 件 · Sira · 霜糖
 
 <details>
-<summary>Copy prompt · 展开后点击代码块右上角复制</summary>
+<summary>Copy prompt (Chinese)</summary>
 
 ```text
 请交付一个可直接运行的 HTML，用 Three.js 实现可自由环视的「梦核泳池」。固定库版本，程序生成几何与材质，不依赖本地素材。若附参考图，只用它校对构图与光色，不能把图片当作岛屿或背景贴片。
@@ -464,16 +464,16 @@ Y 轴向上，海面 y=0。沿角度 t 取岛岸半径 r=5.3+0.23sin(3t+0.24)+0.
 
 <a name="lab-bodycam"></a>
 
-## 随身记录仪
+## Body Camera
 
-[![随身记录仪](../images/lab-bodycam.jpg)](https://neta.art/app/3d-skill-book?model=lab-bodycam)
+[![Body Camera](../images/lab-bodycam.jpg)](https://neta.art/app/3d-skill-book?lang=en&model=lab-bodycam)
 
-[View in 3D · 旋转查看](https://neta.art/app/3d-skill-book?model=lab-bodycam) · 压抑 / 诡异 / 低饱和 / 阴雨雾
+[View in 3D](https://neta.art/app/3d-skill-book?lang=en&model=lab-bodycam) · 压抑 / 诡异 / 低饱和 / 阴雨雾
 
-Inspiration · 灵感来源：《Unrecord》
+Inspiration：《Unrecord》
 
 <details>
-<summary>Copy prompt · 展开后点击代码块右上角复制</summary>
+<summary>Copy prompt (Chinese)</summary>
 
 ```text
 请交付一个可直接运行的 HTML，用 Three.js 实现可自由环视的「随身记录仪」。固定库版本，程序生成几何与材质，不依赖本地素材。若附参考图，只用它校对构图与光色，不能把图片当作岛屿或背景贴片。
@@ -500,16 +500,16 @@ Y 轴向上，海面 y=0。沿角度 t 取岛岸半径 r=5.3+0.23sin(3t+0.24)+0.
 
 <a name="night"></a>
 
-## 月夜
+## Moonlit Night
 
-[![月夜](../images/night.jpg)](https://neta.art/app/3d-skill-book?model=night)
+[![Moonlit Night](../images/night.jpg)](https://neta.art/app/3d-skill-book?lang=en&model=night)
 
-[View in 3D · 旋转查看](https://neta.art/app/3d-skill-book?model=night) · 宁静 / 神秘 / 暗调 / 夜景
+[View in 3D](https://neta.art/app/3d-skill-book?lang=en&model=night) · 宁静 / 神秘 / 暗调 / 夜景
 
-Inspiration · 灵感来源：自制 · 星铃屿
+Inspiration：自制 · 星铃屿
 
 <details>
-<summary>Copy prompt · 展开后点击代码块右上角复制</summary>
+<summary>Copy prompt (Chinese)</summary>
 
 ```text
 请交付一个可直接运行的 HTML，用 Three.js 实现可自由环视的「月夜」。固定库版本，程序生成几何与材质，不依赖本地素材。若附参考图，只用它校对构图与光色，不能把图片当作岛屿或背景贴片。
@@ -536,16 +536,16 @@ Y 轴向上，海面 y=0。沿角度 t 取岛岸半径 r=5.3+0.23sin(3t+0.24)+0.
 
 <a name="cocoon"></a>
 
-## 异星生物光滑
+## Alien Gloss
 
-[![异星生物光滑](../images/cocoon.jpg)](https://neta.art/app/3d-skill-book?model=cocoon)
+[![Alien Gloss](../images/cocoon.jpg)](https://neta.art/app/3d-skill-book?lang=en&model=cocoon)
 
-[View in 3D · 旋转查看](https://neta.art/app/3d-skill-book?model=cocoon) · 梦幻 / 神秘 / 高饱和 / 黄昏暖光
+[View in 3D](https://neta.art/app/3d-skill-book?lang=en&model=cocoon) · 梦幻 / 神秘 / 高饱和 / 黄昏暖光
 
-Inspiration · 灵感来源：《Cocoon》
+Inspiration：《Cocoon》
 
 <details>
-<summary>Copy prompt · 展开后点击代码块右上角复制</summary>
+<summary>Copy prompt (Chinese)</summary>
 
 ```text
 请交付一个可直接运行的 HTML，用 Three.js 实现可自由环视的「异星生物光滑」。固定库版本，程序生成几何与材质，不依赖本地素材。若附参考图，只用它校对构图与光色，不能把图片当作岛屿或背景贴片。
@@ -572,16 +572,16 @@ Y 轴向上，海面 y=0。沿角度 t 取岛岸半径 r=5.3+0.23sin(3t+0.24)+0.
 
 <a name="house-pearl"></a>
 
-## 浮鳞夜航
+## Night Voyage
 
-[![浮鳞夜航](../images/house-pearl.jpg)](https://neta.art/app/3d-skill-book?model=house-pearl)
+[![Night Voyage](../images/house-pearl.jpg)](https://neta.art/app/3d-skill-book?lang=en&model=house-pearl)
 
-[View in 3D · 旋转查看](https://neta.art/app/3d-skill-book?model=house-pearl) · 宁静 / 梦幻 / 暗调 / 夜景
+[View in 3D](https://neta.art/app/3d-skill-book?lang=en&model=house-pearl) · 宁静 / 梦幻 / 暗调 / 夜景
 
-Inspiration · 灵感来源：jiyuan《星铃屿》 · 浮鳞夜航
+Inspiration：jiyuan《星铃屿》 · 浮鳞夜航
 
 <details>
-<summary>Copy prompt · 展开后点击代码块右上角复制</summary>
+<summary>Copy prompt (Chinese)</summary>
 
 ```text
 用 Three.js 交付可直接打开、可环视的三维场景「浮鳞夜航」。采用写实与光影，以星海浮鱼 · 珠光灯塔为辨识点。不把参考图贴成背景，也不把模型压成平面。
@@ -603,16 +603,16 @@ Inspiration · 灵感来源：jiyuan《星铃屿》 · 浮鳞夜航
 
 <a name="works-holo"></a>
 
-## 全息闪卡
+## Holographic Foil
 
-[![全息闪卡](../images/works-holo.jpg)](https://neta.art/app/3d-skill-book?model=works-holo)
+[![Holographic Foil](../images/works-holo.jpg)](https://neta.art/app/3d-skill-book?lang=en&model=works-holo)
 
-[View in 3D · 旋转查看](https://neta.art/app/3d-skill-book?model=works-holo) · 热烈 / 梦幻 / 高饱和 / 日光
+[View in 3D](https://neta.art/app/3d-skill-book?lang=en&model=works-holo) · 热烈 / 梦幻 / 高饱和 / 日光
 
-Inspiration · 灵感来源：《电锯人全息闪卡》
+Inspiration：《电锯人全息闪卡》
 
 <details>
-<summary>Copy prompt · 展开后点击代码块右上角复制</summary>
+<summary>Copy prompt (Chinese)</summary>
 
 ```text
 请交付一个可直接运行的 HTML，用 Three.js 实现可自由环视的「全息闪卡」。固定库版本，程序生成几何与材质，不依赖本地素材。若附参考图，只用它校对构图与光色，不能把图片当作岛屿或背景贴片。
@@ -639,16 +639,16 @@ Y 轴向上，海面 y=0。沿角度 t 取岛岸半径 r=5.3+0.23sin(3t+0.24)+0.
 
 <a name="ghost"></a>
 
-## 风与草的写意写实
+## Wind in the Grass
 
-[![风与草的写意写实](../images/ghost.jpg)](https://neta.art/app/3d-skill-book?model=ghost)
+[![Wind in the Grass](../images/ghost.jpg)](https://neta.art/app/3d-skill-book?lang=en&model=ghost)
 
-[View in 3D · 旋转查看](https://neta.art/app/3d-skill-book?model=ghost) · 庄重 / 热烈 / 高饱和 / 黄昏暖光
+[View in 3D](https://neta.art/app/3d-skill-book?lang=en&model=ghost) · 庄重 / 热烈 / 高饱和 / 黄昏暖光
 
-Inspiration · 灵感来源：《对马岛之魂》
+Inspiration：《对马岛之魂》
 
 <details>
-<summary>Copy prompt · 展开后点击代码块右上角复制</summary>
+<summary>Copy prompt (Chinese)</summary>
 
 ```text
 请交付一个可直接运行的 HTML，用 Three.js 实现可自由环视的「风与草的写意写实」。固定库版本，程序生成几何与材质，不依赖本地素材。若附参考图，只用它校对构图与光色，不能把图片当作岛屿或背景贴片。
@@ -675,16 +675,16 @@ Y 轴向上，海面 y=0。沿角度 t 取岛岸半径 r=5.3+0.23sin(3t+0.24)+0.
 
 <a name="hauntii"></a>
 
-## 单色霓虹灵魂
+## Neon Souls
 
-[![单色霓虹灵魂](../images/hauntii.jpg)](https://neta.art/app/3d-skill-book?model=hauntii)
+[![Neon Souls](../images/hauntii.jpg)](https://neta.art/app/3d-skill-book?lang=en&model=hauntii)
 
-[View in 3D · 旋转查看](https://neta.art/app/3d-skill-book?model=hauntii) · 梦幻 / 神秘 / 单色 / 限色 / 夜景
+[View in 3D](https://neta.art/app/3d-skill-book?lang=en&model=hauntii) · 梦幻 / 神秘 / 单色 / 限色 / 夜景
 
-Inspiration · 灵感来源：《Hauntii》
+Inspiration：《Hauntii》
 
 <details>
-<summary>Copy prompt · 展开后点击代码块右上角复制</summary>
+<summary>Copy prompt (Chinese)</summary>
 
 ```text
 请交付一个可直接运行的 HTML，用 Three.js 实现可自由环视的「单色霓虹灵魂」。固定库版本，程序生成几何与材质，不依赖本地素材。若附参考图，只用它校对构图与光色，不能把图片当作岛屿或背景贴片。
@@ -711,16 +711,16 @@ Y 轴向上，海面 y=0。沿角度 t 取岛岸半径 r=5.3+0.23sin(3t+0.24)+0.
 
 <a name="autumn"></a>
 
-## 金秋
+## Golden Autumn
 
-[![金秋](../images/autumn.jpg)](https://neta.art/app/3d-skill-book?model=autumn)
+[![Golden Autumn](../images/autumn.jpg)](https://neta.art/app/3d-skill-book?lang=en&model=autumn)
 
-[View in 3D · 旋转查看](https://neta.art/app/3d-skill-book?model=autumn) · 温暖 / 怀旧 / 自然色 / 黄昏暖光
+[View in 3D](https://neta.art/app/3d-skill-book?lang=en&model=autumn) · 温暖 / 怀旧 / 自然色 / 黄昏暖光
 
-Inspiration · 灵感来源：自制 · 星铃屿
+Inspiration：自制 · 星铃屿
 
 <details>
-<summary>Copy prompt · 展开后点击代码块右上角复制</summary>
+<summary>Copy prompt (Chinese)</summary>
 
 ```text
 请交付一个可直接运行的 HTML，用 Three.js 实现可自由环视的「金秋」。固定库版本，程序生成几何与材质，不依赖本地素材。若附参考图，只用它校对构图与光色，不能把图片当作岛屿或背景贴片。
@@ -747,16 +747,16 @@ Y 轴向上，海面 y=0。沿角度 t 取岛岸半径 r=5.3+0.23sin(3t+0.24)+0.
 
 <a name="drama"></a>
 
-## 低饱和戏剧光影
+## Muted Drama
 
-[![低饱和戏剧光影](../images/drama.jpg)](https://neta.art/app/3d-skill-book?model=drama)
+[![Muted Drama](../images/drama.jpg)](https://neta.art/app/3d-skill-book?lang=en&model=drama)
 
-[View in 3D · 旋转查看](https://neta.art/app/3d-skill-book?model=drama) · 压抑 / 庄重 / 暗调 / 阴雨雾
+[View in 3D](https://neta.art/app/3d-skill-book?lang=en&model=drama) · 压抑 / 庄重 / 暗调 / 阴雨雾
 
-Inspiration · 灵感来源：《INSIDE》《小小梦魇》
+Inspiration：《INSIDE》《小小梦魇》
 
 <details>
-<summary>Copy prompt · 展开后点击代码块右上角复制</summary>
+<summary>Copy prompt (Chinese)</summary>
 
 ```text
 请交付一个可直接运行的 HTML，用 Three.js 实现可自由环视的「低饱和戏剧光影」。固定库版本，程序生成几何与材质，不依赖本地素材。若附参考图，只用它校对构图与光色，不能把图片当作岛屿或背景贴片。
@@ -783,16 +783,16 @@ Y 轴向上，海面 y=0。沿角度 t 取岛岸半径 r=5.3+0.23sin(3t+0.24)+0.
 
 <a name="works-bluehour"></a>
 
-## 蓝调夜城
+## Blue City Nights
 
-[![蓝调夜城](../images/works-bluehour.jpg)](https://neta.art/app/3d-skill-book?model=works-bluehour)
+[![Blue City Nights](../images/works-bluehour.jpg)](https://neta.art/app/3d-skill-book?lang=en&model=works-bluehour)
 
-[View in 3D · 旋转查看](https://neta.art/app/3d-skill-book?model=works-bluehour) · 宁静 / 神秘 / 暗调 / 夜景
+[View in 3D](https://neta.art/app/3d-skill-book?lang=en&model=works-bluehour) · 宁静 / 神秘 / 暗调 / 夜景
 
-Inspiration · 灵感来源：《月光下的夜城》
+Inspiration：《月光下的夜城》
 
 <details>
-<summary>Copy prompt · 展开后点击代码块右上角复制</summary>
+<summary>Copy prompt (Chinese)</summary>
 
 ```text
 请交付一个可直接运行的 HTML，用 Three.js 实现可自由环视的「蓝调夜城」。固定库版本，程序生成几何与材质，不依赖本地素材。若附参考图，只用它校对构图与光色，不能把图片当作岛屿或背景贴片。
@@ -819,16 +819,16 @@ Y 轴向上，海面 y=0。沿角度 t 取岛岸半径 r=5.3+0.23sin(3t+0.24)+0.
 
 <a name="ds2"></a>
 
-## 科幻荒原写实
+## Sci-Fi Wasteland
 
-[![科幻荒原写实](../images/ds2.jpg)](https://neta.art/app/3d-skill-book?model=ds2)
+[![Sci-Fi Wasteland](../images/ds2.jpg)](https://neta.art/app/3d-skill-book?lang=en&model=ds2)
 
-[View in 3D · 旋转查看](https://neta.art/app/3d-skill-book?model=ds2) · 庄重 / 清冷 / 低饱和 / 阴雨雾
+[View in 3D](https://neta.art/app/3d-skill-book?lang=en&model=ds2) · 庄重 / 清冷 / 低饱和 / 阴雨雾
 
-Inspiration · 灵感来源：《死亡搁浅 2》
+Inspiration：《死亡搁浅 2》
 
 <details>
-<summary>Copy prompt · 展开后点击代码块右上角复制</summary>
+<summary>Copy prompt (Chinese)</summary>
 
 ```text
 请交付一个可直接运行的 HTML，用 Three.js 实现可自由环视的「科幻荒原写实」。固定库版本，程序生成几何与材质，不依赖本地素材。若附参考图，只用它校对构图与光色，不能把图片当作岛屿或背景贴片。
@@ -855,16 +855,16 @@ Y 轴向上，海面 y=0。沿角度 t 取岛岸半径 r=5.3+0.23sin(3t+0.24)+0.
 
 <a name="works-railway"></a>
 
-## 海风丘暮色
+## Seaside Hill at Dusk
 
-[![海风丘暮色](../images/works-railway.jpg)](https://neta.art/app/3d-skill-book?model=works-railway)
+[![Seaside Hill at Dusk](../images/works-railway.jpg)](https://neta.art/app/3d-skill-book?lang=en&model=works-railway)
 
-[View in 3D · 旋转查看](https://neta.art/app/3d-skill-book?model=works-railway) · 怀旧 / 宁静 / 低饱和 / 黄昏暖光
+[View in 3D](https://neta.art/app/3d-skill-book?lang=en&model=works-railway) · 怀旧 / 宁静 / 低饱和 / 黄昏暖光
 
-Inspiration · 灵感来源：《海风丘》
+Inspiration：《海风丘》
 
 <details>
-<summary>Copy prompt · 展开后点击代码块右上角复制</summary>
+<summary>Copy prompt (Chinese)</summary>
 
 ```text
 请交付一个可直接运行的 HTML，用 Three.js 实现可自由环视的「海风丘暮色」。固定库版本，程序生成几何与材质，不依赖本地素材。若附参考图，只用它校对构图与光色，不能把图片当作岛屿或背景贴片。
@@ -891,16 +891,16 @@ Y 轴向上，海面 y=0。沿角度 t 取岛岸半径 r=5.3+0.23sin(3t+0.24)+0.
 
 <a name="concretegenie"></a>
 
-## 夜光涂鸦精灵
+## Glow Graffiti
 
-[![夜光涂鸦精灵](../images/concretegenie.jpg)](https://neta.art/app/3d-skill-book?model=concretegenie)
+[![Glow Graffiti](../images/concretegenie.jpg)](https://neta.art/app/3d-skill-book?lang=en&model=concretegenie)
 
-[View in 3D · 旋转查看](https://neta.art/app/3d-skill-book?model=concretegenie) · 梦幻 / 治愈 / 暗调 / 夜景
+[View in 3D](https://neta.art/app/3d-skill-book?lang=en&model=concretegenie) · 梦幻 / 治愈 / 暗调 / 夜景
 
-Inspiration · 灵感来源：《Concrete Genie》
+Inspiration：《Concrete Genie》
 
 <details>
-<summary>Copy prompt · 展开后点击代码块右上角复制</summary>
+<summary>Copy prompt (Chinese)</summary>
 
 ```text
 请交付一个可直接运行的 HTML，用 Three.js 实现可自由环视的「夜光涂鸦精灵」。固定库版本，程序生成几何与材质，不依赖本地素材。若附参考图，只用它校对构图与光色，不能把图片当作岛屿或背景贴片。
@@ -927,16 +927,16 @@ Y 轴向上，海面 y=0。沿角度 t 取岛岸半径 r=5.3+0.23sin(3t+0.24)+0.
 
 <a name="award-kentucky"></a>
 
-## 魔幻现实舞台
+## Magical Realism
 
-[![魔幻现实舞台](../images/award-kentucky.jpg)](https://neta.art/app/3d-skill-book?model=award-kentucky)
+[![Magical Realism](../images/award-kentucky.jpg)](https://neta.art/app/3d-skill-book?lang=en&model=award-kentucky)
 
-[View in 3D · 旋转查看](https://neta.art/app/3d-skill-book?model=award-kentucky) · 神秘 / 怀旧 / 暗调 / 夜景
+[View in 3D](https://neta.art/app/3d-skill-book?lang=en&model=award-kentucky) · 神秘 / 怀旧 / 暗调 / 夜景
 
-Inspiration · 灵感来源：《Kentucky Route Zero》
+Inspiration：《Kentucky Route Zero》
 
 <details>
-<summary>Copy prompt · 展开后点击代码块右上角复制</summary>
+<summary>Copy prompt (Chinese)</summary>
 
 ```text
 请交付一个可直接运行的 HTML，用 Three.js 实现可自由环视的「魔幻现实舞台」。固定库版本，程序生成几何与材质，不依赖本地素材。若附参考图，只用它校对构图与光色，不能把图片当作岛屿或背景贴片。

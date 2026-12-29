@@ -1,21 +1,21 @@
-[← Home](../README.md) · [中文](../README.zh-CN.md)
+[← Home](../README.md)
 
-# 像素与复古成像 · Retro (9)
+# Retro (9)
 
-[霓虹像素](#neon) · [粗颗粒像素](#coarse) · [像素与三维融合](#hd2d) · [八位机像素](#bit8) · [复古三维](#retro) · [1-bit 抖动版画](#obradinn) · [像素](#pixel) · [霓虹像素海港](#hyperlight) · [掌机四色](#works-gameboy)
+[Neon Pixels](#neon) · [Chunky Pixels](#coarse) · [Pixel Art in 3D](#hd2d) · [8-Bit Pixels](#bit8) · [Retro 3D](#retro) · [1-Bit Dithering](#obradinn) · [Pixel Art](#pixel) · [Neon Pixel Harbor](#hyperlight) · [Four-Color Handheld](#works-gameboy)
 
 <a name="neon"></a>
 
-## 霓虹像素
+## Neon Pixels
 
-[![霓虹像素](../images/neon.jpg)](https://neta.art/app/3d-skill-book?model=neon)
+[![Neon Pixels](../images/neon.jpg)](https://neta.art/app/3d-skill-book?lang=en&model=neon)
 
-[View in 3D · 旋转查看](https://neta.art/app/3d-skill-book?model=neon) · 热烈 / 神秘 / 高饱和 / 夜景
+[View in 3D](https://neta.art/app/3d-skill-book?lang=en&model=neon) · 热烈 / 神秘 / 高饱和 / 夜景
 
-Inspiration · 灵感来源：《Hyper Light Drifter》《Narita Boy》
+Inspiration：《Hyper Light Drifter》《Narita Boy》
 
 <details>
-<summary>Copy prompt · 展开后点击代码块右上角复制</summary>
+<summary>Copy prompt (Chinese)</summary>
 
 ```text
 请交付一个可直接运行的 HTML，用 Three.js 实现可自由环视的「霓虹像素」。固定库版本，程序生成几何与材质，不依赖本地素材。若附参考图，只用它校对构图与光色，不能把图片当作岛屿或背景贴片。
@@ -42,16 +42,16 @@ Y 轴向上，海面 y=0。沿角度 t 取岛岸半径 r=5.3+0.23sin(3t+0.24)+0.
 
 <a name="coarse"></a>
 
-## 粗颗粒像素
+## Chunky Pixels
 
-[![粗颗粒像素](../images/coarse.jpg)](https://neta.art/app/3d-skill-book?model=coarse)
+[![Chunky Pixels](../images/coarse.jpg)](https://neta.art/app/3d-skill-book?lang=en&model=coarse)
 
-[View in 3D · 旋转查看](https://neta.art/app/3d-skill-book?model=coarse) · 怀旧 / 神秘 / 低饱和 / 阴雨雾
+[View in 3D](https://neta.art/app/3d-skill-book?lang=en&model=coarse) · 怀旧 / 神秘 / 低饱和 / 阴雨雾
 
-Inspiration · 灵感来源：《The Last Door》《Undertale》
+Inspiration：《The Last Door》《Undertale》
 
 <details>
-<summary>Copy prompt · 展开后点击代码块右上角复制</summary>
+<summary>Copy prompt (Chinese)</summary>
 
 ```text
 请交付一个可直接运行的 HTML，用 Three.js 实现可自由环视的「粗颗粒像素」。固定库版本，程序生成几何与材质，不依赖本地素材。若附参考图，只用它校对构图与光色，不能把图片当作岛屿或背景贴片。
@@ -78,16 +78,16 @@ Y 轴向上，海面 y=0。沿角度 t 取岛岸半径 r=5.3+0.23sin(3t+0.24)+0.
 
 <a name="hd2d"></a>
 
-## 像素与三维融合
+## Pixel Art in 3D
 
-[![像素与三维融合](../images/hd2d.jpg)](https://neta.art/app/3d-skill-book?model=hd2d)
+[![Pixel Art in 3D](../images/hd2d.jpg)](https://neta.art/app/3d-skill-book?lang=en&model=hd2d)
 
-[View in 3D · 旋转查看](https://neta.art/app/3d-skill-book?model=hd2d) · 怀旧 / 温暖 / 自然色 / 日光
+[View in 3D](https://neta.art/app/3d-skill-book?lang=en&model=hd2d) · 怀旧 / 温暖 / 自然色 / 日光
 
-Inspiration · 灵感来源：《八方旅人 II》《三角战略》
+Inspiration：《八方旅人 II》《三角战略》
 
 <details>
-<summary>Copy prompt · 展开后点击代码块右上角复制</summary>
+<summary>Copy prompt (Chinese)</summary>
 
 ```text
 请交付一个可直接运行的 HTML，用 Three.js 实现可自由环视的「像素与三维融合」。固定库版本，程序生成几何与材质，不依赖本地素材。若附参考图，只用它校对构图与光色，不能把图片当作岛屿或背景贴片。
@@ -114,16 +114,16 @@ Y 轴向上，海面 y=0。沿角度 t 取岛岸半径 r=5.3+0.23sin(3t+0.24)+0.
 
 <a name="bit8"></a>
 
-## 八位机像素
+## 8-Bit Pixels
 
-[![八位机像素](../images/bit8.jpg)](https://neta.art/app/3d-skill-book?model=bit8)
+[![8-Bit Pixels](../images/bit8.jpg)](https://neta.art/app/3d-skill-book?lang=en&model=bit8)
 
-[View in 3D · 旋转查看](https://neta.art/app/3d-skill-book?model=bit8) · 怀旧 / 俏皮 / 高饱和 / 日光
+[View in 3D](https://neta.art/app/3d-skill-book?lang=en&model=bit8) · 怀旧 / 俏皮 / 高饱和 / 日光
 
-Inspiration · 灵感来源：《铲子骑士》《VVVVVV》
+Inspiration：《铲子骑士》《VVVVVV》
 
 <details>
-<summary>Copy prompt · 展开后点击代码块右上角复制</summary>
+<summary>Copy prompt (Chinese)</summary>
 
 ```text
 请交付一个可直接运行的 HTML，用 Three.js 实现可自由环视的「八位机像素」。固定库版本，程序生成几何与材质，不依赖本地素材。若附参考图，只用它校对构图与光色，不能把图片当作岛屿或背景贴片。
@@ -150,16 +150,16 @@ Y 轴向上，海面 y=0。沿角度 t 取岛岸半径 r=5.3+0.23sin(3t+0.24)+0.
 
 <a name="retro"></a>
 
-## 复古三维
+## Retro 3D
 
-[![复古三维](../images/retro.jpg)](https://neta.art/app/3d-skill-book?model=retro)
+[![Retro 3D](../images/retro.jpg)](https://neta.art/app/3d-skill-book?lang=en&model=retro)
 
-[View in 3D · 旋转查看](https://neta.art/app/3d-skill-book?model=retro) · 怀旧 / 诡异 / 低饱和 / 日光
+[View in 3D](https://neta.art/app/3d-skill-book?lang=en&model=retro) · 怀旧 / 诡异 / 低饱和 / 日光
 
-Inspiration · 灵感来源：《SIGNALIS》《Crow Country》
+Inspiration：《SIGNALIS》《Crow Country》
 
 <details>
-<summary>Copy prompt · 展开后点击代码块右上角复制</summary>
+<summary>Copy prompt (Chinese)</summary>
 
 ```text
 请交付一个可直接运行的 HTML，用 Three.js 实现可自由环视的「复古三维」。固定库版本，程序生成几何与材质，不依赖本地素材。若附参考图，只用它校对构图与光色，不能把图片当作岛屿或背景贴片。
@@ -186,16 +186,16 @@ Y 轴向上，海面 y=0。沿角度 t 取岛岸半径 r=5.3+0.23sin(3t+0.24)+0.
 
 <a name="obradinn"></a>
 
-## 1-bit 抖动版画
+## 1-Bit Dithering
 
-[![1-bit 抖动版画](../images/obradinn.jpg)](https://neta.art/app/3d-skill-book?model=obradinn)
+[![1-Bit Dithering](../images/obradinn.jpg)](https://neta.art/app/3d-skill-book?lang=en&model=obradinn)
 
-[View in 3D · 旋转查看](https://neta.art/app/3d-skill-book?model=obradinn) · 神秘 / 怀旧 / 单色 / 限色 / 日光
+[View in 3D](https://neta.art/app/3d-skill-book?lang=en&model=obradinn) · 神秘 / 怀旧 / 单色 / 限色 / 日光
 
-Inspiration · 灵感来源：《奥伯拉·丁的回归》
+Inspiration：《奥伯拉·丁的回归》
 
 <details>
-<summary>Copy prompt · 展开后点击代码块右上角复制</summary>
+<summary>Copy prompt (Chinese)</summary>
 
 ```text
 请交付一个可直接运行的 HTML，用 Three.js 实现可自由环视的「1-bit 抖动版画」。固定库版本，程序生成几何与材质，不依赖本地素材。若附参考图，只用它校对构图与光色，不能把图片当作岛屿或背景贴片。
@@ -222,16 +222,16 @@ Y 轴向上，海面 y=0。沿角度 t 取岛岸半径 r=5.3+0.23sin(3t+0.24)+0.
 
 <a name="pixel"></a>
 
-## 像素
+## Pixel Art
 
-[![像素](../images/pixel.jpg)](https://neta.art/app/3d-skill-book?model=pixel)
+[![Pixel Art](../images/pixel.jpg)](https://neta.art/app/3d-skill-book?lang=en&model=pixel)
 
-[View in 3D · 旋转查看](https://neta.art/app/3d-skill-book?model=pixel) · 怀旧 / 俏皮 / 高饱和 / 日光
+[View in 3D](https://neta.art/app/3d-skill-book?lang=en&model=pixel) · 怀旧 / 俏皮 / 高饱和 / 日光
 
-Inspiration · 灵感来源：自制 · 星铃屿
+Inspiration：自制 · 星铃屿
 
 <details>
-<summary>Copy prompt · 展开后点击代码块右上角复制</summary>
+<summary>Copy prompt (Chinese)</summary>
 
 ```text
 请交付一个可直接运行的 HTML，用 Three.js 实现可自由环视的「像素」。固定库版本，程序生成几何与材质，不依赖本地素材。若附参考图，只用它校对构图与光色，不能把图片当作岛屿或背景贴片。
@@ -258,16 +258,16 @@ Y 轴向上，海面 y=0。沿角度 t 取岛岸半径 r=5.3+0.23sin(3t+0.24)+0.
 
 <a name="hyperlight"></a>
 
-## 霓虹像素海港
+## Neon Pixel Harbor
 
-[![霓虹像素海港](../images/hyperlight.jpg)](https://neta.art/app/3d-skill-book?model=hyperlight)
+[![Neon Pixel Harbor](../images/hyperlight.jpg)](https://neta.art/app/3d-skill-book?lang=en&model=hyperlight)
 
-[View in 3D · 旋转查看](https://neta.art/app/3d-skill-book?model=hyperlight) · 热烈 / 神秘 / 高饱和 / 夜景
+[View in 3D](https://neta.art/app/3d-skill-book?lang=en&model=hyperlight) · 热烈 / 神秘 / 高饱和 / 夜景
 
-Inspiration · 灵感来源：《Hyper Light Drifter》
+Inspiration：《Hyper Light Drifter》
 
 <details>
-<summary>Copy prompt · 展开后点击代码块右上角复制</summary>
+<summary>Copy prompt (Chinese)</summary>
 
 ```text
 请交付一个可直接运行的 HTML，用 Three.js 实现可自由环视的「霓虹像素海港」。固定库版本，程序生成几何与材质，不依赖本地素材。若附参考图，只用它校对构图与光色，不能把图片当作岛屿或背景贴片。
@@ -294,16 +294,16 @@ Y 轴向上，海面 y=0。沿角度 t 取岛岸半径 r=5.3+0.23sin(3t+0.24)+0.
 
 <a name="works-gameboy"></a>
 
-## 掌机四色
+## Four-Color Handheld
 
-[![掌机四色](../images/works-gameboy.jpg)](https://neta.art/app/3d-skill-book?model=works-gameboy)
+[![Four-Color Handheld](../images/works-gameboy.jpg)](https://neta.art/app/3d-skill-book?lang=en&model=works-gameboy)
 
-[View in 3D · 旋转查看](https://neta.art/app/3d-skill-book?model=works-gameboy) · 怀旧 / 俏皮 / 单色 / 限色 / 日光
+[View in 3D](https://neta.art/app/3d-skill-book?lang=en&model=works-gameboy) · 怀旧 / 俏皮 / 单色 / 限色 / 日光
 
-Inspiration · 灵感来源：《Game Boy DMG-01 · 解剖图鉴》
+Inspiration：《Game Boy DMG-01 · 解剖图鉴》
 
 <details>
-<summary>Copy prompt · 展开后点击代码块右上角复制</summary>
+<summary>Copy prompt (Chinese)</summary>
 
 ```text
 请交付一个可直接运行的 HTML，用 Three.js 实现可自由环视的「掌机四色」。固定库版本，程序生成几何与材质，不依赖本地素材。若附参考图，只用它校对构图与光色，不能把图片当作岛屿或背景贴片。

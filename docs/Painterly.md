@@ -1,21 +1,21 @@
-[← Home](../README.md) · [中文](../README.zh-CN.md)
+[← Home](../README.md)
 
-# 绘画渲染 · Painterly (14)
+# Painterly (14)
 
-[美好年代油画奇幻](#clair) · [星月夜](#lab-vangogh) · [墨林残枫](#inkbound) · [沙漠绘本](#works-portal) · [表现主义](#expression) · [油画等距](#disco) · [迟到的星期日](#pastel) · [花潮来信](#illustration) · [极简水彩留白](#neva) · [繁花邮局](#sketch) · [双塔墨绘](#ink) · [手绘动画](#paint) · [江南浅绛](#jiangnan) · [花信灯屿](#wash)
+[Belle Époque Fantasy in Oils](#clair) · [Starry Night](#lab-vangogh) · [Autumn Maples in Ink](#inkbound) · [Desert Storybook](#works-portal) · [Expressionism](#expression) · [Isometric Oils](#disco) · [A Belated Sunday](#pastel) · [Letters in Bloom](#illustration) · [Minimal Watercolor](#neva) · [Flower Post Office](#sketch) · [Twin Towers in Ink](#ink) · [Hand-Drawn Animation](#paint) · [Jiangnan in Ochre](#jiangnan) · [Blossom Lantern Island](#wash)
 
 <a name="clair"></a>
 
-## 美好年代油画奇幻
+## Belle Époque Fantasy in Oils
 
-[![美好年代油画奇幻](../images/clair.jpg)](https://neta.art/app/3d-skill-book?model=clair)
+[![Belle Époque Fantasy in Oils](../images/clair.jpg)](https://neta.art/app/3d-skill-book?lang=en&model=clair)
 
-[View in 3D · 旋转查看](https://neta.art/app/3d-skill-book?model=clair) · 怀旧 / 梦幻 / 自然色 / 黄昏暖光
+[View in 3D](https://neta.art/app/3d-skill-book?lang=en&model=clair) · 怀旧 / 梦幻 / 自然色 / 黄昏暖光
 
-Inspiration · 灵感来源：《光与影：33号远征队》
+Inspiration：《光与影：33号远征队》
 
 <details>
-<summary>Copy prompt · 展开后点击代码块右上角复制</summary>
+<summary>Copy prompt (Chinese)</summary>
 
 ```text
 请交付一个可直接运行的 HTML，用 Three.js 实现可自由环视的「美好年代油画奇幻」。固定库版本，程序生成几何与材质，不依赖本地素材。若附参考图，只用它校对构图与光色，不能把图片当作岛屿或背景贴片。
@@ -42,16 +42,16 @@ Y 轴向上，海面 y=0。沿角度 t 取岛岸半径 r=5.3+0.23sin(3t+0.24)+0.
 
 <a name="lab-vangogh"></a>
 
-## 星月夜
+## Starry Night
 
-[![星月夜](../images/lab-vangogh.jpg)](https://neta.art/app/3d-skill-book?model=lab-vangogh)
+[![Starry Night](../images/lab-vangogh.jpg)](https://neta.art/app/3d-skill-book?lang=en&model=lab-vangogh)
 
-[View in 3D · 旋转查看](https://neta.art/app/3d-skill-book?model=lab-vangogh) · 热烈 / 梦幻 / 高饱和 / 夜景
+[View in 3D](https://neta.art/app/3d-skill-book?lang=en&model=lab-vangogh) · 热烈 / 梦幻 / 高饱和 / 夜景
 
-Inspiration · 灵感来源：安诺涅《星月夜 · Blender 风格化场景》 · 安诺涅
+Inspiration：安诺涅《星月夜 · Blender 风格化场景》 · 安诺涅
 
 <details>
-<summary>Copy prompt · 展开后点击代码块右上角复制</summary>
+<summary>Copy prompt (Chinese)</summary>
 
 ```text
 请交付一个可直接运行的 HTML，用 Three.js 实现可自由环视的「星月夜」。固定库版本，程序生成几何与材质，不依赖本地素材。若附参考图，只用它校对构图与光色，不能把图片当作岛屿或背景贴片。
@@ -78,16 +78,16 @@ Y 轴向上，海面 y=0。沿角度 t 取岛岸半径 r=5.3+0.23sin(3t+0.24)+0.
 
 <a name="inkbound"></a>
 
-## 墨林残枫
+## Autumn Maples in Ink
 
-[![墨林残枫](../images/inkbound.jpg)](https://neta.art/app/3d-skill-book?model=inkbound)
+[![Autumn Maples in Ink](../images/inkbound.jpg)](https://neta.art/app/3d-skill-book?lang=en&model=inkbound)
 
-[View in 3D · 旋转查看](https://neta.art/app/3d-skill-book?model=inkbound) · 清冷 / 神秘 / 单色 / 限色 / 日光
+[View in 3D](https://neta.art/app/3d-skill-book?lang=en&model=inkbound) · 清冷 / 神秘 / 单色 / 限色 / 日光
 
-Inspiration · 灵感来源：《墨林残枫 · INKBOUND》
+Inspiration：《墨林残枫 · INKBOUND》
 
 <details>
-<summary>Copy prompt · 展开后点击代码块右上角复制</summary>
+<summary>Copy prompt (Chinese)</summary>
 
 ```text
 请交付一个可直接运行的 HTML，用 Three.js 实现可自由环视的「墨林残枫」。固定库版本，程序生成几何与材质，不依赖本地素材。若附参考图，只用它校对构图与光色，不能把图片当作岛屿或背景贴片。
@@ -114,16 +114,16 @@ Y 轴向上，海面 y=0。沿角度 t 取岛岸半径 r=5.3+0.23sin(3t+0.24)+0.
 
 <a name="works-portal"></a>
 
-## 沙漠绘本
+## Desert Storybook
 
-[![沙漠绘本](../images/works-portal.jpg)](https://neta.art/app/3d-skill-book?model=works-portal)
+[![Desert Storybook](../images/works-portal.jpg)](https://neta.art/app/3d-skill-book?lang=en&model=works-portal)
 
-[View in 3D · 旋转查看](https://neta.art/app/3d-skill-book?model=works-portal) · 温暖 / 神秘 / 高饱和 / 日光
+[View in 3D](https://neta.art/app/3d-skill-book?lang=en&model=works-portal) · 温暖 / 神秘 / 高饱和 / 日光
 
-Inspiration · 灵感来源：Sira《任意门逃亡》
+Inspiration：Sira《任意门逃亡》
 
 <details>
-<summary>Copy prompt · 展开后点击代码块右上角复制</summary>
+<summary>Copy prompt (Chinese)</summary>
 
 ```text
 请交付一个可直接运行的 HTML，用 Three.js 实现可自由环视的「沙漠绘本」。固定库版本，程序生成几何与材质，不依赖本地素材。若附参考图，只用它校对构图与光色，不能把图片当作岛屿或背景贴片。
@@ -150,16 +150,16 @@ Y 轴向上，海面 y=0。沿角度 t 取岛岸半径 r=5.3+0.23sin(3t+0.24)+0.
 
 <a name="expression"></a>
 
-## 表现主义
+## Expressionism
 
-[![表现主义](../images/expression.jpg)](https://neta.art/app/3d-skill-book?model=expression)
+[![Expressionism](../images/expression.jpg)](https://neta.art/app/3d-skill-book?lang=en&model=expression)
 
-[View in 3D · 旋转查看](https://neta.art/app/3d-skill-book?model=expression) · 热烈 / 压抑 / 高饱和 / 日光
+[View in 3D](https://neta.art/app/3d-skill-book?lang=en&model=expression) · 热烈 / 压抑 / 高饱和 / 日光
 
-Inspiration · 灵感来源：《极乐迪斯科》
+Inspiration：《极乐迪斯科》
 
 <details>
-<summary>Copy prompt · 展开后点击代码块右上角复制</summary>
+<summary>Copy prompt (Chinese)</summary>
 
 ```text
 请交付一个可直接运行的 HTML，用 Three.js 实现可自由环视的「表现主义」。固定库版本，程序生成几何与材质，不依赖本地素材。若附参考图，只用它校对构图与光色，不能把图片当作岛屿或背景贴片。
@@ -186,16 +186,16 @@ Y 轴向上，海面 y=0。沿角度 t 取岛岸半径 r=5.3+0.23sin(3t+0.24)+0.
 
 <a name="disco"></a>
 
-## 油画等距
+## Isometric Oils
 
-[![油画等距](../images/disco.jpg)](https://neta.art/app/3d-skill-book?model=disco)
+[![Isometric Oils](../images/disco.jpg)](https://neta.art/app/3d-skill-book?lang=en&model=disco)
 
-[View in 3D · 旋转查看](https://neta.art/app/3d-skill-book?model=disco) · 怀旧 / 压抑 / 低饱和 / 阴雨雾
+[View in 3D](https://neta.art/app/3d-skill-book?lang=en&model=disco) · 怀旧 / 压抑 / 低饱和 / 阴雨雾
 
-Inspiration · 灵感来源：《极乐迪斯科》
+Inspiration：《极乐迪斯科》
 
 <details>
-<summary>Copy prompt · 展开后点击代码块右上角复制</summary>
+<summary>Copy prompt (Chinese)</summary>
 
 ```text
 请交付一个可直接运行的 HTML，用 Three.js 实现可自由环视的「油画等距」。固定库版本，程序生成几何与材质，不依赖本地素材。若附参考图，只用它校对构图与光色，不能把图片当作岛屿或背景贴片。
@@ -222,16 +222,16 @@ Y 轴向上，海面 y=0。沿角度 t 取岛岸半径 r=5.3+0.23sin(3t+0.24)+0.
 
 <a name="pastel"></a>
 
-## 迟到的星期日
+## A Belated Sunday
 
-[![迟到的星期日](../images/pastel.jpg)](https://neta.art/app/3d-skill-book?model=pastel)
+[![A Belated Sunday](../images/pastel.jpg)](https://neta.art/app/3d-skill-book?lang=en&model=pastel)
 
-[View in 3D · 旋转查看](https://neta.art/app/3d-skill-book?model=pastel) · 治愈 / 俏皮 / 明亮粉彩 / 日光
+[View in 3D](https://neta.art/app/3d-skill-book?lang=en&model=pastel) · 治愈 / 俏皮 / 明亮粉彩 / 日光
 
-Inspiration · 灵感来源：jiyuan《星铃屿》 · 迟到的星期日
+Inspiration：jiyuan《星铃屿》 · 迟到的星期日
 
 <details>
-<summary>Copy prompt · 展开后点击代码块右上角复制</summary>
+<summary>Copy prompt (Chinese)</summary>
 
 ```text
 用 Three.js 交付可直接打开、可环视的三维场景「迟到的星期日」。采用绘画渲染，以彩铅帆影 · 条纹灯塔为辨识点。不把参考图贴成背景，也不把模型压成平面。
@@ -253,16 +253,16 @@ Inspiration · 灵感来源：jiyuan《星铃屿》 · 迟到的星期日
 
 <a name="illustration"></a>
 
-## 花潮来信
+## Letters in Bloom
 
-[![花潮来信](../images/illustration.jpg)](https://neta.art/app/3d-skill-book?model=illustration)
+[![Letters in Bloom](../images/illustration.jpg)](https://neta.art/app/3d-skill-book?lang=en&model=illustration)
 
-[View in 3D · 旋转查看](https://neta.art/app/3d-skill-book?model=illustration) · 温暖 / 神秘 / 高饱和 / 夜景
+[View in 3D](https://neta.art/app/3d-skill-book?lang=en&model=illustration) · 温暖 / 神秘 / 高饱和 / 夜景
 
-Inspiration · 灵感来源：jiyuan《星铃屿》 · 花潮来信
+Inspiration：jiyuan《星铃屿》 · 花潮来信
 
 <details>
-<summary>Copy prompt · 展开后点击代码块右上角复制</summary>
+<summary>Copy prompt (Chinese)</summary>
 
 ```text
 用 Three.js 交付可直接打开、可环视的三维场景「花潮来信」。采用绘画渲染，以山茶花海 · 青绿月轮为辨识点。不把参考图贴成背景，也不把模型压成平面。
@@ -284,16 +284,16 @@ Inspiration · 灵感来源：jiyuan《星铃屿》 · 花潮来信
 
 <a name="neva"></a>
 
-## 极简水彩留白
+## Minimal Watercolor
 
-[![极简水彩留白](../images/neva.jpg)](https://neta.art/app/3d-skill-book?model=neva)
+[![Minimal Watercolor](../images/neva.jpg)](https://neta.art/app/3d-skill-book?lang=en&model=neva)
 
-[View in 3D · 旋转查看](https://neta.art/app/3d-skill-book?model=neva) · 宁静 / 清冷 / 明亮粉彩 / 日光
+[View in 3D](https://neta.art/app/3d-skill-book?lang=en&model=neva) · 宁静 / 清冷 / 明亮粉彩 / 日光
 
-Inspiration · 灵感来源：《Neva》
+Inspiration：《Neva》
 
 <details>
-<summary>Copy prompt · 展开后点击代码块右上角复制</summary>
+<summary>Copy prompt (Chinese)</summary>
 
 ```text
 请交付一个可直接运行的 HTML，用 Three.js 实现可自由环视的「极简水彩留白」。固定库版本，程序生成几何与材质，不依赖本地素材。若附参考图，只用它校对构图与光色，不能把图片当作岛屿或背景贴片。
@@ -320,16 +320,16 @@ Y 轴向上，海面 y=0。沿角度 t 取岛岸半径 r=5.3+0.23sin(3t+0.24)+0.
 
 <a name="sketch"></a>
 
-## 繁花邮局
+## Flower Post Office
 
-[![繁花邮局](../images/sketch.jpg)](https://neta.art/app/3d-skill-book?model=sketch)
+[![Flower Post Office](../images/sketch.jpg)](https://neta.art/app/3d-skill-book?lang=en&model=sketch)
 
-[View in 3D · 旋转查看](https://neta.art/app/3d-skill-book?model=sketch) · 俏皮 / 温暖 / 明亮粉彩 / 日光
+[View in 3D](https://neta.art/app/3d-skill-book?lang=en&model=sketch) · 俏皮 / 温暖 / 明亮粉彩 / 日光
 
-Inspiration · 灵感来源：jiyuan《星铃屿》 · 繁花邮局
+Inspiration：jiyuan《星铃屿》 · 繁花邮局
 
 <details>
-<summary>Copy prompt · 展开后点击代码块右上角复制</summary>
+<summary>Copy prompt (Chinese)</summary>
 
 ```text
 用 Three.js 交付可直接打开、可环视的三维场景「繁花邮局」。采用绘画渲染，以彩铅花树 · 湖畔邮局为辨识点。不把参考图贴成背景，也不把模型压成平面。
@@ -351,16 +351,16 @@ Inspiration · 灵感来源：jiyuan《星铃屿》 · 繁花邮局
 
 <a name="ink"></a>
 
-## 双塔墨绘
+## Twin Towers in Ink
 
-[![双塔墨绘](../images/ink.jpg)](https://neta.art/app/3d-skill-book?model=ink)
+[![Twin Towers in Ink](../images/ink.jpg)](https://neta.art/app/3d-skill-book?lang=en&model=ink)
 
-[View in 3D · 旋转查看](https://neta.art/app/3d-skill-book?model=ink) · 宁静 / 清冷 / 单色 / 限色 / 日光
+[View in 3D](https://neta.art/app/3d-skill-book?lang=en&model=ink) · 宁静 / 清冷 / 单色 / 限色 / 日光
 
-Inspiration · 灵感来源：自制 · 3D 风格库
+Inspiration：自制 · 3D 风格库
 
 <details>
-<summary>Copy prompt · 展开后点击代码块右上角复制</summary>
+<summary>Copy prompt (Chinese)</summary>
 
 ```text
 请交付一个可直接运行的 HTML，用 Three.js 实现可自由环视的「双塔墨绘」。固定库版本，程序生成几何与材质，不依赖本地素材。若附参考图，只用它校对构图与光色，不能把图片当作岛屿或背景贴片。
@@ -387,16 +387,16 @@ Y 轴向上，海面 y=0。沿角度 t 取岛岸半径 r=5.3+0.23sin(3t+0.24)+0.
 
 <a name="paint"></a>
 
-## 手绘动画
+## Hand-Drawn Animation
 
-[![手绘动画](../images/paint.jpg)](https://neta.art/app/3d-skill-book?model=paint)
+[![Hand-Drawn Animation](../images/paint.jpg)](https://neta.art/app/3d-skill-book?lang=en&model=paint)
 
-[View in 3D · 旋转查看](https://neta.art/app/3d-skill-book?model=paint) · 治愈 / 宁静 / 低饱和 / 日光
+[View in 3D](https://neta.art/app/3d-skill-book?lang=en&model=paint) · 治愈 / 宁静 / 低饱和 / 日光
 
-Inspiration · 灵感来源：自制 · 3D 风格库
+Inspiration：自制 · 3D 风格库
 
 <details>
-<summary>Copy prompt · 展开后点击代码块右上角复制</summary>
+<summary>Copy prompt (Chinese)</summary>
 
 ```text
 请交付一个可直接运行的 HTML，用 Three.js 实现可自由环视的「手绘动画」。固定库版本，程序生成几何与材质，不依赖本地素材。若附参考图，只用它校对构图与光色，不能把图片当作岛屿或背景贴片。
@@ -423,16 +423,16 @@ Y 轴向上，海面 y=0。沿角度 t 取岛岸半径 r=5.3+0.23sin(3t+0.24)+0.
 
 <a name="jiangnan"></a>
 
-## 江南浅绛
+## Jiangnan in Ochre
 
-[![江南浅绛](../images/jiangnan.jpg)](https://neta.art/app/3d-skill-book?model=jiangnan)
+[![Jiangnan in Ochre](../images/jiangnan.jpg)](https://neta.art/app/3d-skill-book?lang=en&model=jiangnan)
 
-[View in 3D · 旋转查看](https://neta.art/app/3d-skill-book?model=jiangnan) · 宁静 / 治愈 / 低饱和 / 日光
+[View in 3D](https://neta.art/app/3d-skill-book?lang=en&model=jiangnan) · 宁静 / 治愈 / 低饱和 / 日光
 
-Inspiration · 灵感来源：自制 · 星铃屿
+Inspiration：自制 · 星铃屿
 
 <details>
-<summary>Copy prompt · 展开后点击代码块右上角复制</summary>
+<summary>Copy prompt (Chinese)</summary>
 
 ```text
 请交付一个可直接运行的 HTML，用 Three.js 实现可自由环视的「江南浅绛」。固定库版本，程序生成几何与材质，不依赖本地素材。若附参考图，只用它校对构图与光色，不能把图片当作岛屿或背景贴片。
@@ -459,16 +459,16 @@ Y 轴向上，海面 y=0。沿角度 t 取岛岸半径 r=5.3+0.23sin(3t+0.24)+0.
 
 <a name="wash"></a>
 
-## 花信灯屿
+## Blossom Lantern Island
 
-[![花信灯屿](../images/wash.jpg)](https://neta.art/app/3d-skill-book?model=wash)
+[![Blossom Lantern Island](../images/wash.jpg)](https://neta.art/app/3d-skill-book?lang=en&model=wash)
 
-[View in 3D · 旋转查看](https://neta.art/app/3d-skill-book?model=wash) · 宁静 / 梦幻 / 明亮粉彩 / 日光
+[View in 3D](https://neta.art/app/3d-skill-book?lang=en&model=wash) · 宁静 / 梦幻 / 明亮粉彩 / 日光
 
-Inspiration · 灵感来源：jiyuan《星铃屿》 · 花信灯屿
+Inspiration：jiyuan《星铃屿》 · 花信灯屿
 
 <details>
-<summary>Copy prompt · 展开后点击代码块右上角复制</summary>
+<summary>Copy prompt (Chinese)</summary>
 
 ```text
 用 Three.js 交付可直接打开、可环视的三维场景「花信灯屿」。采用绘画渲染，以粉彩花林 · 湖心灯塔为辨识点。不把参考图贴成背景，也不把模型压成平面。

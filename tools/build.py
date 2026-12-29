@@ -6,28 +6,34 @@ data=json.loads((root/'prompts.json').read_text(encoding='utf8'))
 styles={'卡通渲染':'Toon','绘画渲染':'Painterly','实物材质':'Materials','写实与光影':'Lighting','像素与复古成像':'Retro','几何与图形':'Geometry','线稿与版画':'Linework'}
 byid={x['id']:x for x in data}
 assert len(data)==len(byid) and set(styles)==set(x['fam'] for x in data)
-url='https://neta.art/app/3d-skill-book'
+app='https://neta.art/app/3d-skill-book'
 repo='netaart/3d-skill-book'
-def link(x):return 'docs/'+styles[x['fam']]+'.md#'+x['id']
+def link(x):return 'docs/'+styles[x['fam']]+suffix+'#'+x['id']
 def save(f,s):(root/f).write_text(s.strip()+'\n',encoding='utf8')
-for fam,en in styles.items():
- rows=[x for x in data if x['fam']==fam]; s=f'[← Home](../README.md) · [中文](../README.zh-CN.md)\n\n# {fam} · {en} ({len(rows)})\n\n'
- s+=' · '.join('[{name}](#{id})'.format(**x) for x in rows)+'\n\n'
- for x in rows:
-  id=x['id']; assert re.fullmatch('[a-z0-9-]+',id) and (root/f'images/{id}.jpg').exists() and x['prompt'] and '```' not in x['prompt']
-  credit=' · '.join([x['ref']]+x['authors'])
-  s+=f'''<a name="{id}"></a>
+english=json.loads((root/'tools/titles.json').read_text(encoding='utf8'))
+for zh in (True,False):
+ def t(a,b):return a if zh else b
+ def title(x):return x['name'] if zh else english[x['name']]
+ suffix=t('.zh-CN.md','.md')
+ url=app+'?lang='+t('zh-CN','en')
+ for fam,en in styles.items():
+  rows=[x for x in data if x['fam']==fam]; s=f'[← {t("首页","Home")}](../README{suffix})\n\n# {t(fam,en)} ({len(rows)})\n\n'
+  s+=' · '.join(f"[{title(x)}](#{x['id']})" for x in rows)+'\n\n'
+  for x in rows:
+   id=x['id']; assert re.fullmatch('[a-z0-9-]+',id) and (root/f'images/{id}.jpg').exists() and x['prompt'] and '```' not in x['prompt']
+   credit=' · '.join([x['ref']]+x['authors'])
+   s+=f'''<a name="{id}"></a>
 
-## {x['name']}
+## {title(x)}
 
-[![{x['name']}](../images/{id}.jpg)]({url}?model={id})
+[![{title(x)}](../images/{id}.jpg)]({url}&model={id})
 
-[View in 3D · 旋转查看]({url}?model={id}) · {' / '.join(x['tags'])}
+[{t('旋转查看','View in 3D')}]({url}&model={id}) · {' / '.join(x['tags'])}
 
-Inspiration · 灵感来源：{credit}
+{t('灵感来源','Inspiration')}：{credit}
 
 <details>
-<summary>Copy prompt · 展开后点击代码块右上角复制</summary>
+<summary>{t('展开后点击代码块右上角复制','Copy prompt (Chinese)')}</summary>
 
 ```text
 {x['prompt']}
@@ -36,21 +42,7 @@ Inspiration · 灵感来源：{credit}
 </details>
 
 '''
- save(f'docs/{en}.md',s)
-english={
- '宝石浅湾':'Jewel Cove','双塔墨绘':'Twin Towers in Ink','虎灯守渡':'Tiger Lantern at the Ferry',
- '微缩':'Miniature Island','迟到的星期日':'A Belated Sunday','萤灯深林':'Firefly Forest',
- '厚墨线手绘漫画':'Bold Ink Comics','节奏漫画赛璐璐':'Rhythmic Cel Shading',
- '美好年代油画奇幻':'Belle Époque Fantasy in Oils','星月夜':'Starry Night','墨林残枫':'Autumn Maples in Ink',
- '冰雪水晶':'Ice Crystals','雪景球':'Snow Globe','蜜卷灯屿':'Honey Roll Lantern Island',
- '雨夜森林惊悚':'Rainy Forest Thriller','冷灰单光源剪影':'Cool Gray Silhouettes','多层发光环境':'Layered Glow',
- '霓虹像素':'Neon Pixels','粗颗粒像素':'Chunky Pixels','像素与三维融合':'Pixel Art in 3D',
- '粗野主义':'Brutalism','黑白金线爵士':'Jazz in Black, White and Gold','矢量光绘':'Vector Light Painting',
- '铜版画':'Copperplate Engraving','黑绘陶器':'Black-Figure Pottery','湖区旅行版画':'Lake District Travel Print'
-}
-for zh in (True,False):
- def t(a,b):return a if zh else b
- def title(x):return x['name'] if zh else english[x['name']]
+  save(f'docs/{en}{suffix}',s)
  switch='[英文版](README.md)' if zh else '[Chinese edition](README.zh-CN.md)'
  s=f'''[![{t('钟楼岛','Clocktower Island')}](images/cover.jpg)]({url})
 
@@ -66,10 +58,10 @@ for zh in (True,False):
 
 '''
  for keys in [['works-slack','ink','house-ginger'],['mini','pastel','house-fungi']]:
-  items=[byid[k] for k in keys];s+=' | '.join(title(x) for x in items)+'\n:---: | :---: | :---:\n'+' | '.join(f"[![{title(x)}](images/{x['id']}.jpg)]({link(x)})" for x in items)+'\n'+' | '.join(f"[{t('查看三维场景','View in 3D')} ↗]({url}?model={x['id']})" for x in items)+'\n\n'
+  items=[byid[k] for k in keys];s+=' | '.join(title(x) for x in items)+'\n:---: | :---: | :---:\n'+' | '.join(f"[![{title(x)}](images/{x['id']}.jpg)]({link(x)})" for x in items)+'\n'+' | '.join(f"[{t('查看三维场景','View in 3D')} ↗]({url}&model={x['id']})" for x in items)+'\n\n'
  s+=t('## 全部提示词','## All prompts')+'\n\n'+t('流派 | 数量 | 示例','Style | Count | Examples')+'\n---|---:|---\n'
  for fam,en in styles.items():
-  rows=[x for x in data if x['fam']==fam];s+=f'[{t(fam,en)}](docs/{en}.md) | {len(rows)} | '+ ' · '.join(title(x) for x in rows[:3])+'\n'
+  rows=[x for x in data if x['fam']==fam];s+=f'[{t(fam,en)}](docs/{en}{suffix}) | {len(rows)} | '+ ' · '.join(title(x) for x in rows[:3])+'\n'
  s+='\n'+t('''## 如何使用
 
 1. 选一张图，展开提示词，复制整个代码块给能生成 HTML 的编程助手。

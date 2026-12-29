@@ -1,21 +1,21 @@
-[← Home](../README.md) · [中文](../README.zh-CN.md)
+[← Home](../README.md)
 
-# 线稿与版画 · Linework (8)
+# Linework (8)
 
-[铜版画](#etch) · [黑绘陶器](#pottery) · [湖区旅行版画](#travel) · [蓝白线描漫画](#lab-blueink) · [哥特装饰线稿](#gothic) · [金色田野线描](#field) · [彩灯小犬](#pencil) · [中世纪手抄本](#manuscript)
+[Copperplate Engraving](#etch) · [Black-Figure Pottery](#pottery) · [Lake District Travel Print](#travel) · [Blue Ink Comics](#lab-blueink) · [Gothic Line Art](#gothic) · [Golden Fields](#field) · [Lantern Pup](#pencil) · [Medieval Manuscript](#manuscript)
 
 <a name="etch"></a>
 
-## 铜版画
+## Copperplate Engraving
 
-[![铜版画](../images/etch.jpg)](https://neta.art/app/3d-skill-book?model=etch)
+[![Copperplate Engraving](../images/etch.jpg)](https://neta.art/app/3d-skill-book?lang=en&model=etch)
 
-[View in 3D · 旋转查看](https://neta.art/app/3d-skill-book?model=etch) · 怀旧 / 庄重 / 单色 / 限色 / 日光
+[View in 3D](https://neta.art/app/3d-skill-book?lang=en&model=etch) · 怀旧 / 庄重 / 单色 / 限色 / 日光
 
-Inspiration · 灵感来源：自制 · 3D 风格库
+Inspiration：自制 · 3D 风格库
 
 <details>
-<summary>Copy prompt · 展开后点击代码块右上角复制</summary>
+<summary>Copy prompt (Chinese)</summary>
 
 ```text
 请交付一个可直接运行的 HTML，用 Three.js 实现可自由环视的「铜版画」。固定库版本，程序生成几何与材质，不依赖本地素材。若附参考图，只用它校对构图与光色，不能把图片当作岛屿或背景贴片。
@@ -42,16 +42,16 @@ Y 轴向上，海面 y=0。沿角度 t 取岛岸半径 r=5.3+0.23sin(3t+0.24)+0.
 
 <a name="pottery"></a>
 
-## 黑绘陶器
+## Black-Figure Pottery
 
-[![黑绘陶器](../images/pottery.jpg)](https://neta.art/app/3d-skill-book?model=pottery)
+[![Black-Figure Pottery](../images/pottery.jpg)](https://neta.art/app/3d-skill-book?lang=en&model=pottery)
 
-[View in 3D · 旋转查看](https://neta.art/app/3d-skill-book?model=pottery) · 庄重 / 怀旧 / 单色 / 限色 / 黄昏暖光
+[View in 3D](https://neta.art/app/3d-skill-book?lang=en&model=pottery) · 庄重 / 怀旧 / 单色 / 限色 / 黄昏暖光
 
-Inspiration · 灵感来源：《Apotheon》
+Inspiration：《Apotheon》
 
 <details>
-<summary>Copy prompt · 展开后点击代码块右上角复制</summary>
+<summary>Copy prompt (Chinese)</summary>
 
 ```text
 请交付一个可直接运行的 HTML，用 Three.js 实现可自由环视的「黑绘陶器」。固定库版本，程序生成几何与材质，不依赖本地素材。若附参考图，只用它校对构图与光色，不能把图片当作岛屿或背景贴片。
@@ -78,16 +78,16 @@ Y 轴向上，海面 y=0。沿角度 t 取岛岸半径 r=5.3+0.23sin(3t+0.24)+0.
 
 <a name="travel"></a>
 
-## 湖区旅行版画
+## Lake District Travel Print
 
-[![湖区旅行版画](../images/travel.jpg)](https://neta.art/app/3d-skill-book?model=travel)
+[![Lake District Travel Print](../images/travel.jpg)](https://neta.art/app/3d-skill-book?lang=en&model=travel)
 
-[View in 3D · 旋转查看](https://neta.art/app/3d-skill-book?model=travel) · 宁静 / 怀旧 / 自然色 / 日光
+[View in 3D](https://neta.art/app/3d-skill-book?lang=en&model=travel) · 宁静 / 怀旧 / 自然色 / 日光
 
-Inspiration · 灵感来源：插画转 3D · 九种画法
+Inspiration：插画转 3D · 九种画法
 
 <details>
-<summary>Copy prompt · 展开后点击代码块右上角复制</summary>
+<summary>Copy prompt (Chinese)</summary>
 
 ```text
 请交付一个可直接运行的 HTML，用 Three.js 实现可自由环视的「湖区旅行版画」。固定库版本，程序生成几何与材质，不依赖本地素材。若附参考图，只用它校对构图与光色，不能把图片当作岛屿或背景贴片。
@@ -114,16 +114,16 @@ Y 轴向上，海面 y=0。沿角度 t 取岛岸半径 r=5.3+0.23sin(3t+0.24)+0.
 
 <a name="lab-blueink"></a>
 
-## 蓝白线描漫画
+## Blue Ink Comics
 
-[![蓝白线描漫画](../images/lab-blueink.jpg)](https://neta.art/app/3d-skill-book?model=lab-blueink)
+[![Blue Ink Comics](../images/lab-blueink.jpg)](https://neta.art/app/3d-skill-book?lang=en&model=lab-blueink)
 
-[View in 3D · 旋转查看](https://neta.art/app/3d-skill-book?model=lab-blueink) · 宁静 / 俏皮 / 单色 / 限色 / 日光
+[View in 3D](https://neta.art/app/3d-skill-book?lang=en&model=lab-blueink) · 宁静 / 俏皮 / 单色 / 限色 / 日光
 
-Inspiration · 灵感来源：Sira《峡谷城》 · Sira
+Inspiration：Sira《峡谷城》 · Sira
 
 <details>
-<summary>Copy prompt · 展开后点击代码块右上角复制</summary>
+<summary>Copy prompt (Chinese)</summary>
 
 ```text
 请交付一个可直接运行的 HTML，用 Three.js 实现可自由环视的「蓝白线描漫画」。固定库版本，程序生成几何与材质，不依赖本地素材。若附参考图，只用它校对构图与光色，不能把图片当作岛屿或背景贴片。
@@ -150,16 +150,16 @@ Y 轴向上，海面 y=0。沿角度 t 取岛岸半径 r=5.3+0.23sin(3t+0.24)+0.
 
 <a name="gothic"></a>
 
-## 哥特装饰线稿
+## Gothic Line Art
 
-[![哥特装饰线稿](../images/gothic.jpg)](https://neta.art/app/3d-skill-book?model=gothic)
+[![Gothic Line Art](../images/gothic.jpg)](https://neta.art/app/3d-skill-book?lang=en&model=gothic)
 
-[View in 3D · 旋转查看](https://neta.art/app/3d-skill-book?model=gothic) · 神秘 / 压抑 / 暗调 / 夜景
+[View in 3D](https://neta.art/app/3d-skill-book?lang=en&model=gothic) · 神秘 / 压抑 / 暗调 / 夜景
 
-Inspiration · 灵感来源：《空洞骑士》《空洞骑士：丝之歌》
+Inspiration：《空洞骑士》《空洞骑士：丝之歌》
 
 <details>
-<summary>Copy prompt · 展开后点击代码块右上角复制</summary>
+<summary>Copy prompt (Chinese)</summary>
 
 ```text
 请交付一个可直接运行的 HTML，用 Three.js 实现可自由环视的「哥特装饰线稿」。固定库版本，程序生成几何与材质，不依赖本地素材。若附参考图，只用它校对构图与光色，不能把图片当作岛屿或背景贴片。
@@ -186,16 +186,16 @@ Y 轴向上，海面 y=0。沿角度 t 取岛岸半径 r=5.3+0.23sin(3t+0.24)+0.
 
 <a name="field"></a>
 
-## 金色田野线描
+## Golden Fields
 
-[![金色田野线描](../images/field.jpg)](https://neta.art/app/3d-skill-book?model=field)
+[![Golden Fields](../images/field.jpg)](https://neta.art/app/3d-skill-book?lang=en&model=field)
 
-[View in 3D · 旋转查看](https://neta.art/app/3d-skill-book?model=field) · 温暖 / 宁静 / 自然色 / 日光
+[View in 3D](https://neta.art/app/3d-skill-book?lang=en&model=field) · 温暖 / 宁静 / 自然色 / 日光
 
-Inspiration · 灵感来源：插画转 3D · 九种画法
+Inspiration：插画转 3D · 九种画法
 
 <details>
-<summary>Copy prompt · 展开后点击代码块右上角复制</summary>
+<summary>Copy prompt (Chinese)</summary>
 
 ```text
 请交付一个可直接运行的 HTML，用 Three.js 实现可自由环视的「金色田野线描」。固定库版本，程序生成几何与材质，不依赖本地素材。若附参考图，只用它校对构图与光色，不能把图片当作岛屿或背景贴片。
@@ -222,16 +222,16 @@ Y 轴向上，海面 y=0。沿角度 t 取岛岸半径 r=5.3+0.23sin(3t+0.24)+0.
 
 <a name="pencil"></a>
 
-## 彩灯小犬
+## Lantern Pup
 
-[![彩灯小犬](../images/pencil.jpg)](https://neta.art/app/3d-skill-book?model=pencil)
+[![Lantern Pup](../images/pencil.jpg)](https://neta.art/app/3d-skill-book?lang=en&model=pencil)
 
-[View in 3D · 旋转查看](https://neta.art/app/3d-skill-book?model=pencil) · 怀旧 / 宁静 / 低饱和 / 日光
+[View in 3D](https://neta.art/app/3d-skill-book?lang=en&model=pencil) · 怀旧 / 宁静 / 低饱和 / 日光
 
-Inspiration · 灵感来源：jiyuan《星铃屿》 · 彩灯小犬
+Inspiration：jiyuan《星铃屿》 · 彩灯小犬
 
 <details>
-<summary>Copy prompt · 展开后点击代码块右上角复制</summary>
+<summary>Copy prompt (Chinese)</summary>
 
 ```text
 用 Three.js 交付可直接打开、可环视的三维场景「彩灯小犬」。采用线稿与版画，以铅笔瓦檐 · 犬形灯饰为辨识点。不把参考图贴成背景，也不把模型压成平面。
@@ -253,16 +253,16 @@ Inspiration · 灵感来源：jiyuan《星铃屿》 · 彩灯小犬
 
 <a name="manuscript"></a>
 
-## 中世纪手抄本
+## Medieval Manuscript
 
-[![中世纪手抄本](../images/manuscript.jpg)](https://neta.art/app/3d-skill-book?model=manuscript)
+[![Medieval Manuscript](../images/manuscript.jpg)](https://neta.art/app/3d-skill-book?lang=en&model=manuscript)
 
-[View in 3D · 旋转查看](https://neta.art/app/3d-skill-book?model=manuscript) · 庄重 / 神秘 / 自然色 / 日光
+[View in 3D](https://neta.art/app/3d-skill-book?lang=en&model=manuscript) · 庄重 / 神秘 / 自然色 / 日光
 
-Inspiration · 灵感来源：《Pentiment》《Inkulinati》
+Inspiration：《Pentiment》《Inkulinati》
 
 <details>
-<summary>Copy prompt · 展开后点击代码块右上角复制</summary>
+<summary>Copy prompt (Chinese)</summary>
 
 ```text
 请交付一个可直接运行的 HTML，用 Three.js 实现可自由环视的「中世纪手抄本」。固定库版本，程序生成几何与材质，不依赖本地素材。若附参考图，只用它校对构图与光色，不能把图片当作岛屿或背景贴片。

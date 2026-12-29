@@ -1,21 +1,21 @@
-[← Home](../README.md) · [中文](../README.zh-CN.md)
+[← Home](../README.md)
 
-# 几何与图形 · Geometry (9)
+# Geometry (9)
 
-[粗野主义](#award-control) · [黑白金线爵士](#genesisnoir) · [矢量光绘](#vector) · [体素世界](#voxel) · [迷幻宇宙摇滚](#award-artful) · [螺夜航标](#works-laststar) · [迷幻图案](#nine-pattern) · [青柠频率](#lowpoly) · [平涂剪影夕照](#firewatch)
+[Brutalism](#award-control) · [Jazz in Black, White and Gold](#genesisnoir) · [Vector Light Painting](#vector) · [Voxels](#voxel) · [Cosmic Rock](#award-artful) · [Spiral Beacon](#works-laststar) · [Psychedelic Patterns](#nine-pattern) · [Lime Frequency](#lowpoly) · [Sunset Silhouettes](#firewatch)
 
 <a name="award-control"></a>
 
-## 粗野主义
+## Brutalism
 
-[![粗野主义](../images/award-control.jpg)](https://neta.art/app/3d-skill-book?model=award-control)
+[![Brutalism](../images/award-control.jpg)](https://neta.art/app/3d-skill-book?lang=en&model=award-control)
 
-[View in 3D · 旋转查看](https://neta.art/app/3d-skill-book?model=award-control) · 诡异 / 庄重 / 单色 / 限色 / 阴雨雾
+[View in 3D](https://neta.art/app/3d-skill-book?lang=en&model=award-control) · 诡异 / 庄重 / 单色 / 限色 / 阴雨雾
 
-Inspiration · 灵感来源：《控制》
+Inspiration：《控制》
 
 <details>
-<summary>Copy prompt · 展开后点击代码块右上角复制</summary>
+<summary>Copy prompt (Chinese)</summary>
 
 ```text
 请交付一个可直接运行的 HTML，用 Three.js 实现可自由环视的「粗野主义」。固定库版本，程序生成几何与材质，不依赖本地素材。若附参考图，只用它校对构图与光色，不能把图片当作岛屿或背景贴片。
@@ -42,16 +42,16 @@ Y 轴向上，海面 y=0。沿角度 t 取岛岸半径 r=5.3+0.23sin(3t+0.24)+0.
 
 <a name="genesisnoir"></a>
 
-## 黑白金线爵士
+## Jazz in Black, White and Gold
 
-[![黑白金线爵士](../images/genesisnoir.jpg)](https://neta.art/app/3d-skill-book?model=genesisnoir)
+[![Jazz in Black, White and Gold](../images/genesisnoir.jpg)](https://neta.art/app/3d-skill-book?lang=en&model=genesisnoir)
 
-[View in 3D · 旋转查看](https://neta.art/app/3d-skill-book?model=genesisnoir) · 神秘 / 怀旧 / 暗调 / 夜景
+[View in 3D](https://neta.art/app/3d-skill-book?lang=en&model=genesisnoir) · 神秘 / 怀旧 / 暗调 / 夜景
 
-Inspiration · 灵感来源：《Genesis Noir》
+Inspiration：《Genesis Noir》
 
 <details>
-<summary>Copy prompt · 展开后点击代码块右上角复制</summary>
+<summary>Copy prompt (Chinese)</summary>
 
 ```text
 请交付一个可直接运行的 HTML，用 Three.js 实现可自由环视的「黑白金线爵士」。固定库版本，程序生成几何与材质，不依赖本地素材。若附参考图，只用它校对构图与光色，不能把图片当作岛屿或背景贴片。
@@ -78,16 +78,16 @@ Y 轴向上，海面 y=0。沿角度 t 取岛岸半径 r=5.3+0.23sin(3t+0.24)+0.
 
 <a name="vector"></a>
 
-## 矢量光绘
+## Vector Light Painting
 
-[![矢量光绘](../images/vector.jpg)](https://neta.art/app/3d-skill-book?model=vector)
+[![Vector Light Painting](../images/vector.jpg)](https://neta.art/app/3d-skill-book?lang=en&model=vector)
 
-[View in 3D · 旋转查看](https://neta.art/app/3d-skill-book?model=vector) · 神秘 / 清冷 / 暗调 / 夜景
+[View in 3D](https://neta.art/app/3d-skill-book?lang=en&model=vector) · 神秘 / 清冷 / 暗调 / 夜景
 
-Inspiration · 灵感来源：《几何战争 3》
+Inspiration：《几何战争 3》
 
 <details>
-<summary>Copy prompt · 展开后点击代码块右上角复制</summary>
+<summary>Copy prompt (Chinese)</summary>
 
 ```text
 请交付一个可直接运行的 HTML，用 Three.js 实现可自由环视的「矢量光绘」。固定库版本，程序生成几何与材质，不依赖本地素材。若附参考图，只用它校对构图与光色，不能把图片当作岛屿或背景贴片。
@@ -114,16 +114,16 @@ Y 轴向上，海面 y=0。沿角度 t 取岛岸半径 r=5.3+0.23sin(3t+0.24)+0.
 
 <a name="voxel"></a>
 
-## 体素世界
+## Voxels
 
-[![体素世界](../images/voxel.jpg)](https://neta.art/app/3d-skill-book?model=voxel)
+[![Voxels](../images/voxel.jpg)](https://neta.art/app/3d-skill-book?lang=en&model=voxel)
 
-[View in 3D · 旋转查看](https://neta.art/app/3d-skill-book?model=voxel) · 俏皮 / 自然色 / 日光
+[View in 3D](https://neta.art/app/3d-skill-book?lang=en&model=voxel) · 俏皮 / 自然色 / 日光
 
-Inspiration · 灵感来源：《Teardown》《Cloudpunk》
+Inspiration：《Teardown》《Cloudpunk》
 
 <details>
-<summary>Copy prompt · 展开后点击代码块右上角复制</summary>
+<summary>Copy prompt (Chinese)</summary>
 
 ```text
 请交付一个可直接运行的 HTML，用 Three.js 实现可自由环视的「体素世界」。固定库版本，程序生成几何与材质，不依赖本地素材。若附参考图，只用它校对构图与光色，不能把图片当作岛屿或背景贴片。
@@ -150,16 +150,16 @@ Y 轴向上，海面 y=0。沿角度 t 取岛岸半径 r=5.3+0.23sin(3t+0.24)+0.
 
 <a name="award-artful"></a>
 
-## 迷幻宇宙摇滚
+## Cosmic Rock
 
-[![迷幻宇宙摇滚](../images/award-artful.jpg)](https://neta.art/app/3d-skill-book?model=award-artful)
+[![Cosmic Rock](../images/award-artful.jpg)](https://neta.art/app/3d-skill-book?lang=en&model=award-artful)
 
-[View in 3D · 旋转查看](https://neta.art/app/3d-skill-book?model=award-artful) · 梦幻 / 热烈 / 高饱和 / 夜景
+[View in 3D](https://neta.art/app/3d-skill-book?lang=en&model=award-artful) · 梦幻 / 热烈 / 高饱和 / 夜景
 
-Inspiration · 灵感来源：《The Artful Escape》
+Inspiration：《The Artful Escape》
 
 <details>
-<summary>Copy prompt · 展开后点击代码块右上角复制</summary>
+<summary>Copy prompt (Chinese)</summary>
 
 ```text
 请交付一个可直接运行的 HTML，用 Three.js 实现可自由环视的「迷幻宇宙摇滚」。固定库版本，程序生成几何与材质，不依赖本地素材。若附参考图，只用它校对构图与光色，不能把图片当作岛屿或背景贴片。
@@ -186,16 +186,16 @@ Y 轴向上，海面 y=0。沿角度 t 取岛岸半径 r=5.3+0.23sin(3t+0.24)+0.
 
 <a name="works-laststar"></a>
 
-## 螺夜航标
+## Spiral Beacon
 
-[![螺夜航标](../images/works-laststar.jpg)](https://neta.art/app/3d-skill-book?model=works-laststar)
+[![Spiral Beacon](../images/works-laststar.jpg)](https://neta.art/app/3d-skill-book?lang=en&model=works-laststar)
 
-[View in 3D · 旋转查看](https://neta.art/app/3d-skill-book?model=works-laststar) · 宁静 / 神秘 / 暗调 / 夜景
+[View in 3D](https://neta.art/app/3d-skill-book?lang=en&model=works-laststar) · 宁静 / 神秘 / 暗调 / 夜景
 
-Inspiration · 灵感来源：jiyuan《星铃屿》 · 螺夜航标
+Inspiration：jiyuan《星铃屿》 · 螺夜航标
 
 <details>
-<summary>Copy prompt · 展开后点击代码块右上角复制</summary>
+<summary>Copy prompt (Chinese)</summary>
 
 ```text
 用 Three.js 交付可直接打开、可环视的三维场景「螺夜航标」。采用几何与图形，以螺旋潮纹 · 银色航灯为辨识点。不把参考图贴成背景，也不把模型压成平面。
@@ -217,16 +217,16 @@ Inspiration · 灵感来源：jiyuan《星铃屿》 · 螺夜航标
 
 <a name="nine-pattern"></a>
 
-## 迷幻图案
+## Psychedelic Patterns
 
-[![迷幻图案](../images/nine-pattern.jpg)](https://neta.art/app/3d-skill-book?model=nine-pattern)
+[![Psychedelic Patterns](../images/nine-pattern.jpg)](https://neta.art/app/3d-skill-book?lang=en&model=nine-pattern)
 
-[View in 3D · 旋转查看](https://neta.art/app/3d-skill-book?model=nine-pattern) · 诡异 / 热烈 / 高饱和 / 日光
+[View in 3D](https://neta.art/app/3d-skill-book?lang=en&model=nine-pattern) · 诡异 / 热烈 / 高饱和 / 日光
 
-Inspiration · 灵感来源：插画转 3D · 九种画法
+Inspiration：插画转 3D · 九种画法
 
 <details>
-<summary>Copy prompt · 展开后点击代码块右上角复制</summary>
+<summary>Copy prompt (Chinese)</summary>
 
 ```text
 请交付一个可直接运行的 HTML，用 Three.js 实现可自由环视的「迷幻图案」。固定库版本，程序生成几何与材质，不依赖本地素材。若附参考图，只用它校对构图与光色，不能把图片当作岛屿或背景贴片。
@@ -253,16 +253,16 @@ Y 轴向上，海面 y=0。沿角度 t 取岛岸半径 r=5.3+0.23sin(3t+0.24)+0.
 
 <a name="lowpoly"></a>
 
-## 青柠频率
+## Lime Frequency
 
-[![青柠频率](../images/lowpoly.jpg)](https://neta.art/app/3d-skill-book?model=lowpoly)
+[![Lime Frequency](../images/lowpoly.jpg)](https://neta.art/app/3d-skill-book?lang=en&model=lowpoly)
 
-[View in 3D · 旋转查看](https://neta.art/app/3d-skill-book?model=lowpoly) · 治愈 / 宁静 / 自然色 / 日光
+[View in 3D](https://neta.art/app/3d-skill-book?lang=en&model=lowpoly) · 治愈 / 宁静 / 自然色 / 日光
 
-Inspiration · 灵感来源：jiyuan《星铃屿》 · 青柠频率
+Inspiration：jiyuan《星铃屿》 · 青柠频率
 
 <details>
-<summary>Copy prompt · 展开后点击代码块右上角复制</summary>
+<summary>Copy prompt (Chinese)</summary>
 
 ```text
 用 Three.js 交付可直接打开、可环视的三维场景「青柠频率」。采用几何与图形，以青柠草坡 · 复古天线为辨识点。不把参考图贴成背景，也不把模型压成平面。
@@ -284,16 +284,16 @@ Inspiration · 灵感来源：jiyuan《星铃屿》 · 青柠频率
 
 <a name="firewatch"></a>
 
-## 平涂剪影夕照
+## Sunset Silhouettes
 
-[![平涂剪影夕照](../images/firewatch.jpg)](https://neta.art/app/3d-skill-book?model=firewatch)
+[![Sunset Silhouettes](../images/firewatch.jpg)](https://neta.art/app/3d-skill-book?lang=en&model=firewatch)
 
-[View in 3D · 旋转查看](https://neta.art/app/3d-skill-book?model=firewatch) · 宁静 / 温暖 / 高饱和 / 黄昏暖光
+[View in 3D](https://neta.art/app/3d-skill-book?lang=en&model=firewatch) · 宁静 / 温暖 / 高饱和 / 黄昏暖光
 
-Inspiration · 灵感来源：《看火人》
+Inspiration：《看火人》
 
 <details>
-<summary>Copy prompt · 展开后点击代码块右上角复制</summary>
+<summary>Copy prompt (Chinese)</summary>
 
 ```text
 请交付一个可直接运行的 HTML，用 Three.js 实现可自由环视的「平涂剪影夕照」。固定库版本，程序生成几何与材质，不依赖本地素材。若附参考图，只用它校对构图与光色，不能把图片当作岛屿或背景贴片。

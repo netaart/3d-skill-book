@@ -1,21 +1,21 @@
-[← Home](../README.md) · [中文](../README.zh-CN.md)
+[← Home](../README.md)
 
-# 实物材质 · Materials (20)
+# Materials (20)
 
-[冰雪水晶](#house-ice) · [雪景球](#lab-snowglobe) · [蜜卷灯屿](#house-cream) · [果冻软糖](#house-gummy) · [苔藓森林](#house-moss) · [青花瓷](#house-porcelain) · [双拍岛](#paper) · [大漆漆器](#lab-lacquer) · [发条湾](#house-wood) · [羊毛毡](#folio-wool) · [手工定格布景](#harold) · [白纸雕塑](#papetura) · [彩绘玻璃](#house-stained) · [竹篾编织](#lab-bamboo) · [花信屿 · 星铃邮局](#house-petal) · [美国南方定格童话](#southmidnight) · [微缩](#mini) · [虎灯守渡](#house-ginger) · [黏土](#clay) · [拼布绗缝](#house-quilt)
+[Ice Crystals](#house-ice) · [Snow Globe](#lab-snowglobe) · [Honey Roll Lantern Island](#house-cream) · [Gummy Candy](#house-gummy) · [Moss Forest](#house-moss) · [Blue and White Porcelain](#house-porcelain) · [Double Beat Island](#paper) · [Lacquerware](#lab-lacquer) · [Clockwork Bay](#house-wood) · [Wool Felt](#folio-wool) · [Stop Motion Set](#harold) · [Paper Sculpture](#papetura) · [Stained Glass](#house-stained) · [Woven Bamboo](#lab-bamboo) · [Starbell Post Office](#house-petal) · [Southern Stop Motion](#southmidnight) · [Miniature Island](#mini) · [Tiger Lantern at the Ferry](#house-ginger) · [Clay](#clay) · [Patchwork Quilt](#house-quilt)
 
 <a name="house-ice"></a>
 
-## 冰雪水晶
+## Ice Crystals
 
-[![冰雪水晶](../images/house-ice.jpg)](https://neta.art/app/3d-skill-book?model=house-ice)
+[![Ice Crystals](../images/house-ice.jpg)](https://neta.art/app/3d-skill-book?lang=en&model=house-ice)
 
-[View in 3D · 旋转查看](https://neta.art/app/3d-skill-book?model=house-ice) · 清冷 / 梦幻 / 明亮粉彩 / 日光
+[View in 3D](https://neta.art/app/3d-skill-book?lang=en&model=house-ice) · 清冷 / 梦幻 / 明亮粉彩 / 日光
 
-Inspiration · 灵感来源：原创 · 十六种游戏世界
+Inspiration：原创 · 十六种游戏世界
 
 <details>
-<summary>Copy prompt · 展开后点击代码块右上角复制</summary>
+<summary>Copy prompt (Chinese)</summary>
 
 ```text
 请交付一个可直接运行的 HTML，用 Three.js 实现可自由环视的「冰雪水晶」。固定库版本，程序生成几何与材质，不依赖本地素材。若附参考图，只用它校对构图与光色，不能把图片当作岛屿或背景贴片。
@@ -42,16 +42,16 @@ Y 轴向上，海面 y=0。沿角度 t 取岛岸半径 r=5.3+0.23sin(3t+0.24)+0.
 
 <a name="lab-snowglobe"></a>
 
-## 雪景球
+## Snow Globe
 
-[![雪景球](../images/lab-snowglobe.jpg)](https://neta.art/app/3d-skill-book?model=lab-snowglobe)
+[![Snow Globe](../images/lab-snowglobe.jpg)](https://neta.art/app/3d-skill-book?lang=en&model=lab-snowglobe)
 
-[View in 3D · 旋转查看](https://neta.art/app/3d-skill-book?model=lab-snowglobe) · 梦幻 / 宁静 / 低饱和 / 日光
+[View in 3D](https://neta.art/app/3d-skill-book?lang=en&model=lab-snowglobe) · 梦幻 / 宁静 / 低饱和 / 日光
 
-Inspiration · 灵感来源：Sira《走进雪球》 等 3 件 · Sira · 轻若雨落
+Inspiration：Sira《走进雪球》 等 3 件 · Sira · 轻若雨落
 
 <details>
-<summary>Copy prompt · 展开后点击代码块右上角复制</summary>
+<summary>Copy prompt (Chinese)</summary>
 
 ```text
 请交付一个可直接运行的 HTML，用 Three.js 实现可自由环视的「雪景球」。固定库版本，程序生成几何与材质，不依赖本地素材。若附参考图，只用它校对构图与光色，不能把图片当作岛屿或背景贴片。
@@ -78,16 +78,16 @@ Y 轴向上，海面 y=0。沿角度 t 取岛岸半径 r=5.3+0.23sin(3t+0.24)+0.
 
 <a name="house-cream"></a>
 
-## 蜜卷灯屿
+## Honey Roll Lantern Island
 
-[![蜜卷灯屿](../images/house-cream.jpg)](https://neta.art/app/3d-skill-book?model=house-cream)
+[![Honey Roll Lantern Island](../images/house-cream.jpg)](https://neta.art/app/3d-skill-book?lang=en&model=house-cream)
 
-[View in 3D · 旋转查看](https://neta.art/app/3d-skill-book?model=house-cream) · 治愈 / 温暖 / 明亮粉彩 / 黄昏暖光
+[View in 3D](https://neta.art/app/3d-skill-book?lang=en&model=house-cream) · 治愈 / 温暖 / 明亮粉彩 / 黄昏暖光
 
-Inspiration · 灵感来源：jiyuan《星铃屿》 · 蜜卷灯屿
+Inspiration：jiyuan《星铃屿》 · 蜜卷灯屿
 
 <details>
-<summary>Copy prompt · 展开后点击代码块右上角复制</summary>
+<summary>Copy prompt (Chinese)</summary>
 
 ```text
 用 Three.js 交付可直接打开、可环视的三维场景「蜜卷灯屿」。采用实物材质，以卷纸林冠 · 蜜糖夕照为辨识点。不把参考图贴成背景，也不把模型压成平面。
@@ -109,16 +109,16 @@ Inspiration · 灵感来源：jiyuan《星铃屿》 · 蜜卷灯屿
 
 <a name="house-gummy"></a>
 
-## 果冻软糖
+## Gummy Candy
 
-[![果冻软糖](../images/house-gummy.jpg)](https://neta.art/app/3d-skill-book?model=house-gummy)
+[![Gummy Candy](../images/house-gummy.jpg)](https://neta.art/app/3d-skill-book?lang=en&model=house-gummy)
 
-[View in 3D · 旋转查看](https://neta.art/app/3d-skill-book?model=house-gummy) · 俏皮 / 治愈 / 明亮粉彩 / 日光
+[View in 3D](https://neta.art/app/3d-skill-book?lang=en&model=house-gummy) · 俏皮 / 治愈 / 明亮粉彩 / 日光
 
-Inspiration · 灵感来源：原创 · 十六种游戏世界
+Inspiration：原创 · 十六种游戏世界
 
 <details>
-<summary>Copy prompt · 展开后点击代码块右上角复制</summary>
+<summary>Copy prompt (Chinese)</summary>
 
 ```text
 请交付一个可直接运行的 HTML，用 Three.js 实现可自由环视的「果冻软糖」。固定库版本，程序生成几何与材质，不依赖本地素材。若附参考图，只用它校对构图与光色，不能把图片当作岛屿或背景贴片。
@@ -145,16 +145,16 @@ Y 轴向上，海面 y=0。沿角度 t 取岛岸半径 r=5.3+0.23sin(3t+0.24)+0.
 
 <a name="house-moss"></a>
 
-## 苔藓森林
+## Moss Forest
 
-[![苔藓森林](../images/house-moss.jpg)](https://neta.art/app/3d-skill-book?model=house-moss)
+[![Moss Forest](../images/house-moss.jpg)](https://neta.art/app/3d-skill-book?lang=en&model=house-moss)
 
-[View in 3D · 旋转查看](https://neta.art/app/3d-skill-book?model=house-moss) · 宁静 / 治愈 / 自然色 / 日光
+[View in 3D](https://neta.art/app/3d-skill-book?lang=en&model=house-moss) · 宁静 / 治愈 / 自然色 / 日光
 
-Inspiration · 灵感来源：原创 · 十六种游戏世界
+Inspiration：原创 · 十六种游戏世界
 
 <details>
-<summary>Copy prompt · 展开后点击代码块右上角复制</summary>
+<summary>Copy prompt (Chinese)</summary>
 
 ```text
 请交付一个可直接运行的 HTML，用 Three.js 实现可自由环视的「苔藓森林」。固定库版本，程序生成几何与材质，不依赖本地素材。若附参考图，只用它校对构图与光色，不能把图片当作岛屿或背景贴片。
@@ -181,16 +181,16 @@ Y 轴向上，海面 y=0。沿角度 t 取岛岸半径 r=5.3+0.23sin(3t+0.24)+0.
 
 <a name="house-porcelain"></a>
 
-## 青花瓷
+## Blue and White Porcelain
 
-[![青花瓷](../images/house-porcelain.jpg)](https://neta.art/app/3d-skill-book?model=house-porcelain)
+[![Blue and White Porcelain](../images/house-porcelain.jpg)](https://neta.art/app/3d-skill-book?lang=en&model=house-porcelain)
 
-[View in 3D · 旋转查看](https://neta.art/app/3d-skill-book?model=house-porcelain) · 宁静 / 庄重 / 单色 / 限色 / 日光
+[View in 3D](https://neta.art/app/3d-skill-book?lang=en&model=house-porcelain) · 宁静 / 庄重 / 单色 / 限色 / 日光
 
-Inspiration · 灵感来源：原创 · 十六种游戏世界
+Inspiration：原创 · 十六种游戏世界
 
 <details>
-<summary>Copy prompt · 展开后点击代码块右上角复制</summary>
+<summary>Copy prompt (Chinese)</summary>
 
 ```text
 请交付一个可直接运行的 HTML，用 Three.js 实现可自由环视的「青花瓷」。固定库版本，程序生成几何与材质，不依赖本地素材。若附参考图，只用它校对构图与光色，不能把图片当作岛屿或背景贴片。
@@ -217,16 +217,16 @@ Y 轴向上，海面 y=0。沿角度 t 取岛岸半径 r=5.3+0.23sin(3t+0.24)+0.
 
 <a name="paper"></a>
 
-## 双拍岛
+## Double Beat Island
 
-[![双拍岛](../images/paper.jpg)](https://neta.art/app/3d-skill-book?model=paper)
+[![Double Beat Island](../images/paper.jpg)](https://neta.art/app/3d-skill-book?lang=en&model=paper)
 
-[View in 3D · 旋转查看](https://neta.art/app/3d-skill-book?model=paper) · 俏皮 / 温暖 / 单色 / 限色 / 日光
+[View in 3D](https://neta.art/app/3d-skill-book?lang=en&model=paper) · 俏皮 / 温暖 / 单色 / 限色 / 日光
 
-Inspiration · 灵感来源：jiyuan《星铃屿》 · 双拍岛
+Inspiration：jiyuan《星铃屿》 · 双拍岛
 
 <details>
-<summary>Copy prompt · 展开后点击代码块右上角复制</summary>
+<summary>Copy prompt (Chinese)</summary>
 
 ```text
 用 Three.js 交付可直接打开、可环视的三维场景「双拍岛」。采用实物材质，以红黑剪影 · 海鸟灯塔为辨识点。不把参考图贴成背景，也不把模型压成平面。
@@ -248,16 +248,16 @@ Inspiration · 灵感来源：jiyuan《星铃屿》 · 双拍岛
 
 <a name="lab-lacquer"></a>
 
-## 大漆漆器
+## Lacquerware
 
-[![大漆漆器](../images/lab-lacquer.jpg)](https://neta.art/app/3d-skill-book?model=lab-lacquer)
+[![Lacquerware](../images/lab-lacquer.jpg)](https://neta.art/app/3d-skill-book?lang=en&model=lab-lacquer)
 
-[View in 3D · 旋转查看](https://neta.art/app/3d-skill-book?model=lab-lacquer) · 庄重 / 神秘 / 暗调 / 夜景
+[View in 3D](https://neta.art/app/3d-skill-book?lang=en&model=lab-lacquer) · 庄重 / 神秘 / 暗调 / 夜景
 
-Inspiration · 灵感来源：白蔹《漆间 · 大漆 3D 工坊》 · 白蔹
+Inspiration：白蔹《漆间 · 大漆 3D 工坊》 · 白蔹
 
 <details>
-<summary>Copy prompt · 展开后点击代码块右上角复制</summary>
+<summary>Copy prompt (Chinese)</summary>
 
 ```text
 请交付一个可直接运行的 HTML，用 Three.js 实现可自由环视的「大漆漆器」。固定库版本，程序生成几何与材质，不依赖本地素材。若附参考图，只用它校对构图与光色，不能把图片当作岛屿或背景贴片。
@@ -284,16 +284,16 @@ Y 轴向上，海面 y=0。沿角度 t 取岛岸半径 r=5.3+0.23sin(3t+0.24)+0.
 
 <a name="house-wood"></a>
 
-## 发条湾
+## Clockwork Bay
 
-[![发条湾](../images/house-wood.jpg)](https://neta.art/app/3d-skill-book?model=house-wood)
+[![Clockwork Bay](../images/house-wood.jpg)](https://neta.art/app/3d-skill-book?lang=en&model=house-wood)
 
-[View in 3D · 旋转查看](https://neta.art/app/3d-skill-book?model=house-wood) · 温暖 / 俏皮 / 高饱和 / 日光
+[View in 3D](https://neta.art/app/3d-skill-book?lang=en&model=house-wood) · 温暖 / 俏皮 / 高饱和 / 日光
 
-Inspiration · 灵感来源：jiyuan《星铃屿》 · 发条湾
+Inspiration：jiyuan《星铃屿》 · 发条湾
 
 <details>
-<summary>Copy prompt · 展开后点击代码块右上角复制</summary>
+<summary>Copy prompt (Chinese)</summary>
 
 ```text
 用 Three.js 交付可直接打开、可环视的三维场景「发条湾」。采用实物材质，以彩漆圆顶 · 发条机芯为辨识点。不把参考图贴成背景，也不把模型压成平面。
@@ -315,16 +315,16 @@ Inspiration · 灵感来源：jiyuan《星铃屿》 · 发条湾
 
 <a name="folio-wool"></a>
 
-## 羊毛毡
+## Wool Felt
 
-[![羊毛毡](../images/folio-wool.jpg)](https://neta.art/app/3d-skill-book?model=folio-wool)
+[![Wool Felt](../images/folio-wool.jpg)](https://neta.art/app/3d-skill-book?lang=en&model=folio-wool)
 
-[View in 3D · 旋转查看](https://neta.art/app/3d-skill-book?model=folio-wool) · 温暖 / 治愈 / 自然色 / 日光
+[View in 3D](https://neta.art/app/3d-skill-book?lang=en&model=folio-wool) · 温暖 / 治愈 / 自然色 / 日光
 
-Inspiration · 灵感来源：自制 · 3D 风格库
+Inspiration：自制 · 3D 风格库
 
 <details>
-<summary>Copy prompt · 展开后点击代码块右上角复制</summary>
+<summary>Copy prompt (Chinese)</summary>
 
 ```text
 请交付一个可直接运行的 HTML，用 Three.js 实现可自由环视的「羊毛毡」。固定库版本，程序生成几何与材质，不依赖本地素材。若附参考图，只用它校对构图与光色，不能把图片当作岛屿或背景贴片。
@@ -351,16 +351,16 @@ Y 轴向上，海面 y=0。沿角度 t 取岛岸半径 r=5.3+0.23sin(3t+0.24)+0.
 
 <a name="harold"></a>
 
-## 手工定格布景
+## Stop Motion Set
 
-[![手工定格布景](../images/harold.jpg)](https://neta.art/app/3d-skill-book?model=harold)
+[![Stop Motion Set](../images/harold.jpg)](https://neta.art/app/3d-skill-book?lang=en&model=harold)
 
-[View in 3D · 旋转查看](https://neta.art/app/3d-skill-book?model=harold) · 怀旧 / 温暖 / 自然色 / 日光
+[View in 3D](https://neta.art/app/3d-skill-book?lang=en&model=harold) · 怀旧 / 温暖 / 自然色 / 日光
 
-Inspiration · 灵感来源：《Harold Halibut》
+Inspiration：《Harold Halibut》
 
 <details>
-<summary>Copy prompt · 展开后点击代码块右上角复制</summary>
+<summary>Copy prompt (Chinese)</summary>
 
 ```text
 请交付一个可直接运行的 HTML，用 Three.js 实现可自由环视的「手工定格布景」。固定库版本，程序生成几何与材质，不依赖本地素材。若附参考图，只用它校对构图与光色，不能把图片当作岛屿或背景贴片。
@@ -387,16 +387,16 @@ Y 轴向上，海面 y=0。沿角度 t 取岛岸半径 r=5.3+0.23sin(3t+0.24)+0.
 
 <a name="papetura"></a>
 
-## 白纸雕塑
+## Paper Sculpture
 
-[![白纸雕塑](../images/papetura.jpg)](https://neta.art/app/3d-skill-book?model=papetura)
+[![Paper Sculpture](../images/papetura.jpg)](https://neta.art/app/3d-skill-book?lang=en&model=papetura)
 
-[View in 3D · 旋转查看](https://neta.art/app/3d-skill-book?model=papetura) · 宁静 / 梦幻 / 低饱和 / 黄昏暖光
+[View in 3D](https://neta.art/app/3d-skill-book?lang=en&model=papetura) · 宁静 / 梦幻 / 低饱和 / 黄昏暖光
 
-Inspiration · 灵感来源：《Papetura》
+Inspiration：《Papetura》
 
 <details>
-<summary>Copy prompt · 展开后点击代码块右上角复制</summary>
+<summary>Copy prompt (Chinese)</summary>
 
 ```text
 请交付一个可直接运行的 HTML，用 Three.js 实现可自由环视的「白纸雕塑」。固定库版本，程序生成几何与材质，不依赖本地素材。若附参考图，只用它校对构图与光色，不能把图片当作岛屿或背景贴片。
@@ -423,16 +423,16 @@ Y 轴向上，海面 y=0。沿角度 t 取岛岸半径 r=5.3+0.23sin(3t+0.24)+0.
 
 <a name="house-stained"></a>
 
-## 彩绘玻璃
+## Stained Glass
 
-[![彩绘玻璃](../images/house-stained.jpg)](https://neta.art/app/3d-skill-book?model=house-stained)
+[![Stained Glass](../images/house-stained.jpg)](https://neta.art/app/3d-skill-book?lang=en&model=house-stained)
 
-[View in 3D · 旋转查看](https://neta.art/app/3d-skill-book?model=house-stained) · 梦幻 / 庄重 / 高饱和 / 夜景
+[View in 3D](https://neta.art/app/3d-skill-book?lang=en&model=house-stained) · 梦幻 / 庄重 / 高饱和 / 夜景
 
-Inspiration · 灵感来源：原创 · 十六种游戏世界
+Inspiration：原创 · 十六种游戏世界
 
 <details>
-<summary>Copy prompt · 展开后点击代码块右上角复制</summary>
+<summary>Copy prompt (Chinese)</summary>
 
 ```text
 请交付一个可直接运行的 HTML，用 Three.js 实现可自由环视的「彩绘玻璃」。固定库版本，程序生成几何与材质，不依赖本地素材。若附参考图，只用它校对构图与光色，不能把图片当作岛屿或背景贴片。
@@ -459,16 +459,16 @@ Y 轴向上，海面 y=0。沿角度 t 取岛岸半径 r=5.3+0.23sin(3t+0.24)+0.
 
 <a name="lab-bamboo"></a>
 
-## 竹篾编织
+## Woven Bamboo
 
-[![竹篾编织](../images/lab-bamboo.jpg)](https://neta.art/app/3d-skill-book?model=lab-bamboo)
+[![Woven Bamboo](../images/lab-bamboo.jpg)](https://neta.art/app/3d-skill-book?lang=en&model=lab-bamboo)
 
-[View in 3D · 旋转查看](https://neta.art/app/3d-skill-book?model=lab-bamboo) · 温暖 / 怀旧 / 自然色 / 黄昏暖光
+[View in 3D](https://neta.art/app/3d-skill-book?lang=en&model=lab-bamboo) · 温暖 / 怀旧 / 自然色 / 黄昏暖光
 
-Inspiration · 灵感来源：Gaudik《潮汕竹篾灯笼》 等 3 件 · Gaudik
+Inspiration：Gaudik《潮汕竹篾灯笼》 等 3 件 · Gaudik
 
 <details>
-<summary>Copy prompt · 展开后点击代码块右上角复制</summary>
+<summary>Copy prompt (Chinese)</summary>
 
 ```text
 请交付一个可直接运行的 HTML，用 Three.js 实现可自由环视的「竹篾编织」。固定库版本，程序生成几何与材质，不依赖本地素材。若附参考图，只用它校对构图与光色，不能把图片当作岛屿或背景贴片。
@@ -495,16 +495,16 @@ Y 轴向上，海面 y=0。沿角度 t 取岛岸半径 r=5.3+0.23sin(3t+0.24)+0.
 
 <a name="house-petal"></a>
 
-## 花信屿 · 星铃邮局
+## Starbell Post Office
 
-[![花信屿 · 星铃邮局](../images/house-petal.jpg)](https://neta.art/app/3d-skill-book?model=house-petal)
+[![Starbell Post Office](../images/house-petal.jpg)](https://neta.art/app/3d-skill-book?lang=en&model=house-petal)
 
-[View in 3D · 旋转查看](https://neta.art/app/3d-skill-book?model=house-petal) · 治愈 / 梦幻 / 明亮粉彩 / 日光
+[View in 3D](https://neta.art/app/3d-skill-book?lang=en&model=house-petal) · 治愈 / 梦幻 / 明亮粉彩 / 日光
 
-Inspiration · 灵感来源：jiyuan《星铃屿》 · 花信屿 · 星铃邮局
+Inspiration：jiyuan《星铃屿》 · 花信屿 · 星铃邮局
 
 <details>
-<summary>Copy prompt · 展开后点击代码块右上角复制</summary>
+<summary>Copy prompt (Chinese)</summary>
 
 ```text
 用 Three.js 交付可直接打开、可环视的三维场景「花信屿 · 星铃邮局」。采用实物材质，以桃红树冠 · 糖果水岸为辨识点。不把参考图贴成背景，也不把模型压成平面。
@@ -526,16 +526,16 @@ Inspiration · 灵感来源：jiyuan《星铃屿》 · 花信屿 · 星铃邮局
 
 <a name="southmidnight"></a>
 
-## 美国南方定格童话
+## Southern Stop Motion
 
-[![美国南方定格童话](../images/southmidnight.jpg)](https://neta.art/app/3d-skill-book?model=southmidnight)
+[![Southern Stop Motion](../images/southmidnight.jpg)](https://neta.art/app/3d-skill-book?lang=en&model=southmidnight)
 
-[View in 3D · 旋转查看](https://neta.art/app/3d-skill-book?model=southmidnight) · 怀旧 / 神秘 / 低饱和 / 黄昏暖光
+[View in 3D](https://neta.art/app/3d-skill-book?lang=en&model=southmidnight) · 怀旧 / 神秘 / 低饱和 / 黄昏暖光
 
-Inspiration · 灵感来源：《South of Midnight》
+Inspiration：《South of Midnight》
 
 <details>
-<summary>Copy prompt · 展开后点击代码块右上角复制</summary>
+<summary>Copy prompt (Chinese)</summary>
 
 ```text
 请交付一个可直接运行的 HTML，用 Three.js 实现可自由环视的「美国南方定格童话」。固定库版本，程序生成几何与材质，不依赖本地素材。若附参考图，只用它校对构图与光色，不能把图片当作岛屿或背景贴片。
@@ -562,16 +562,16 @@ Y 轴向上，海面 y=0。沿角度 t 取岛岸半径 r=5.3+0.23sin(3t+0.24)+0.
 
 <a name="mini"></a>
 
-## 微缩
+## Miniature Island
 
-[![微缩](../images/mini.jpg)](https://neta.art/app/3d-skill-book?model=mini)
+[![Miniature Island](../images/mini.jpg)](https://neta.art/app/3d-skill-book?lang=en&model=mini)
 
-[View in 3D · 旋转查看](https://neta.art/app/3d-skill-book?model=mini) · 治愈 / 温暖 / 自然色 / 日光
+[View in 3D](https://neta.art/app/3d-skill-book?lang=en&model=mini) · 治愈 / 温暖 / 自然色 / 日光
 
-Inspiration · 灵感来源：《Tiny Glade》《Dorfromantik》
+Inspiration：《Tiny Glade》《Dorfromantik》
 
 <details>
-<summary>Copy prompt · 展开后点击代码块右上角复制</summary>
+<summary>Copy prompt (Chinese)</summary>
 
 ```text
 请交付一个可直接运行的 HTML，用 Three.js 实现可自由环视的「微缩」。固定库版本，程序生成几何与材质，不依赖本地素材。若附参考图，只用它校对构图与光色，不能把图片当作岛屿或背景贴片。
@@ -598,16 +598,16 @@ Y 轴向上，海面 y=0。沿角度 t 取岛岸半径 r=5.3+0.23sin(3t+0.24)+0.
 
 <a name="house-ginger"></a>
 
-## 虎灯守渡
+## Tiger Lantern at the Ferry
 
-[![虎灯守渡](../images/house-ginger.jpg)](https://neta.art/app/3d-skill-book?model=house-ginger)
+[![Tiger Lantern at the Ferry](../images/house-ginger.jpg)](https://neta.art/app/3d-skill-book?lang=en&model=house-ginger)
 
-[View in 3D · 旋转查看](https://neta.art/app/3d-skill-book?model=house-ginger) · 温暖 / 俏皮 / 高饱和 / 日光
+[View in 3D](https://neta.art/app/3d-skill-book?lang=en&model=house-ginger) · 温暖 / 俏皮 / 高饱和 / 日光
 
-Inspiration · 灵感来源：jiyuan《星铃屿》 · 虎灯守渡
+Inspiration：jiyuan《星铃屿》 · 虎灯守渡
 
 <details>
-<summary>Copy prompt · 展开后点击代码块右上角复制</summary>
+<summary>Copy prompt (Chinese)</summary>
 
 ```text
 用 Three.js 交付可直接打开、可环视的三维场景「虎灯守渡」。采用实物材质，以虎纹纸灯 · 红绸渡口为辨识点。不把参考图贴成背景，也不把模型压成平面。
@@ -629,16 +629,16 @@ Inspiration · 灵感来源：jiyuan《星铃屿》 · 虎灯守渡
 
 <a name="clay"></a>
 
-## 黏土
+## Clay
 
-[![黏土](../images/clay.jpg)](https://neta.art/app/3d-skill-book?model=clay)
+[![Clay](../images/clay.jpg)](https://neta.art/app/3d-skill-book?lang=en&model=clay)
 
-[View in 3D · 旋转查看](https://neta.art/app/3d-skill-book?model=clay) · 俏皮 / 温暖 / 自然色 / 日光
+[View in 3D](https://neta.art/app/3d-skill-book?lang=en&model=clay) · 俏皮 / 温暖 / 自然色 / 日光
 
-Inspiration · 灵感来源：《Hylics 2》《The Dream Machine》
+Inspiration：《Hylics 2》《The Dream Machine》
 
 <details>
-<summary>Copy prompt · 展开后点击代码块右上角复制</summary>
+<summary>Copy prompt (Chinese)</summary>
 
 ```text
 请交付一个可直接运行的 HTML，用 Three.js 实现可自由环视的「黏土」。固定库版本，程序生成几何与材质，不依赖本地素材。若附参考图，只用它校对构图与光色，不能把图片当作岛屿或背景贴片。
@@ -665,16 +665,16 @@ Y 轴向上，海面 y=0。沿角度 t 取岛岸半径 r=5.3+0.23sin(3t+0.24)+0.
 
 <a name="house-quilt"></a>
 
-## 拼布绗缝
+## Patchwork Quilt
 
-[![拼布绗缝](../images/house-quilt.jpg)](https://neta.art/app/3d-skill-book?model=house-quilt)
+[![Patchwork Quilt](../images/house-quilt.jpg)](https://neta.art/app/3d-skill-book?lang=en&model=house-quilt)
 
-[View in 3D · 旋转查看](https://neta.art/app/3d-skill-book?model=house-quilt) · 温暖 / 怀旧 / 自然色 / 日光
+[View in 3D](https://neta.art/app/3d-skill-book?lang=en&model=house-quilt) · 温暖 / 怀旧 / 自然色 / 日光
 
-Inspiration · 灵感来源：原创 · 十六种游戏世界
+Inspiration：原创 · 十六种游戏世界
 
 <details>
-<summary>Copy prompt · 展开后点击代码块右上角复制</summary>
+<summary>Copy prompt (Chinese)</summary>
 
 ```text
 请交付一个可直接运行的 HTML，用 Three.js 实现可自由环视的「拼布绗缝」。固定库版本，程序生成几何与材质，不依赖本地素材。若附参考图，只用它校对构图与光色，不能把图片当作岛屿或背景贴片。
