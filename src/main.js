@@ -26,7 +26,16 @@ const option = (d) => new Option(`${d.name} · ${d.id}`, d.id);
 function openEntry(d) {
   $('title').textContent = d.name;
   $('credit').textContent = [d.ref, ...d.authors].join(' · ');
-  $('prompt').textContent = d.prompt;
+  // Text remains identical when copied; source links also work without copying.
+  const parts = d.prompt.split(/(https:\/\/github\.com\/netaart\/3d-skill-book\/blob\/[^\s]+)/g);
+  $('prompt').replaceChildren(...parts.map((part, i) => {
+    if (i % 2 === 0) return part;
+    const link = document.createElement('a');
+    link.textContent = link.href = part;
+    link.target = '_blank';
+    link.rel = 'noopener noreferrer';
+    return link;
+  }));
   $('copy').textContent = text('Copy prompt', '复制提示词');
   $('live').href =
     `https://neta.art/app/3d-skill-book?lang=${document.documentElement.lang}&model=${d.id}`;

@@ -10,6 +10,8 @@ Explore 165 orbitable Three.js scenes, from bold ink to paper craft. All 150 dis
 
 [English JSON](prompts.en.json) · [Chinese JSON](prompts.json) · [CC BY 4.0 / MIT](LICENSE)
 
+Each prompt links to [scene-specific source references](tools/references.py) at the relevant declarations. “Related techniques” points to reusable code, not a complete implementation of that scene.
+
 ## Run the source edition
 
 [![Local WebGL renders](src/preview.jpg)](src/README.md)

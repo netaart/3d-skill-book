@@ -2,6 +2,7 @@
 import json
 import re
 from pathlib import Path
+from references import prefix
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -43,6 +44,10 @@ def check():
         pages = ''.join(read(ROOT / name) for name in categories)
         for row in data:
             key = row['id']
+            source = prefix(key, data is zh)
+            require(row['prompt'].startswith(source), f'Wrong reference: {key}')
+            for link in re.findall(r'https://github.com/[^\s]+',source):
+                require(f']({link})' in pages, f'Missing source link: {key}')
             require(f'name="{key}"' in pages and row['prompt'] in pages, f'Stale docs: {key}')
     for a, b in zip(zh, en, strict=True):
         key = a['id']

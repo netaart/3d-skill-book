@@ -10,3 +10,5 @@ Report issues with a scene ID, expected result, device, browser and steps to rep
 4. For code changes, explain the behavior and test it in a WebGL 2 browser. Include a before/after screenshot for visual changes.
 
 Submit only contributions you can license under the applicable [terms](LICENSE).
+
+For new scenes, add the matching function names in `tools/references.py`, then run `python3 tools/references.py` before rebuilding. Only mark a scene runnable if it has a working local model selector. Keep the pinned commit and line numbers consistent.

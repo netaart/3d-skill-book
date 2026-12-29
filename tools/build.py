@@ -1,5 +1,6 @@
 import json,re
 from pathlib import Path
+from references import RUNNABLE, prefix
 root=Path(__file__).resolve().parents[1]
 data=json.loads((root/'prompts.json').read_text(encoding='utf8'))
 styles={'卡通渲染':'Toon','绘画渲染':'Painterly','实物材质':'Materials','写实与光影':'Lighting','像素与复古成像':'Retro','几何与图形':'Geometry','线稿与版画':'Linework'}
@@ -38,6 +39,11 @@ for zh in (True,False):
   s+=' · '.join(f"[{title(x)}{(' · '+x['id']) if sum(title(y)==title(x) for y in rows)>1 else ''}](#{x['id']})" for x in rows)+'\n\n'
   for x in rows:
    id=x['id']; assert re.fullmatch('[a-z0-9-]+',id) and (root/image(id)).is_file() and x['prompt'] and '```' not in x['prompt']
+   refs=prefix(id,zh)
+   if not entry(x)['prompt'].startswith(refs):
+    raise ValueError(f'Run python3 tools/references.py to sync references for {id}')
+   reference_links=' · '.join(f'[`{fn}`]({url_})' for fn,url_ in (line.split(': ',1) for line in refs.strip().splitlines()[1:]))
+   reference_type=t('可运行示例','Runnable example') if id in RUNNABLE else t('参考技法','Related techniques')
    credit=' · '.join([entry(x)['ref']]+[a for a in entry(x)['authors'] if zh or a not in entry(x)['ref']])
    s+=f'''<a name="{id}"></a>
 
@@ -48,6 +54,8 @@ for zh in (True,False):
 [{t('旋转查看','View in 3D')}]({url}&model={id}) · {' / '.join(entry(x)['tags'])}
 
 {t('灵感来源：','Inspiration: ')}{credit}
+
+**{reference_type}** · {reference_links}
 
 <details>
 <summary>{t('展开后点击代码块右上角复制','Show English prompt · Copy from the code block')}</summary>
@@ -72,6 +80,8 @@ for zh in (True,False):
 {t(f'从重墨漫画到手工纸艺，探索 {len(data)} 个可旋转的 Three.js 场景。共有 {unique} 份不同的提示词，每份都有中文原文和英文译文。{len(data)-unique} 个星铃屿条目与对应的钟楼场景共用提示词。',f'Explore {len(data)} orbitable Three.js scenes, from bold ink to paper craft. All {unique} distinct prompts are available in English and Chinese. {len(data)-unique} Starbell entries reuse the prompts of their matching clocktower scenes.')}
 
 [English JSON](prompts.en.json) · [{t('中文原文 JSON','Chinese JSON')}](prompts.json) · [CC BY 4.0 / MIT](LICENSE)
+
+{t('每条提示词都附有[按场景匹配的源码](tools/references.py)，链接定位到具体函数。标注“参考技法”的条目只提供相关实现，不是该场景的完整源码。','Each prompt links to [scene-specific source references](tools/references.py) at the relevant declarations. “Related techniques” points to reusable code, not a complete implementation of that scene.')}
 
 ## {t('运行源码版','Run the source edition')}
 

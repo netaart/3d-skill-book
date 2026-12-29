@@ -10,6 +10,8 @@
 
 [English JSON](prompts.en.json) · [中文原文 JSON](prompts.json) · [CC BY 4.0 / MIT](LICENSE)
 
+每条提示词都附有[按场景匹配的源码](tools/references.py)，链接定位到具体函数。标注“参考技法”的条目只提供相关实现，不是该场景的完整源码。
+
 ## 运行源码版
 
 [![本地实时渲染截图](src/preview.jpg)](src/README.zh-CN.md)
