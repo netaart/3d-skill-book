@@ -1,4 +1,4 @@
-3D Skill Book · 钟楼百景
+3D Skill Book
 Copyright (c) 2026 Neta and the respective credited contributors.
 
 Content — Creative Commons Attribution 4.0 International (CC BY 4.0)
@@ -14,13 +14,13 @@ the license, and indicate changes. Do not imply endorsement.
 Suggested attribution: “3D Skill Book — Neta, https://github.com/netaart/3d-skill-book,
 CC BY 4.0”, plus the relevant entry ID and original credits.
 
-Code — The original build tools under tools/ are licensed under the MIT
-License, reproduced in tools/LICENSE.
+Code — Original source files in src/ and tools/ are available under the
+MIT License reproduced in src/LICENSE and tools/LICENSE. This includes the
+procedural geometry generators. The bundled Three.js files in src/world/lib/
+retain their original MIT notice in src/world/lib/LICENSE.txt. The Neta splash
+and brand marks in src/neta-splash/ are excluded from these grants; no rights
+to the marks are granted. The viewer works without the optional splash.
 
 Third-party works cited as inspiration, trademarks, external linked assets,
-the hosted player and 3D models are not licensed by this repository.
+the full hosted player and external 3D model packs are not licensed by this repository.
 Inspiration credits do not imply endorsement or authorship of the prompts.
-
-内容采用 CC BY 4.0，包括提示词、中英文译文、自有元数据、预览图和文档。
-使用时请保留项目及条目署名、许可链接并注明修改。构建工具采用 MIT。
-本许可不涵盖所引用的第三方原作、商标、外部资源、在线播放器和三维模型。

@@ -4,11 +4,25 @@
 
 [![Stars](https://img.shields.io/github/stars/netaart/3d-skill-book?style=social&label=Stars)](https://github.com/netaart/3d-skill-book) ![Scenes](https://img.shields.io/badge/scenes-165-16796c) ![Three.js](https://img.shields.io/badge/Three.js-WebGL2-222222)
 
-[Chinese edition](README.zh-CN.md) · [Live gallery](https://neta.art/app/3d-skill-book?lang=en) · [Prompt data](prompts.en.json) · [Contribute](CONTRIBUTING.md)
+[Chinese edition](README.zh-CN.md) · [Live gallery](https://neta.art/app/3d-skill-book?lang=en) · [Prompt data](prompts.en.json) · [Contribute](CONTRIBUTING.md) · [Source guide](src/README.md)
 
 Explore 165 orbitable Three.js scenes, from bold ink to paper craft. All 150 distinct prompts are available in English and Chinese. 15 Starbell entries reuse the prompts of their matching clocktower scenes.
 
 [English JSON](prompts.en.json) · [Chinese JSON](prompts.json) · [CC BY 4.0 / MIT](LICENSE)
+
+## Run the source edition
+
+[![Local WebGL renders](src/preview.jpg)](src/README.md)
+
+Four procedural builds, seven live modes, editable shaders, the full bilingual gallery and a reference-image color lab. Requires Python 3.10+ and a WebGL 2 browser. No API key or frontend install.
+
+```sh
+git clone https://github.com/netaart/3d-skill-book.git
+cd 3d-skill-book
+python3 -m http.server 8080 --bind 127.0.0.1
+```
+
+[Open the local viewer](http://127.0.0.1:8080/src/?lang=en) · [Scene entry](src/scene.js) · [Clocktower geometry](src/world/tower.js) · [Shaders](src/world/lens.js)
 
 ## Featured · Click a preview for its prompt
 
@@ -42,6 +56,6 @@ Style | Count | Examples
 
 ## Credits and licensing
 
-Thanks to Xixi and the creators credited in each entry. This collection includes prompts and previews, not the player or models.
+Thanks to Xixi and the creators credited in each entry. The source edition reuses production modeling and rendering modules. The full hosted player and external model packs are not included.
 
-Prompts, translations, previews and documentation: [CC BY 4.0](LICENSE). Original build tools: [MIT](tools/LICENSE). Retain entry credits and indicate changes. Third-party source works and trademarks are excluded.
+Prompts, translations, previews and documentation: [CC BY 4.0](LICENSE). Original sample code and tools: [MIT](src/LICENSE). Retain entry credits and indicate changes. Third-party source works and trademarks are excluded.

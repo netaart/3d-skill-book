@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>3D Skill Book · Source edition</title>
+    <link rel="icon" href="../images/mini.jpg" />
+    <link href="style.css" rel="stylesheet" />
+    <script type="module" src="main.js"></script>
+    <link rel="stylesheet" href="neta-splash/neta-splash.css" />
+  </head>
+  <body>
+    <div id="neta-splash" aria-hidden="true"><img alt="" src="neta-splash/logo.svg" /></div>
+    <script src="neta-splash/neta-splash.js"></script>
+    <header>
+      <b>3D Skill Book</b><span>Source edition</span><a href="?lang=en">English</a
+      ><a href="?lang=zh-CN" lang="zh-CN">中文</a>
+    </header>
+    <main>
+      <section id="studio">
+        <div class="bar">
+          <label
+            ><span id="modelLabel">Model</span>
+            <select id="model"></select></label
+          ><select id="pass" aria-label="Render pass">
+            <option value="final">Final</option>
+            <option value="clay">Clay</option>
+            <option value="normals">Normals</option>
+            <option value="wire">Wireframe</option></select
+          ><button id="reset">Reset</button><button id="play">Play</button>
+        </div>
+        <canvas id="viewport" aria-label="Interactive clocktower"></canvas>
+        <p id="hint">Drag to orbit. Pinch or scroll to zoom.</p>
+      </section>
+      <section>
+        <h2 id="compare">Reference comparison</h2>
+        <div class="bar">
+          <select id="a" aria-label="A"></select
+          ><select id="b" aria-label="B"></select>
+        </div>
+        <canvas id="wipe" width="590" height="480"></canvas
+        ><input type="range" id="split" min="0" max="100" value="50" aria-label="Wipe" />
+        <p id="reading"></p>
+      </section>
+    </main>
+    <section class="catalog">
+      <div class="bar">
+        <h2 id="gallery">Gallery</h2>
+        <input type="search" placeholder="Search scenes" aria-label="Search" id="query" /><output
+          id="count"
+        ></output>
+      </div>
+      <div id="cards"></div>
+    </section>
+    <dialog>
+      <form method="dialog"><button value="close" aria-label="Close">×</button></form>
+      <h2 id="title"></h2>
+      <p id="credit"></p>
+      <button id="copy">Copy prompt</button>
+      <a id="live" target="_blank" rel="noopener noreferrer">Hosted scene ↗</a>
+      <pre id="prompt"></pre>
+    </dialog>
+  </body>
+</html>
