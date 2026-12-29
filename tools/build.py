@@ -69,9 +69,7 @@ for zh in (True,False):
 '''
   save(f'docs/{en}{suffix}',s)
  switch='[英文版](README.md)' if zh else '[Chinese edition](README.zh-CN.md)'
- s=f'''[![{t('钟楼岛','Clocktower Island')}](images/cover.jpg)]({url})
-
-# {t('钟楼百景','3D Skill Book')}
+ s=f'''# [![{t('钟楼百景','3D Skill Book')}]({t('images/banner.zh-CN.jpg','images/banner.jpg')})]({url})
 
 [![{t('收藏数','Stars')}](https://img.shields.io/github/stars/{repo}?style=social&label={t('%E6%94%B6%E8%97%8F','Stars')}&cacheSeconds=300)](https://github.com/{repo}) ![{t('场景','Scenes')}](https://img.shields.io/badge/{t('%E5%9C%BA%E6%99%AF','scenes')}-{len(data)}-16796c) ![Three.js](https://img.shields.io/badge/Three.js-WebGL2-222222)
 
@@ -83,9 +81,12 @@ for zh in (True,False):
 
 {t('每条提示词都附有[按场景匹配的源码](tools/references.py)，链接定位到具体函数。标注“参考技法”的条目只提供相关实现，不是该场景的完整源码。','Each prompt links to [scene-specific source references](tools/references.py) at the relevant declarations. “Related techniques” points to reusable code, not a complete implementation of that scene.')}
 
-## {t('运行源码版','Run the source edition')}
+## {t('精选 · 点击图片查看提示词','Featured · Click a preview for its prompt')}
 
-[![{t('本地实时渲染截图','Local WebGL renders')}](src/preview.jpg)](src/README{suffix})
+'''
+ for keys in [['works-slack','ink','house-ginger'],['mini','pastel','house-fungi']]:
+  items=[byid[k] for k in keys];s+=' | '.join(title(x) for x in items)+'\n:---: | :---: | :---:\n'+' | '.join(f"[![{title(x)}]({image(x['id'])})]({link(x)})" for x in items)+'\n'+' | '.join(f"[{t('查看三维场景','View in 3D')} ↗]({url}&model={x['id']})" for x in items)+'\n\n'
+ s+=f'''## {t('运行源码版','Run the source edition')}
 
 {t('包含四组程序化建模、七个实时模式、可编辑的着色器、全部双语图鉴和参考图取色对比。使用 Python 3.10+ 和 WebGL 2 浏览器，无需密钥或安装前端依赖。','Four procedural builds, seven live modes, editable shaders, the full bilingual gallery and a reference-image color lab. Requires Python 3.10+ and a WebGL 2 browser. No API key or frontend install.')}
 
@@ -97,11 +98,7 @@ python3 -m http.server 8080 --bind 127.0.0.1
 
 [{t('打开本地示例','Open the local viewer')}](http://127.0.0.1:8080/src/?lang={t('zh-CN','en')}) · [{t('渲染入口','Scene entry')}](src/scene.js) · [{t('钟楼几何','Clocktower geometry')}](src/world/tower.js) · [{t('着色器','Shaders')}](src/world/lens.js)
 
-## {t('精选 · 点击图片查看提示词','Featured · Click a preview for its prompt')}
-
 '''
- for keys in [['works-slack','ink','house-ginger'],['mini','pastel','house-fungi']]:
-  items=[byid[k] for k in keys];s+=' | '.join(title(x) for x in items)+'\n:---: | :---: | :---:\n'+' | '.join(f"[![{title(x)}]({image(x['id'])})]({link(x)})" for x in items)+'\n'+' | '.join(f"[{t('查看三维场景','View in 3D')} ↗]({url}&model={x['id']})" for x in items)+'\n\n'
  s+=t('## 全部提示词','## All prompts')+'\n\n'+t('流派 | 数量 | 示例','Style | Count | Examples')+'\n---|---:|---\n'
  for fam,en in styles.items():
   rows=[x for x in data if x['fam']==fam];s+=f'[{t(fam,en)}](docs/{en}{suffix}) | {len(rows)} | '+ ' · '.join(title(x) for x in rows[:3])+'\n'

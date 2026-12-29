@@ -1,6 +1,4 @@
-[![钟楼岛](images/cover.jpg)](https://neta.art/app/3d-skill-book?lang=zh-CN)
-
-# 钟楼百景
+# [![钟楼百景](images/banner.zh-CN.jpg)](https://neta.art/app/3d-skill-book?lang=zh-CN)
 
 [![收藏数](https://img.shields.io/github/stars/netaart/3d-skill-book?style=social&label=%E6%94%B6%E8%97%8F&cacheSeconds=300)](https://github.com/netaart/3d-skill-book) ![场景](https://img.shields.io/badge/%E5%9C%BA%E6%99%AF-165-16796c) ![Three.js](https://img.shields.io/badge/Three.js-WebGL2-222222)
 
@@ -11,20 +9,6 @@
 [English JSON](prompts.en.json) · [中文原文 JSON](prompts.json) · [CC BY 4.0 / MIT](LICENSE)
 
 每条提示词都附有[按场景匹配的源码](tools/references.py)，链接定位到具体函数。标注“参考技法”的条目只提供相关实现，不是该场景的完整源码。
-
-## 运行源码版
-
-[![本地实时渲染截图](src/preview.jpg)](src/README.zh-CN.md)
-
-包含四组程序化建模、七个实时模式、可编辑的着色器、全部双语图鉴和参考图取色对比。使用 Python 3.10+ 和 WebGL 2 浏览器，无需密钥或安装前端依赖。
-
-```sh
-git clone https://github.com/netaart/3d-skill-book.git
-cd 3d-skill-book
-python3 -m http.server 8080 --bind 127.0.0.1
-```
-
-[打开本地示例](http://127.0.0.1:8080/src/?lang=zh-CN) · [渲染入口](src/scene.js) · [钟楼几何](src/world/tower.js) · [着色器](src/world/lens.js)
 
 ## 精选 · 点击图片查看提示词
 
@@ -37,6 +21,18 @@ python3 -m http.server 8080 --bind 127.0.0.1
 :---: | :---: | :---:
 [![微缩](images/mini.jpg)](docs/Materials.zh-CN.md#mini) | [![迟到的星期日](images/pastel.jpg)](docs/Painterly.zh-CN.md#pastel) | [![萤灯深林](images/house-fungi.jpg)](docs/Lighting.zh-CN.md#house-fungi)
 [查看三维场景 ↗](https://neta.art/app/3d-skill-book?lang=zh-CN&model=mini) | [查看三维场景 ↗](https://neta.art/app/3d-skill-book?lang=zh-CN&model=pastel) | [查看三维场景 ↗](https://neta.art/app/3d-skill-book?lang=zh-CN&model=house-fungi)
+
+## 运行源码版
+
+包含四组程序化建模、七个实时模式、可编辑的着色器、全部双语图鉴和参考图取色对比。使用 Python 3.10+ 和 WebGL 2 浏览器，无需密钥或安装前端依赖。
+
+```sh
+git clone https://github.com/netaart/3d-skill-book.git
+cd 3d-skill-book
+python3 -m http.server 8080 --bind 127.0.0.1
+```
+
+[打开本地示例](http://127.0.0.1:8080/src/?lang=zh-CN) · [渲染入口](src/scene.js) · [钟楼几何](src/world/tower.js) · [着色器](src/world/lens.js)
 
 ## 全部提示词
 
