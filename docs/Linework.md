@@ -8,9 +8,9 @@
 
 ## 铜版画
 
-[![铜版画](../images/etch.jpg)](https://neta.art/w/jiyuan/3d/skill-book?model=etch)
+[![铜版画](../images/etch.jpg)](https://neta.art/app/3d-skill-book?model=etch)
 
-[View in 3D · 旋转查看](https://neta.art/w/jiyuan/3d/skill-book?model=etch) · 怀旧 / 庄重 / 单色 / 限色 / 日光
+[View in 3D · 旋转查看](https://neta.art/app/3d-skill-book?model=etch) · 怀旧 / 庄重 / 单色 / 限色 / 日光
 
 Inspiration · 灵感来源：自制 · 3D 风格库
 
@@ -44,9 +44,9 @@ Y 轴向上，海面 y=0。沿角度 t 取岛岸半径 r=5.3+0.23sin(3t+0.24)+0.
 
 ## 黑绘陶器
 
-[![黑绘陶器](../images/pottery.jpg)](https://neta.art/w/jiyuan/3d/skill-book?model=pottery)
+[![黑绘陶器](../images/pottery.jpg)](https://neta.art/app/3d-skill-book?model=pottery)
 
-[View in 3D · 旋转查看](https://neta.art/w/jiyuan/3d/skill-book?model=pottery) · 庄重 / 怀旧 / 单色 / 限色 / 黄昏暖光
+[View in 3D · 旋转查看](https://neta.art/app/3d-skill-book?model=pottery) · 庄重 / 怀旧 / 单色 / 限色 / 黄昏暖光
 
 Inspiration · 灵感来源：《Apotheon》
 
@@ -80,9 +80,9 @@ Y 轴向上，海面 y=0。沿角度 t 取岛岸半径 r=5.3+0.23sin(3t+0.24)+0.
 
 ## 湖区旅行版画
 
-[![湖区旅行版画](../images/travel.jpg)](https://neta.art/w/jiyuan/3d/skill-book?model=travel)
+[![湖区旅行版画](../images/travel.jpg)](https://neta.art/app/3d-skill-book?model=travel)
 
-[View in 3D · 旋转查看](https://neta.art/w/jiyuan/3d/skill-book?model=travel) · 宁静 / 怀旧 / 自然色 / 日光
+[View in 3D · 旋转查看](https://neta.art/app/3d-skill-book?model=travel) · 宁静 / 怀旧 / 自然色 / 日光
 
 Inspiration · 灵感来源：插画转 3D · 九种画法
 
@@ -116,9 +116,9 @@ Y 轴向上，海面 y=0。沿角度 t 取岛岸半径 r=5.3+0.23sin(3t+0.24)+0.
 
 ## 蓝白线描漫画
 
-[![蓝白线描漫画](../images/lab-blueink.jpg)](https://neta.art/w/jiyuan/3d/skill-book?model=lab-blueink)
+[![蓝白线描漫画](../images/lab-blueink.jpg)](https://neta.art/app/3d-skill-book?model=lab-blueink)
 
-[View in 3D · 旋转查看](https://neta.art/w/jiyuan/3d/skill-book?model=lab-blueink) · 宁静 / 俏皮 / 单色 / 限色 / 日光
+[View in 3D · 旋转查看](https://neta.art/app/3d-skill-book?model=lab-blueink) · 宁静 / 俏皮 / 单色 / 限色 / 日光
 
 Inspiration · 灵感来源：Sira《峡谷城》 · Sira
 
@@ -152,9 +152,9 @@ Y 轴向上，海面 y=0。沿角度 t 取岛岸半径 r=5.3+0.23sin(3t+0.24)+0.
 
 ## 哥特装饰线稿
 
-[![哥特装饰线稿](../images/gothic.jpg)](https://neta.art/w/jiyuan/3d/skill-book?model=gothic)
+[![哥特装饰线稿](../images/gothic.jpg)](https://neta.art/app/3d-skill-book?model=gothic)
 
-[View in 3D · 旋转查看](https://neta.art/w/jiyuan/3d/skill-book?model=gothic) · 神秘 / 压抑 / 暗调 / 夜景
+[View in 3D · 旋转查看](https://neta.art/app/3d-skill-book?model=gothic) · 神秘 / 压抑 / 暗调 / 夜景
 
 Inspiration · 灵感来源：《空洞骑士》《空洞骑士：丝之歌》
 
@@ -188,9 +188,9 @@ Y 轴向上，海面 y=0。沿角度 t 取岛岸半径 r=5.3+0.23sin(3t+0.24)+0.
 
 ## 金色田野线描
 
-[![金色田野线描](../images/field.jpg)](https://neta.art/w/jiyuan/3d/skill-book?model=field)
+[![金色田野线描](../images/field.jpg)](https://neta.art/app/3d-skill-book?model=field)
 
-[View in 3D · 旋转查看](https://neta.art/w/jiyuan/3d/skill-book?model=field) · 温暖 / 宁静 / 自然色 / 日光
+[View in 3D · 旋转查看](https://neta.art/app/3d-skill-book?model=field) · 温暖 / 宁静 / 自然色 / 日光
 
 Inspiration · 灵感来源：插画转 3D · 九种画法
 
@@ -224,9 +224,9 @@ Y 轴向上，海面 y=0。沿角度 t 取岛岸半径 r=5.3+0.23sin(3t+0.24)+0.
 
 ## 彩灯小犬
 
-[![彩灯小犬](../images/pencil.jpg)](https://neta.art/w/jiyuan/3d/skill-book?model=pencil)
+[![彩灯小犬](../images/pencil.jpg)](https://neta.art/app/3d-skill-book?model=pencil)
 
-[View in 3D · 旋转查看](https://neta.art/w/jiyuan/3d/skill-book?model=pencil) · 怀旧 / 宁静 / 低饱和 / 日光
+[View in 3D · 旋转查看](https://neta.art/app/3d-skill-book?model=pencil) · 怀旧 / 宁静 / 低饱和 / 日光
 
 Inspiration · 灵感来源：jiyuan《星铃屿》 · 彩灯小犬
 
@@ -255,9 +255,9 @@ Inspiration · 灵感来源：jiyuan《星铃屿》 · 彩灯小犬
 
 ## 中世纪手抄本
 
-[![中世纪手抄本](../images/manuscript.jpg)](https://neta.art/w/jiyuan/3d/skill-book?model=manuscript)
+[![中世纪手抄本](../images/manuscript.jpg)](https://neta.art/app/3d-skill-book?model=manuscript)
 
-[View in 3D · 旋转查看](https://neta.art/w/jiyuan/3d/skill-book?model=manuscript) · 庄重 / 神秘 / 自然色 / 日光
+[View in 3D · 旋转查看](https://neta.art/app/3d-skill-book?model=manuscript) · 庄重 / 神秘 / 自然色 / 日光
 
 Inspiration · 灵感来源：《Pentiment》《Inkulinati》
 

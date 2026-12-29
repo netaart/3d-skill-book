@@ -1,10 +1,10 @@
-[![Clocktower Island](images/cover.jpg)](https://neta.art/w/jiyuan/3d/skill-book)
+[![Clocktower Island](images/cover.jpg)](https://neta.art/app/3d-skill-book)
 
 # 3D Skill Book
 
 [![Stars](https://img.shields.io/github/stars/netaart/3d-skill-book?style=social&label=Stars)](https://github.com/netaart/3d-skill-book) ![Prompts](https://img.shields.io/badge/prompts-100-16796c) ![Three.js](https://img.shields.io/badge/Three.js-WebGL2-222222)
 
-[Chinese edition](README.zh-CN.md) · [Live gallery](https://neta.art/w/jiyuan/3d/skill-book) · [Prompt data](prompts.json) · [Contribute](CONTRIBUTING.md)
+[Chinese edition](README.zh-CN.md) · [Live gallery](https://neta.art/app/3d-skill-book) · [Prompt data](prompts.json) · [Contribute](CONTRIBUTING.md)
 
 One clocktower island, 100 ways to render it in Three.js. Each Chinese prompt describes the camera, geometry, materials and what to check in the first frame.
 
@@ -13,12 +13,12 @@ One clocktower island, 100 ways to render it in Three.js. Each Chinese prompt de
 Jewel Cove | Twin Towers in Ink | Tiger Lantern at the Ferry
 :---: | :---: | :---:
 [![Jewel Cove](images/works-slack.jpg)](docs/Toon.md#works-slack) | [![Twin Towers in Ink](images/ink.jpg)](docs/Painterly.md#ink) | [![Tiger Lantern at the Ferry](images/house-ginger.jpg)](docs/Materials.md#house-ginger)
-[View in 3D ↗](https://neta.art/w/jiyuan/3d/skill-book?model=works-slack) | [View in 3D ↗](https://neta.art/w/jiyuan/3d/skill-book?model=ink) | [View in 3D ↗](https://neta.art/w/jiyuan/3d/skill-book?model=house-ginger)
+[View in 3D ↗](https://neta.art/app/3d-skill-book?model=works-slack) | [View in 3D ↗](https://neta.art/app/3d-skill-book?model=ink) | [View in 3D ↗](https://neta.art/app/3d-skill-book?model=house-ginger)
 
 Miniature Island | A Belated Sunday | Firefly Forest
 :---: | :---: | :---:
 [![Miniature Island](images/mini.jpg)](docs/Materials.md#mini) | [![A Belated Sunday](images/pastel.jpg)](docs/Painterly.md#pastel) | [![Firefly Forest](images/house-fungi.jpg)](docs/Lighting.md#house-fungi)
-[View in 3D ↗](https://neta.art/w/jiyuan/3d/skill-book?model=mini) | [View in 3D ↗](https://neta.art/w/jiyuan/3d/skill-book?model=pastel) | [View in 3D ↗](https://neta.art/w/jiyuan/3d/skill-book?model=house-fungi)
+[View in 3D ↗](https://neta.art/app/3d-skill-book?model=mini) | [View in 3D ↗](https://neta.art/app/3d-skill-book?model=pastel) | [View in 3D ↗](https://neta.art/app/3d-skill-book?model=house-fungi)
 
 ## All prompts
 

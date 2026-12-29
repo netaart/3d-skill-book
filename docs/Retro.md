@@ -8,9 +8,9 @@
 
 ## 霓虹像素
 
-[![霓虹像素](../images/neon.jpg)](https://neta.art/w/jiyuan/3d/skill-book?model=neon)
+[![霓虹像素](../images/neon.jpg)](https://neta.art/app/3d-skill-book?model=neon)
 
-[View in 3D · 旋转查看](https://neta.art/w/jiyuan/3d/skill-book?model=neon) · 热烈 / 神秘 / 高饱和 / 夜景
+[View in 3D · 旋转查看](https://neta.art/app/3d-skill-book?model=neon) · 热烈 / 神秘 / 高饱和 / 夜景
 
 Inspiration · 灵感来源：《Hyper Light Drifter》《Narita Boy》
 
@@ -44,9 +44,9 @@ Y 轴向上，海面 y=0。沿角度 t 取岛岸半径 r=5.3+0.23sin(3t+0.24)+0.
 
 ## 粗颗粒像素
 
-[![粗颗粒像素](../images/coarse.jpg)](https://neta.art/w/jiyuan/3d/skill-book?model=coarse)
+[![粗颗粒像素](../images/coarse.jpg)](https://neta.art/app/3d-skill-book?model=coarse)
 
-[View in 3D · 旋转查看](https://neta.art/w/jiyuan/3d/skill-book?model=coarse) · 怀旧 / 神秘 / 低饱和 / 阴雨雾
+[View in 3D · 旋转查看](https://neta.art/app/3d-skill-book?model=coarse) · 怀旧 / 神秘 / 低饱和 / 阴雨雾
 
 Inspiration · 灵感来源：《The Last Door》《Undertale》
 
@@ -80,9 +80,9 @@ Y 轴向上，海面 y=0。沿角度 t 取岛岸半径 r=5.3+0.23sin(3t+0.24)+0.
 
 ## 像素与三维融合
 
-[![像素与三维融合](../images/hd2d.jpg)](https://neta.art/w/jiyuan/3d/skill-book?model=hd2d)
+[![像素与三维融合](../images/hd2d.jpg)](https://neta.art/app/3d-skill-book?model=hd2d)
 
-[View in 3D · 旋转查看](https://neta.art/w/jiyuan/3d/skill-book?model=hd2d) · 怀旧 / 温暖 / 自然色 / 日光
+[View in 3D · 旋转查看](https://neta.art/app/3d-skill-book?model=hd2d) · 怀旧 / 温暖 / 自然色 / 日光
 
 Inspiration · 灵感来源：《八方旅人 II》《三角战略》
 
@@ -116,9 +116,9 @@ Y 轴向上，海面 y=0。沿角度 t 取岛岸半径 r=5.3+0.23sin(3t+0.24)+0.
 
 ## 八位机像素
 
-[![八位机像素](../images/bit8.jpg)](https://neta.art/w/jiyuan/3d/skill-book?model=bit8)
+[![八位机像素](../images/bit8.jpg)](https://neta.art/app/3d-skill-book?model=bit8)
 
-[View in 3D · 旋转查看](https://neta.art/w/jiyuan/3d/skill-book?model=bit8) · 怀旧 / 俏皮 / 高饱和 / 日光
+[View in 3D · 旋转查看](https://neta.art/app/3d-skill-book?model=bit8) · 怀旧 / 俏皮 / 高饱和 / 日光
 
 Inspiration · 灵感来源：《铲子骑士》《VVVVVV》
 
@@ -152,9 +152,9 @@ Y 轴向上，海面 y=0。沿角度 t 取岛岸半径 r=5.3+0.23sin(3t+0.24)+0.
 
 ## 复古三维
 
-[![复古三维](../images/retro.jpg)](https://neta.art/w/jiyuan/3d/skill-book?model=retro)
+[![复古三维](../images/retro.jpg)](https://neta.art/app/3d-skill-book?model=retro)
 
-[View in 3D · 旋转查看](https://neta.art/w/jiyuan/3d/skill-book?model=retro) · 怀旧 / 诡异 / 低饱和 / 日光
+[View in 3D · 旋转查看](https://neta.art/app/3d-skill-book?model=retro) · 怀旧 / 诡异 / 低饱和 / 日光
 
 Inspiration · 灵感来源：《SIGNALIS》《Crow Country》
 
@@ -188,9 +188,9 @@ Y 轴向上，海面 y=0。沿角度 t 取岛岸半径 r=5.3+0.23sin(3t+0.24)+0.
 
 ## 1-bit 抖动版画
 
-[![1-bit 抖动版画](../images/obradinn.jpg)](https://neta.art/w/jiyuan/3d/skill-book?model=obradinn)
+[![1-bit 抖动版画](../images/obradinn.jpg)](https://neta.art/app/3d-skill-book?model=obradinn)
 
-[View in 3D · 旋转查看](https://neta.art/w/jiyuan/3d/skill-book?model=obradinn) · 神秘 / 怀旧 / 单色 / 限色 / 日光
+[View in 3D · 旋转查看](https://neta.art/app/3d-skill-book?model=obradinn) · 神秘 / 怀旧 / 单色 / 限色 / 日光
 
 Inspiration · 灵感来源：《奥伯拉·丁的回归》
 
@@ -224,9 +224,9 @@ Y 轴向上，海面 y=0。沿角度 t 取岛岸半径 r=5.3+0.23sin(3t+0.24)+0.
 
 ## 像素
 
-[![像素](../images/pixel.jpg)](https://neta.art/w/jiyuan/3d/skill-book?model=pixel)
+[![像素](../images/pixel.jpg)](https://neta.art/app/3d-skill-book?model=pixel)
 
-[View in 3D · 旋转查看](https://neta.art/w/jiyuan/3d/skill-book?model=pixel) · 怀旧 / 俏皮 / 高饱和 / 日光
+[View in 3D · 旋转查看](https://neta.art/app/3d-skill-book?model=pixel) · 怀旧 / 俏皮 / 高饱和 / 日光
 
 Inspiration · 灵感来源：自制 · 星铃屿
 
@@ -260,9 +260,9 @@ Y 轴向上，海面 y=0。沿角度 t 取岛岸半径 r=5.3+0.23sin(3t+0.24)+0.
 
 ## 霓虹像素海港
 
-[![霓虹像素海港](../images/hyperlight.jpg)](https://neta.art/w/jiyuan/3d/skill-book?model=hyperlight)
+[![霓虹像素海港](../images/hyperlight.jpg)](https://neta.art/app/3d-skill-book?model=hyperlight)
 
-[View in 3D · 旋转查看](https://neta.art/w/jiyuan/3d/skill-book?model=hyperlight) · 热烈 / 神秘 / 高饱和 / 夜景
+[View in 3D · 旋转查看](https://neta.art/app/3d-skill-book?model=hyperlight) · 热烈 / 神秘 / 高饱和 / 夜景
 
 Inspiration · 灵感来源：《Hyper Light Drifter》
 
@@ -296,9 +296,9 @@ Y 轴向上，海面 y=0。沿角度 t 取岛岸半径 r=5.3+0.23sin(3t+0.24)+0.
 
 ## 掌机四色
 
-[![掌机四色](../images/works-gameboy.jpg)](https://neta.art/w/jiyuan/3d/skill-book?model=works-gameboy)
+[![掌机四色](../images/works-gameboy.jpg)](https://neta.art/app/3d-skill-book?model=works-gameboy)
 
-[View in 3D · 旋转查看](https://neta.art/w/jiyuan/3d/skill-book?model=works-gameboy) · 怀旧 / 俏皮 / 单色 / 限色 / 日光
+[View in 3D · 旋转查看](https://neta.art/app/3d-skill-book?model=works-gameboy) · 怀旧 / 俏皮 / 单色 / 限色 / 日光
 
 Inspiration · 灵感来源：《Game Boy DMG-01 · 解剖图鉴》
 

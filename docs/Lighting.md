@@ -8,9 +8,9 @@
 
 ## 雨夜森林惊悚
 
-[![雨夜森林惊悚](../images/alanwake.jpg)](https://neta.art/w/jiyuan/3d/skill-book?model=alanwake)
+[![雨夜森林惊悚](../images/alanwake.jpg)](https://neta.art/app/3d-skill-book?model=alanwake)
 
-[View in 3D · 旋转查看](https://neta.art/w/jiyuan/3d/skill-book?model=alanwake) · 诡异 / 压抑 / 暗调 / 夜景
+[View in 3D · 旋转查看](https://neta.art/app/3d-skill-book?model=alanwake) · 诡异 / 压抑 / 暗调 / 夜景
 
 Inspiration · 灵感来源：《心灵杀手 2》
 
@@ -44,9 +44,9 @@ Y 轴向上，海面 y=0。沿角度 t 取岛岸半径 r=5.3+0.23sin(3t+0.24)+0.
 
 ## 冷灰单光源剪影
 
-[![冷灰单光源剪影](../images/inside.jpg)](https://neta.art/w/jiyuan/3d/skill-book?model=inside)
+[![冷灰单光源剪影](../images/inside.jpg)](https://neta.art/app/3d-skill-book?model=inside)
 
-[View in 3D · 旋转查看](https://neta.art/w/jiyuan/3d/skill-book?model=inside) · 压抑 / 神秘 / 单色 / 限色 / 阴雨雾
+[View in 3D · 旋转查看](https://neta.art/app/3d-skill-book?model=inside) · 压抑 / 神秘 / 单色 / 限色 / 阴雨雾
 
 Inspiration · 灵感来源：《Inside》
 
@@ -80,9 +80,9 @@ Y 轴向上，海面 y=0。沿角度 t 取岛岸半径 r=5.3+0.23sin(3t+0.24)+0.
 
 ## 多层发光环境
 
-[![多层发光环境](../images/lumen.jpg)](https://neta.art/w/jiyuan/3d/skill-book?model=lumen)
+[![多层发光环境](../images/lumen.jpg)](https://neta.art/app/3d-skill-book?model=lumen)
 
-[View in 3D · 旋转查看](https://neta.art/w/jiyuan/3d/skill-book?model=lumen) · 温暖 / 梦幻 / 自然色 / 黄昏暖光
+[View in 3D · 旋转查看](https://neta.art/app/3d-skill-book?model=lumen) · 温暖 / 梦幻 / 自然色 / 黄昏暖光
 
 Inspiration · 灵感来源：《奥日与黑暗森林》《奥日与萤火意志》
 
@@ -116,9 +116,9 @@ Y 轴向上，海面 y=0。沿角度 t 取岛岸半径 r=5.3+0.23sin(3t+0.24)+0.
 
 ## 粒子磷光点阵
 
-[![粒子磷光点阵](../images/lab-phosphor.jpg)](https://neta.art/w/jiyuan/3d/skill-book?model=lab-phosphor)
+[![粒子磷光点阵](../images/lab-phosphor.jpg)](https://neta.art/app/3d-skill-book?model=lab-phosphor)
 
-[View in 3D · 旋转查看](https://neta.art/w/jiyuan/3d/skill-book?model=lab-phosphor) · 神秘 / 梦幻 / 单色 / 限色 / 夜景
+[View in 3D · 旋转查看](https://neta.art/app/3d-skill-book?model=lab-phosphor) · 神秘 / 梦幻 / 单色 / 限色 / 夜景
 
 Inspiration · 灵感来源：小丫小二郎《Winter Phosphor · 冬夜磷光》 · 小丫小二郎
 
@@ -152,9 +152,9 @@ Y 轴向上，海面 y=0。沿角度 t 取岛岸半径 r=5.3+0.23sin(3t+0.24)+0.
 
 ## 霓虹流行乐
 
-[![霓虹流行乐](../images/sayonara.jpg)](https://neta.art/w/jiyuan/3d/skill-book?model=sayonara)
+[![霓虹流行乐](../images/sayonara.jpg)](https://neta.art/app/3d-skill-book?model=sayonara)
 
-[View in 3D · 旋转查看](https://neta.art/w/jiyuan/3d/skill-book?model=sayonara) · 热烈 / 梦幻 / 高饱和 / 夜景
+[View in 3D · 旋转查看](https://neta.art/app/3d-skill-book?model=sayonara) · 热烈 / 梦幻 / 高饱和 / 夜景
 
 Inspiration · 灵感来源：《Sayonara Wild Hearts》
 
@@ -188,9 +188,9 @@ Y 轴向上，海面 y=0。沿角度 t 取岛岸半径 r=5.3+0.23sin(3t+0.24)+0.
 
 ## 荧光粒子
 
-[![荧光粒子](../images/glow.jpg)](https://neta.art/w/jiyuan/3d/skill-book?model=glow)
+[![荧光粒子](../images/glow.jpg)](https://neta.art/app/3d-skill-book?model=glow)
 
-[View in 3D · 旋转查看](https://neta.art/w/jiyuan/3d/skill-book?model=glow) · 梦幻 / 神秘 / 暗调 / 夜景
+[View in 3D · 旋转查看](https://neta.art/app/3d-skill-book?model=glow) · 梦幻 / 神秘 / 暗调 / 夜景
 
 Inspiration · 灵感来源：自制 · 3D 风格库
 
@@ -224,9 +224,9 @@ Y 轴向上，海面 y=0。沿角度 t 取岛岸半径 r=5.3+0.23sin(3t+0.24)+0.
 
 ## 体积光
 
-[![体积光](../images/lab-godray.jpg)](https://neta.art/w/jiyuan/3d/skill-book?model=lab-godray)
+[![体积光](../images/lab-godray.jpg)](https://neta.art/app/3d-skill-book?model=lab-godray)
 
-[View in 3D · 旋转查看](https://neta.art/w/jiyuan/3d/skill-book?model=lab-godray) · 宁静 / 神秘 / 低饱和 / 黄昏暖光
+[View in 3D · 旋转查看](https://neta.art/app/3d-skill-book?model=lab-godray) · 宁静 / 神秘 / 低饱和 / 黄昏暖光
 
 Inspiration · 灵感来源：安诺涅《观察单间 207 · 风格化渲染小样》 · 安诺涅
 
@@ -260,9 +260,9 @@ Y 轴向上，海面 y=0。沿角度 t 取岛岸半径 r=5.3+0.23sin(3t+0.24)+0.
 
 ## 归墟灯门
 
-[![归墟灯门](../images/works-canyon.jpg)](https://neta.art/w/jiyuan/3d/skill-book?model=works-canyon)
+[![归墟灯门](../images/works-canyon.jpg)](https://neta.art/app/3d-skill-book?model=works-canyon)
 
-[View in 3D · 旋转查看](https://neta.art/w/jiyuan/3d/skill-book?model=works-canyon) · 庄重 / 清冷 / 低饱和 / 阴雨雾
+[View in 3D · 旋转查看](https://neta.art/app/3d-skill-book?model=works-canyon) · 庄重 / 清冷 / 低饱和 / 阴雨雾
 
 Inspiration · 灵感来源：jiyuan《星铃屿》 · 归墟灯门
 
@@ -291,9 +291,9 @@ Inspiration · 灵感来源：jiyuan《星铃屿》 · 归墟灯门
 
 ## 萤灯深林
 
-[![萤灯深林](../images/house-fungi.jpg)](https://neta.art/w/jiyuan/3d/skill-book?model=house-fungi)
+[![萤灯深林](../images/house-fungi.jpg)](https://neta.art/app/3d-skill-book?model=house-fungi)
 
-[View in 3D · 旋转查看](https://neta.art/w/jiyuan/3d/skill-book?model=house-fungi) · 神秘 / 梦幻 / 暗调 / 夜景
+[View in 3D · 旋转查看](https://neta.art/app/3d-skill-book?model=house-fungi) · 神秘 / 梦幻 / 暗调 / 夜景
 
 Inspiration · 灵感来源：jiyuan《星铃屿》 · 萤灯深林
 
@@ -322,9 +322,9 @@ Inspiration · 灵感来源：jiyuan《星铃屿》 · 萤灯深林
 
 ## 白模产品图
 
-[![白模产品图](../images/works-switch.jpg)](https://neta.art/w/jiyuan/3d/skill-book?model=works-switch)
+[![白模产品图](../images/works-switch.jpg)](https://neta.art/app/3d-skill-book?model=works-switch)
 
-[View in 3D · 旋转查看](https://neta.art/w/jiyuan/3d/skill-book?model=works-switch) · 清冷 / 宁静 / 单色 / 限色 / 日光
+[View in 3D · 旋转查看](https://neta.art/app/3d-skill-book?model=works-switch) · 清冷 / 宁静 / 单色 / 限色 / 日光
 
 Inspiration · 灵感来源：《Nintendo Switch · 三代解剖》
 
@@ -358,9 +358,9 @@ Y 轴向上，海面 y=0。沿角度 t 取岛岸半径 r=5.3+0.23sin(3t+0.24)+0.
 
 ## 东方神话写实
 
-[![东方神话写实](../images/wukong.jpg)](https://neta.art/w/jiyuan/3d/skill-book?model=wukong)
+[![东方神话写实](../images/wukong.jpg)](https://neta.art/app/3d-skill-book?model=wukong)
 
-[View in 3D · 旋转查看](https://neta.art/w/jiyuan/3d/skill-book?model=wukong) · 庄重 / 神秘 / 低饱和 / 阴雨雾
+[View in 3D · 旋转查看](https://neta.art/app/3d-skill-book?model=wukong) · 庄重 / 神秘 / 低饱和 / 阴雨雾
 
 Inspiration · 灵感来源：《黑神话：悟空》
 
@@ -394,9 +394,9 @@ Y 轴向上，海面 y=0。沿角度 t 取岛岸半径 r=5.3+0.23sin(3t+0.24)+0.
 
 ## 极光峡湾
 
-[![极光峡湾](../images/polar-fjord.jpg)](https://neta.art/w/jiyuan/3d/skill-book?model=polar-fjord)
+[![极光峡湾](../images/polar-fjord.jpg)](https://neta.art/app/3d-skill-book?model=polar-fjord)
 
-[View in 3D · 旋转查看](https://neta.art/w/jiyuan/3d/skill-book?model=polar-fjord) · 清冷 / 梦幻 / 暗调 / 夜景
+[View in 3D · 旋转查看](https://neta.art/app/3d-skill-book?model=polar-fjord) · 清冷 / 梦幻 / 暗调 / 夜景
 
 Inspiration · 灵感来源：自制 · 星铃屿
 
@@ -430,9 +430,9 @@ Y 轴向上，海面 y=0。沿角度 t 取岛岸半径 r=5.3+0.23sin(3t+0.24)+0.
 
 ## 梦核泳池
 
-[![梦核泳池](../images/lab-dreamcore.jpg)](https://neta.art/w/jiyuan/3d/skill-book?model=lab-dreamcore)
+[![梦核泳池](../images/lab-dreamcore.jpg)](https://neta.art/app/3d-skill-book?model=lab-dreamcore)
 
-[View in 3D · 旋转查看](https://neta.art/w/jiyuan/3d/skill-book?model=lab-dreamcore) · 梦幻 / 诡异 / 明亮粉彩 / 日光
+[View in 3D · 旋转查看](https://neta.art/app/3d-skill-book?model=lab-dreamcore) · 梦幻 / 诡异 / 明亮粉彩 / 日光
 
 Inspiration · 灵感来源：Sira《同一场梦》 等 4 件 · Sira · 霜糖
 
@@ -466,9 +466,9 @@ Y 轴向上，海面 y=0。沿角度 t 取岛岸半径 r=5.3+0.23sin(3t+0.24)+0.
 
 ## 随身记录仪
 
-[![随身记录仪](../images/lab-bodycam.jpg)](https://neta.art/w/jiyuan/3d/skill-book?model=lab-bodycam)
+[![随身记录仪](../images/lab-bodycam.jpg)](https://neta.art/app/3d-skill-book?model=lab-bodycam)
 
-[View in 3D · 旋转查看](https://neta.art/w/jiyuan/3d/skill-book?model=lab-bodycam) · 压抑 / 诡异 / 低饱和 / 阴雨雾
+[View in 3D · 旋转查看](https://neta.art/app/3d-skill-book?model=lab-bodycam) · 压抑 / 诡异 / 低饱和 / 阴雨雾
 
 Inspiration · 灵感来源：《Unrecord》
 
@@ -502,9 +502,9 @@ Y 轴向上，海面 y=0。沿角度 t 取岛岸半径 r=5.3+0.23sin(3t+0.24)+0.
 
 ## 月夜
 
-[![月夜](../images/night.jpg)](https://neta.art/w/jiyuan/3d/skill-book?model=night)
+[![月夜](../images/night.jpg)](https://neta.art/app/3d-skill-book?model=night)
 
-[View in 3D · 旋转查看](https://neta.art/w/jiyuan/3d/skill-book?model=night) · 宁静 / 神秘 / 暗调 / 夜景
+[View in 3D · 旋转查看](https://neta.art/app/3d-skill-book?model=night) · 宁静 / 神秘 / 暗调 / 夜景
 
 Inspiration · 灵感来源：自制 · 星铃屿
 
@@ -538,9 +538,9 @@ Y 轴向上，海面 y=0。沿角度 t 取岛岸半径 r=5.3+0.23sin(3t+0.24)+0.
 
 ## 异星生物光滑
 
-[![异星生物光滑](../images/cocoon.jpg)](https://neta.art/w/jiyuan/3d/skill-book?model=cocoon)
+[![异星生物光滑](../images/cocoon.jpg)](https://neta.art/app/3d-skill-book?model=cocoon)
 
-[View in 3D · 旋转查看](https://neta.art/w/jiyuan/3d/skill-book?model=cocoon) · 梦幻 / 神秘 / 高饱和 / 黄昏暖光
+[View in 3D · 旋转查看](https://neta.art/app/3d-skill-book?model=cocoon) · 梦幻 / 神秘 / 高饱和 / 黄昏暖光
 
 Inspiration · 灵感来源：《Cocoon》
 
@@ -574,9 +574,9 @@ Y 轴向上，海面 y=0。沿角度 t 取岛岸半径 r=5.3+0.23sin(3t+0.24)+0.
 
 ## 浮鳞夜航
 
-[![浮鳞夜航](../images/house-pearl.jpg)](https://neta.art/w/jiyuan/3d/skill-book?model=house-pearl)
+[![浮鳞夜航](../images/house-pearl.jpg)](https://neta.art/app/3d-skill-book?model=house-pearl)
 
-[View in 3D · 旋转查看](https://neta.art/w/jiyuan/3d/skill-book?model=house-pearl) · 宁静 / 梦幻 / 暗调 / 夜景
+[View in 3D · 旋转查看](https://neta.art/app/3d-skill-book?model=house-pearl) · 宁静 / 梦幻 / 暗调 / 夜景
 
 Inspiration · 灵感来源：jiyuan《星铃屿》 · 浮鳞夜航
 
@@ -605,9 +605,9 @@ Inspiration · 灵感来源：jiyuan《星铃屿》 · 浮鳞夜航
 
 ## 全息闪卡
 
-[![全息闪卡](../images/works-holo.jpg)](https://neta.art/w/jiyuan/3d/skill-book?model=works-holo)
+[![全息闪卡](../images/works-holo.jpg)](https://neta.art/app/3d-skill-book?model=works-holo)
 
-[View in 3D · 旋转查看](https://neta.art/w/jiyuan/3d/skill-book?model=works-holo) · 热烈 / 梦幻 / 高饱和 / 日光
+[View in 3D · 旋转查看](https://neta.art/app/3d-skill-book?model=works-holo) · 热烈 / 梦幻 / 高饱和 / 日光
 
 Inspiration · 灵感来源：《电锯人全息闪卡》
 
@@ -641,9 +641,9 @@ Y 轴向上，海面 y=0。沿角度 t 取岛岸半径 r=5.3+0.23sin(3t+0.24)+0.
 
 ## 风与草的写意写实
 
-[![风与草的写意写实](../images/ghost.jpg)](https://neta.art/w/jiyuan/3d/skill-book?model=ghost)
+[![风与草的写意写实](../images/ghost.jpg)](https://neta.art/app/3d-skill-book?model=ghost)
 
-[View in 3D · 旋转查看](https://neta.art/w/jiyuan/3d/skill-book?model=ghost) · 庄重 / 热烈 / 高饱和 / 黄昏暖光
+[View in 3D · 旋转查看](https://neta.art/app/3d-skill-book?model=ghost) · 庄重 / 热烈 / 高饱和 / 黄昏暖光
 
 Inspiration · 灵感来源：《对马岛之魂》
 
@@ -677,9 +677,9 @@ Y 轴向上，海面 y=0。沿角度 t 取岛岸半径 r=5.3+0.23sin(3t+0.24)+0.
 
 ## 单色霓虹灵魂
 
-[![单色霓虹灵魂](../images/hauntii.jpg)](https://neta.art/w/jiyuan/3d/skill-book?model=hauntii)
+[![单色霓虹灵魂](../images/hauntii.jpg)](https://neta.art/app/3d-skill-book?model=hauntii)
 
-[View in 3D · 旋转查看](https://neta.art/w/jiyuan/3d/skill-book?model=hauntii) · 梦幻 / 神秘 / 单色 / 限色 / 夜景
+[View in 3D · 旋转查看](https://neta.art/app/3d-skill-book?model=hauntii) · 梦幻 / 神秘 / 单色 / 限色 / 夜景
 
 Inspiration · 灵感来源：《Hauntii》
 
@@ -713,9 +713,9 @@ Y 轴向上，海面 y=0。沿角度 t 取岛岸半径 r=5.3+0.23sin(3t+0.24)+0.
 
 ## 金秋
 
-[![金秋](../images/autumn.jpg)](https://neta.art/w/jiyuan/3d/skill-book?model=autumn)
+[![金秋](../images/autumn.jpg)](https://neta.art/app/3d-skill-book?model=autumn)
 
-[View in 3D · 旋转查看](https://neta.art/w/jiyuan/3d/skill-book?model=autumn) · 温暖 / 怀旧 / 自然色 / 黄昏暖光
+[View in 3D · 旋转查看](https://neta.art/app/3d-skill-book?model=autumn) · 温暖 / 怀旧 / 自然色 / 黄昏暖光
 
 Inspiration · 灵感来源：自制 · 星铃屿
 
@@ -749,9 +749,9 @@ Y 轴向上，海面 y=0。沿角度 t 取岛岸半径 r=5.3+0.23sin(3t+0.24)+0.
 
 ## 低饱和戏剧光影
 
-[![低饱和戏剧光影](../images/drama.jpg)](https://neta.art/w/jiyuan/3d/skill-book?model=drama)
+[![低饱和戏剧光影](../images/drama.jpg)](https://neta.art/app/3d-skill-book?model=drama)
 
-[View in 3D · 旋转查看](https://neta.art/w/jiyuan/3d/skill-book?model=drama) · 压抑 / 庄重 / 暗调 / 阴雨雾
+[View in 3D · 旋转查看](https://neta.art/app/3d-skill-book?model=drama) · 压抑 / 庄重 / 暗调 / 阴雨雾
 
 Inspiration · 灵感来源：《INSIDE》《小小梦魇》
 
@@ -785,9 +785,9 @@ Y 轴向上，海面 y=0。沿角度 t 取岛岸半径 r=5.3+0.23sin(3t+0.24)+0.
 
 ## 蓝调夜城
 
-[![蓝调夜城](../images/works-bluehour.jpg)](https://neta.art/w/jiyuan/3d/skill-book?model=works-bluehour)
+[![蓝调夜城](../images/works-bluehour.jpg)](https://neta.art/app/3d-skill-book?model=works-bluehour)
 
-[View in 3D · 旋转查看](https://neta.art/w/jiyuan/3d/skill-book?model=works-bluehour) · 宁静 / 神秘 / 暗调 / 夜景
+[View in 3D · 旋转查看](https://neta.art/app/3d-skill-book?model=works-bluehour) · 宁静 / 神秘 / 暗调 / 夜景
 
 Inspiration · 灵感来源：《月光下的夜城》
 
@@ -821,9 +821,9 @@ Y 轴向上，海面 y=0。沿角度 t 取岛岸半径 r=5.3+0.23sin(3t+0.24)+0.
 
 ## 科幻荒原写实
 
-[![科幻荒原写实](../images/ds2.jpg)](https://neta.art/w/jiyuan/3d/skill-book?model=ds2)
+[![科幻荒原写实](../images/ds2.jpg)](https://neta.art/app/3d-skill-book?model=ds2)
 
-[View in 3D · 旋转查看](https://neta.art/w/jiyuan/3d/skill-book?model=ds2) · 庄重 / 清冷 / 低饱和 / 阴雨雾
+[View in 3D · 旋转查看](https://neta.art/app/3d-skill-book?model=ds2) · 庄重 / 清冷 / 低饱和 / 阴雨雾
 
 Inspiration · 灵感来源：《死亡搁浅 2》
 
@@ -857,9 +857,9 @@ Y 轴向上，海面 y=0。沿角度 t 取岛岸半径 r=5.3+0.23sin(3t+0.24)+0.
 
 ## 海风丘暮色
 
-[![海风丘暮色](../images/works-railway.jpg)](https://neta.art/w/jiyuan/3d/skill-book?model=works-railway)
+[![海风丘暮色](../images/works-railway.jpg)](https://neta.art/app/3d-skill-book?model=works-railway)
 
-[View in 3D · 旋转查看](https://neta.art/w/jiyuan/3d/skill-book?model=works-railway) · 怀旧 / 宁静 / 低饱和 / 黄昏暖光
+[View in 3D · 旋转查看](https://neta.art/app/3d-skill-book?model=works-railway) · 怀旧 / 宁静 / 低饱和 / 黄昏暖光
 
 Inspiration · 灵感来源：《海风丘》
 
@@ -893,9 +893,9 @@ Y 轴向上，海面 y=0。沿角度 t 取岛岸半径 r=5.3+0.23sin(3t+0.24)+0.
 
 ## 夜光涂鸦精灵
 
-[![夜光涂鸦精灵](../images/concretegenie.jpg)](https://neta.art/w/jiyuan/3d/skill-book?model=concretegenie)
+[![夜光涂鸦精灵](../images/concretegenie.jpg)](https://neta.art/app/3d-skill-book?model=concretegenie)
 
-[View in 3D · 旋转查看](https://neta.art/w/jiyuan/3d/skill-book?model=concretegenie) · 梦幻 / 治愈 / 暗调 / 夜景
+[View in 3D · 旋转查看](https://neta.art/app/3d-skill-book?model=concretegenie) · 梦幻 / 治愈 / 暗调 / 夜景
 
 Inspiration · 灵感来源：《Concrete Genie》
 
@@ -929,9 +929,9 @@ Y 轴向上，海面 y=0。沿角度 t 取岛岸半径 r=5.3+0.23sin(3t+0.24)+0.
 
 ## 魔幻现实舞台
 
-[![魔幻现实舞台](../images/award-kentucky.jpg)](https://neta.art/w/jiyuan/3d/skill-book?model=award-kentucky)
+[![魔幻现实舞台](../images/award-kentucky.jpg)](https://neta.art/app/3d-skill-book?model=award-kentucky)
 
-[View in 3D · 旋转查看](https://neta.art/w/jiyuan/3d/skill-book?model=award-kentucky) · 神秘 / 怀旧 / 暗调 / 夜景
+[View in 3D · 旋转查看](https://neta.art/app/3d-skill-book?model=award-kentucky) · 神秘 / 怀旧 / 暗调 / 夜景
 
 Inspiration · 灵感来源：《Kentucky Route Zero》
 

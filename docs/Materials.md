@@ -8,9 +8,9 @@
 
 ## 冰雪水晶
 
-[![冰雪水晶](../images/house-ice.jpg)](https://neta.art/w/jiyuan/3d/skill-book?model=house-ice)
+[![冰雪水晶](../images/house-ice.jpg)](https://neta.art/app/3d-skill-book?model=house-ice)
 
-[View in 3D · 旋转查看](https://neta.art/w/jiyuan/3d/skill-book?model=house-ice) · 清冷 / 梦幻 / 明亮粉彩 / 日光
+[View in 3D · 旋转查看](https://neta.art/app/3d-skill-book?model=house-ice) · 清冷 / 梦幻 / 明亮粉彩 / 日光
 
 Inspiration · 灵感来源：原创 · 十六种游戏世界
 
@@ -44,9 +44,9 @@ Y 轴向上，海面 y=0。沿角度 t 取岛岸半径 r=5.3+0.23sin(3t+0.24)+0.
 
 ## 雪景球
 
-[![雪景球](../images/lab-snowglobe.jpg)](https://neta.art/w/jiyuan/3d/skill-book?model=lab-snowglobe)
+[![雪景球](../images/lab-snowglobe.jpg)](https://neta.art/app/3d-skill-book?model=lab-snowglobe)
 
-[View in 3D · 旋转查看](https://neta.art/w/jiyuan/3d/skill-book?model=lab-snowglobe) · 梦幻 / 宁静 / 低饱和 / 日光
+[View in 3D · 旋转查看](https://neta.art/app/3d-skill-book?model=lab-snowglobe) · 梦幻 / 宁静 / 低饱和 / 日光
 
 Inspiration · 灵感来源：Sira《走进雪球》 等 3 件 · Sira · 轻若雨落
 
@@ -80,9 +80,9 @@ Y 轴向上，海面 y=0。沿角度 t 取岛岸半径 r=5.3+0.23sin(3t+0.24)+0.
 
 ## 蜜卷灯屿
 
-[![蜜卷灯屿](../images/house-cream.jpg)](https://neta.art/w/jiyuan/3d/skill-book?model=house-cream)
+[![蜜卷灯屿](../images/house-cream.jpg)](https://neta.art/app/3d-skill-book?model=house-cream)
 
-[View in 3D · 旋转查看](https://neta.art/w/jiyuan/3d/skill-book?model=house-cream) · 治愈 / 温暖 / 明亮粉彩 / 黄昏暖光
+[View in 3D · 旋转查看](https://neta.art/app/3d-skill-book?model=house-cream) · 治愈 / 温暖 / 明亮粉彩 / 黄昏暖光
 
 Inspiration · 灵感来源：jiyuan《星铃屿》 · 蜜卷灯屿
 
@@ -111,9 +111,9 @@ Inspiration · 灵感来源：jiyuan《星铃屿》 · 蜜卷灯屿
 
 ## 果冻软糖
 
-[![果冻软糖](../images/house-gummy.jpg)](https://neta.art/w/jiyuan/3d/skill-book?model=house-gummy)
+[![果冻软糖](../images/house-gummy.jpg)](https://neta.art/app/3d-skill-book?model=house-gummy)
 
-[View in 3D · 旋转查看](https://neta.art/w/jiyuan/3d/skill-book?model=house-gummy) · 俏皮 / 治愈 / 明亮粉彩 / 日光
+[View in 3D · 旋转查看](https://neta.art/app/3d-skill-book?model=house-gummy) · 俏皮 / 治愈 / 明亮粉彩 / 日光
 
 Inspiration · 灵感来源：原创 · 十六种游戏世界
 
@@ -147,9 +147,9 @@ Y 轴向上，海面 y=0。沿角度 t 取岛岸半径 r=5.3+0.23sin(3t+0.24)+0.
 
 ## 苔藓森林
 
-[![苔藓森林](../images/house-moss.jpg)](https://neta.art/w/jiyuan/3d/skill-book?model=house-moss)
+[![苔藓森林](../images/house-moss.jpg)](https://neta.art/app/3d-skill-book?model=house-moss)
 
-[View in 3D · 旋转查看](https://neta.art/w/jiyuan/3d/skill-book?model=house-moss) · 宁静 / 治愈 / 自然色 / 日光
+[View in 3D · 旋转查看](https://neta.art/app/3d-skill-book?model=house-moss) · 宁静 / 治愈 / 自然色 / 日光
 
 Inspiration · 灵感来源：原创 · 十六种游戏世界
 
@@ -183,9 +183,9 @@ Y 轴向上，海面 y=0。沿角度 t 取岛岸半径 r=5.3+0.23sin(3t+0.24)+0.
 
 ## 青花瓷
 
-[![青花瓷](../images/house-porcelain.jpg)](https://neta.art/w/jiyuan/3d/skill-book?model=house-porcelain)
+[![青花瓷](../images/house-porcelain.jpg)](https://neta.art/app/3d-skill-book?model=house-porcelain)
 
-[View in 3D · 旋转查看](https://neta.art/w/jiyuan/3d/skill-book?model=house-porcelain) · 宁静 / 庄重 / 单色 / 限色 / 日光
+[View in 3D · 旋转查看](https://neta.art/app/3d-skill-book?model=house-porcelain) · 宁静 / 庄重 / 单色 / 限色 / 日光
 
 Inspiration · 灵感来源：原创 · 十六种游戏世界
 
@@ -219,9 +219,9 @@ Y 轴向上，海面 y=0。沿角度 t 取岛岸半径 r=5.3+0.23sin(3t+0.24)+0.
 
 ## 双拍岛
 
-[![双拍岛](../images/paper.jpg)](https://neta.art/w/jiyuan/3d/skill-book?model=paper)
+[![双拍岛](../images/paper.jpg)](https://neta.art/app/3d-skill-book?model=paper)
 
-[View in 3D · 旋转查看](https://neta.art/w/jiyuan/3d/skill-book?model=paper) · 俏皮 / 温暖 / 单色 / 限色 / 日光
+[View in 3D · 旋转查看](https://neta.art/app/3d-skill-book?model=paper) · 俏皮 / 温暖 / 单色 / 限色 / 日光
 
 Inspiration · 灵感来源：jiyuan《星铃屿》 · 双拍岛
 
@@ -250,9 +250,9 @@ Inspiration · 灵感来源：jiyuan《星铃屿》 · 双拍岛
 
 ## 大漆漆器
 
-[![大漆漆器](../images/lab-lacquer.jpg)](https://neta.art/w/jiyuan/3d/skill-book?model=lab-lacquer)
+[![大漆漆器](../images/lab-lacquer.jpg)](https://neta.art/app/3d-skill-book?model=lab-lacquer)
 
-[View in 3D · 旋转查看](https://neta.art/w/jiyuan/3d/skill-book?model=lab-lacquer) · 庄重 / 神秘 / 暗调 / 夜景
+[View in 3D · 旋转查看](https://neta.art/app/3d-skill-book?model=lab-lacquer) · 庄重 / 神秘 / 暗调 / 夜景
 
 Inspiration · 灵感来源：白蔹《漆间 · 大漆 3D 工坊》 · 白蔹
 
@@ -286,9 +286,9 @@ Y 轴向上，海面 y=0。沿角度 t 取岛岸半径 r=5.3+0.23sin(3t+0.24)+0.
 
 ## 发条湾
 
-[![发条湾](../images/house-wood.jpg)](https://neta.art/w/jiyuan/3d/skill-book?model=house-wood)
+[![发条湾](../images/house-wood.jpg)](https://neta.art/app/3d-skill-book?model=house-wood)
 
-[View in 3D · 旋转查看](https://neta.art/w/jiyuan/3d/skill-book?model=house-wood) · 温暖 / 俏皮 / 高饱和 / 日光
+[View in 3D · 旋转查看](https://neta.art/app/3d-skill-book?model=house-wood) · 温暖 / 俏皮 / 高饱和 / 日光
 
 Inspiration · 灵感来源：jiyuan《星铃屿》 · 发条湾
 
@@ -317,9 +317,9 @@ Inspiration · 灵感来源：jiyuan《星铃屿》 · 发条湾
 
 ## 羊毛毡
 
-[![羊毛毡](../images/folio-wool.jpg)](https://neta.art/w/jiyuan/3d/skill-book?model=folio-wool)
+[![羊毛毡](../images/folio-wool.jpg)](https://neta.art/app/3d-skill-book?model=folio-wool)
 
-[View in 3D · 旋转查看](https://neta.art/w/jiyuan/3d/skill-book?model=folio-wool) · 温暖 / 治愈 / 自然色 / 日光
+[View in 3D · 旋转查看](https://neta.art/app/3d-skill-book?model=folio-wool) · 温暖 / 治愈 / 自然色 / 日光
 
 Inspiration · 灵感来源：自制 · 3D 风格库
 
@@ -353,9 +353,9 @@ Y 轴向上，海面 y=0。沿角度 t 取岛岸半径 r=5.3+0.23sin(3t+0.24)+0.
 
 ## 手工定格布景
 
-[![手工定格布景](../images/harold.jpg)](https://neta.art/w/jiyuan/3d/skill-book?model=harold)
+[![手工定格布景](../images/harold.jpg)](https://neta.art/app/3d-skill-book?model=harold)
 
-[View in 3D · 旋转查看](https://neta.art/w/jiyuan/3d/skill-book?model=harold) · 怀旧 / 温暖 / 自然色 / 日光
+[View in 3D · 旋转查看](https://neta.art/app/3d-skill-book?model=harold) · 怀旧 / 温暖 / 自然色 / 日光
 
 Inspiration · 灵感来源：《Harold Halibut》
 
@@ -389,9 +389,9 @@ Y 轴向上，海面 y=0。沿角度 t 取岛岸半径 r=5.3+0.23sin(3t+0.24)+0.
 
 ## 白纸雕塑
 
-[![白纸雕塑](../images/papetura.jpg)](https://neta.art/w/jiyuan/3d/skill-book?model=papetura)
+[![白纸雕塑](../images/papetura.jpg)](https://neta.art/app/3d-skill-book?model=papetura)
 
-[View in 3D · 旋转查看](https://neta.art/w/jiyuan/3d/skill-book?model=papetura) · 宁静 / 梦幻 / 低饱和 / 黄昏暖光
+[View in 3D · 旋转查看](https://neta.art/app/3d-skill-book?model=papetura) · 宁静 / 梦幻 / 低饱和 / 黄昏暖光
 
 Inspiration · 灵感来源：《Papetura》
 
@@ -425,9 +425,9 @@ Y 轴向上，海面 y=0。沿角度 t 取岛岸半径 r=5.3+0.23sin(3t+0.24)+0.
 
 ## 彩绘玻璃
 
-[![彩绘玻璃](../images/house-stained.jpg)](https://neta.art/w/jiyuan/3d/skill-book?model=house-stained)
+[![彩绘玻璃](../images/house-stained.jpg)](https://neta.art/app/3d-skill-book?model=house-stained)
 
-[View in 3D · 旋转查看](https://neta.art/w/jiyuan/3d/skill-book?model=house-stained) · 梦幻 / 庄重 / 高饱和 / 夜景
+[View in 3D · 旋转查看](https://neta.art/app/3d-skill-book?model=house-stained) · 梦幻 / 庄重 / 高饱和 / 夜景
 
 Inspiration · 灵感来源：原创 · 十六种游戏世界
 
@@ -461,9 +461,9 @@ Y 轴向上，海面 y=0。沿角度 t 取岛岸半径 r=5.3+0.23sin(3t+0.24)+0.
 
 ## 竹篾编织
 
-[![竹篾编织](../images/lab-bamboo.jpg)](https://neta.art/w/jiyuan/3d/skill-book?model=lab-bamboo)
+[![竹篾编织](../images/lab-bamboo.jpg)](https://neta.art/app/3d-skill-book?model=lab-bamboo)
 
-[View in 3D · 旋转查看](https://neta.art/w/jiyuan/3d/skill-book?model=lab-bamboo) · 温暖 / 怀旧 / 自然色 / 黄昏暖光
+[View in 3D · 旋转查看](https://neta.art/app/3d-skill-book?model=lab-bamboo) · 温暖 / 怀旧 / 自然色 / 黄昏暖光
 
 Inspiration · 灵感来源：Gaudik《潮汕竹篾灯笼》 等 3 件 · Gaudik
 
@@ -497,9 +497,9 @@ Y 轴向上，海面 y=0。沿角度 t 取岛岸半径 r=5.3+0.23sin(3t+0.24)+0.
 
 ## 花信屿 · 星铃邮局
 
-[![花信屿 · 星铃邮局](../images/house-petal.jpg)](https://neta.art/w/jiyuan/3d/skill-book?model=house-petal)
+[![花信屿 · 星铃邮局](../images/house-petal.jpg)](https://neta.art/app/3d-skill-book?model=house-petal)
 
-[View in 3D · 旋转查看](https://neta.art/w/jiyuan/3d/skill-book?model=house-petal) · 治愈 / 梦幻 / 明亮粉彩 / 日光
+[View in 3D · 旋转查看](https://neta.art/app/3d-skill-book?model=house-petal) · 治愈 / 梦幻 / 明亮粉彩 / 日光
 
 Inspiration · 灵感来源：jiyuan《星铃屿》 · 花信屿 · 星铃邮局
 
@@ -528,9 +528,9 @@ Inspiration · 灵感来源：jiyuan《星铃屿》 · 花信屿 · 星铃邮局
 
 ## 美国南方定格童话
 
-[![美国南方定格童话](../images/southmidnight.jpg)](https://neta.art/w/jiyuan/3d/skill-book?model=southmidnight)
+[![美国南方定格童话](../images/southmidnight.jpg)](https://neta.art/app/3d-skill-book?model=southmidnight)
 
-[View in 3D · 旋转查看](https://neta.art/w/jiyuan/3d/skill-book?model=southmidnight) · 怀旧 / 神秘 / 低饱和 / 黄昏暖光
+[View in 3D · 旋转查看](https://neta.art/app/3d-skill-book?model=southmidnight) · 怀旧 / 神秘 / 低饱和 / 黄昏暖光
 
 Inspiration · 灵感来源：《South of Midnight》
 
@@ -564,9 +564,9 @@ Y 轴向上，海面 y=0。沿角度 t 取岛岸半径 r=5.3+0.23sin(3t+0.24)+0.
 
 ## 微缩
 
-[![微缩](../images/mini.jpg)](https://neta.art/w/jiyuan/3d/skill-book?model=mini)
+[![微缩](../images/mini.jpg)](https://neta.art/app/3d-skill-book?model=mini)
 
-[View in 3D · 旋转查看](https://neta.art/w/jiyuan/3d/skill-book?model=mini) · 治愈 / 温暖 / 自然色 / 日光
+[View in 3D · 旋转查看](https://neta.art/app/3d-skill-book?model=mini) · 治愈 / 温暖 / 自然色 / 日光
 
 Inspiration · 灵感来源：《Tiny Glade》《Dorfromantik》
 
@@ -600,9 +600,9 @@ Y 轴向上，海面 y=0。沿角度 t 取岛岸半径 r=5.3+0.23sin(3t+0.24)+0.
 
 ## 虎灯守渡
 
-[![虎灯守渡](../images/house-ginger.jpg)](https://neta.art/w/jiyuan/3d/skill-book?model=house-ginger)
+[![虎灯守渡](../images/house-ginger.jpg)](https://neta.art/app/3d-skill-book?model=house-ginger)
 
-[View in 3D · 旋转查看](https://neta.art/w/jiyuan/3d/skill-book?model=house-ginger) · 温暖 / 俏皮 / 高饱和 / 日光
+[View in 3D · 旋转查看](https://neta.art/app/3d-skill-book?model=house-ginger) · 温暖 / 俏皮 / 高饱和 / 日光
 
 Inspiration · 灵感来源：jiyuan《星铃屿》 · 虎灯守渡
 
@@ -631,9 +631,9 @@ Inspiration · 灵感来源：jiyuan《星铃屿》 · 虎灯守渡
 
 ## 黏土
 
-[![黏土](../images/clay.jpg)](https://neta.art/w/jiyuan/3d/skill-book?model=clay)
+[![黏土](../images/clay.jpg)](https://neta.art/app/3d-skill-book?model=clay)
 
-[View in 3D · 旋转查看](https://neta.art/w/jiyuan/3d/skill-book?model=clay) · 俏皮 / 温暖 / 自然色 / 日光
+[View in 3D · 旋转查看](https://neta.art/app/3d-skill-book?model=clay) · 俏皮 / 温暖 / 自然色 / 日光
 
 Inspiration · 灵感来源：《Hylics 2》《The Dream Machine》
 
@@ -667,9 +667,9 @@ Y 轴向上，海面 y=0。沿角度 t 取岛岸半径 r=5.3+0.23sin(3t+0.24)+0.
 
 ## 拼布绗缝
 
-[![拼布绗缝](../images/house-quilt.jpg)](https://neta.art/w/jiyuan/3d/skill-book?model=house-quilt)
+[![拼布绗缝](../images/house-quilt.jpg)](https://neta.art/app/3d-skill-book?model=house-quilt)
 
-[View in 3D · 旋转查看](https://neta.art/w/jiyuan/3d/skill-book?model=house-quilt) · 温暖 / 怀旧 / 自然色 / 日光
+[View in 3D · 旋转查看](https://neta.art/app/3d-skill-book?model=house-quilt) · 温暖 / 怀旧 / 自然色 / 日光
 
 Inspiration · 灵感来源：原创 · 十六种游戏世界
 

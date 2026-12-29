@@ -8,9 +8,9 @@
 
 ## 美好年代油画奇幻
 
-[![美好年代油画奇幻](../images/clair.jpg)](https://neta.art/w/jiyuan/3d/skill-book?model=clair)
+[![美好年代油画奇幻](../images/clair.jpg)](https://neta.art/app/3d-skill-book?model=clair)
 
-[View in 3D · 旋转查看](https://neta.art/w/jiyuan/3d/skill-book?model=clair) · 怀旧 / 梦幻 / 自然色 / 黄昏暖光
+[View in 3D · 旋转查看](https://neta.art/app/3d-skill-book?model=clair) · 怀旧 / 梦幻 / 自然色 / 黄昏暖光
 
 Inspiration · 灵感来源：《光与影：33号远征队》
 
@@ -44,9 +44,9 @@ Y 轴向上，海面 y=0。沿角度 t 取岛岸半径 r=5.3+0.23sin(3t+0.24)+0.
 
 ## 星月夜
 
-[![星月夜](../images/lab-vangogh.jpg)](https://neta.art/w/jiyuan/3d/skill-book?model=lab-vangogh)
+[![星月夜](../images/lab-vangogh.jpg)](https://neta.art/app/3d-skill-book?model=lab-vangogh)
 
-[View in 3D · 旋转查看](https://neta.art/w/jiyuan/3d/skill-book?model=lab-vangogh) · 热烈 / 梦幻 / 高饱和 / 夜景
+[View in 3D · 旋转查看](https://neta.art/app/3d-skill-book?model=lab-vangogh) · 热烈 / 梦幻 / 高饱和 / 夜景
 
 Inspiration · 灵感来源：安诺涅《星月夜 · Blender 风格化场景》 · 安诺涅
 
@@ -80,9 +80,9 @@ Y 轴向上，海面 y=0。沿角度 t 取岛岸半径 r=5.3+0.23sin(3t+0.24)+0.
 
 ## 墨林残枫
 
-[![墨林残枫](../images/inkbound.jpg)](https://neta.art/w/jiyuan/3d/skill-book?model=inkbound)
+[![墨林残枫](../images/inkbound.jpg)](https://neta.art/app/3d-skill-book?model=inkbound)
 
-[View in 3D · 旋转查看](https://neta.art/w/jiyuan/3d/skill-book?model=inkbound) · 清冷 / 神秘 / 单色 / 限色 / 日光
+[View in 3D · 旋转查看](https://neta.art/app/3d-skill-book?model=inkbound) · 清冷 / 神秘 / 单色 / 限色 / 日光
 
 Inspiration · 灵感来源：《墨林残枫 · INKBOUND》
 
@@ -116,9 +116,9 @@ Y 轴向上，海面 y=0。沿角度 t 取岛岸半径 r=5.3+0.23sin(3t+0.24)+0.
 
 ## 沙漠绘本
 
-[![沙漠绘本](../images/works-portal.jpg)](https://neta.art/w/jiyuan/3d/skill-book?model=works-portal)
+[![沙漠绘本](../images/works-portal.jpg)](https://neta.art/app/3d-skill-book?model=works-portal)
 
-[View in 3D · 旋转查看](https://neta.art/w/jiyuan/3d/skill-book?model=works-portal) · 温暖 / 神秘 / 高饱和 / 日光
+[View in 3D · 旋转查看](https://neta.art/app/3d-skill-book?model=works-portal) · 温暖 / 神秘 / 高饱和 / 日光
 
 Inspiration · 灵感来源：Sira《任意门逃亡》
 
@@ -152,9 +152,9 @@ Y 轴向上，海面 y=0。沿角度 t 取岛岸半径 r=5.3+0.23sin(3t+0.24)+0.
 
 ## 表现主义
 
-[![表现主义](../images/expression.jpg)](https://neta.art/w/jiyuan/3d/skill-book?model=expression)
+[![表现主义](../images/expression.jpg)](https://neta.art/app/3d-skill-book?model=expression)
 
-[View in 3D · 旋转查看](https://neta.art/w/jiyuan/3d/skill-book?model=expression) · 热烈 / 压抑 / 高饱和 / 日光
+[View in 3D · 旋转查看](https://neta.art/app/3d-skill-book?model=expression) · 热烈 / 压抑 / 高饱和 / 日光
 
 Inspiration · 灵感来源：《极乐迪斯科》
 
@@ -188,9 +188,9 @@ Y 轴向上，海面 y=0。沿角度 t 取岛岸半径 r=5.3+0.23sin(3t+0.24)+0.
 
 ## 油画等距
 
-[![油画等距](../images/disco.jpg)](https://neta.art/w/jiyuan/3d/skill-book?model=disco)
+[![油画等距](../images/disco.jpg)](https://neta.art/app/3d-skill-book?model=disco)
 
-[View in 3D · 旋转查看](https://neta.art/w/jiyuan/3d/skill-book?model=disco) · 怀旧 / 压抑 / 低饱和 / 阴雨雾
+[View in 3D · 旋转查看](https://neta.art/app/3d-skill-book?model=disco) · 怀旧 / 压抑 / 低饱和 / 阴雨雾
 
 Inspiration · 灵感来源：《极乐迪斯科》
 
@@ -224,9 +224,9 @@ Y 轴向上，海面 y=0。沿角度 t 取岛岸半径 r=5.3+0.23sin(3t+0.24)+0.
 
 ## 迟到的星期日
 
-[![迟到的星期日](../images/pastel.jpg)](https://neta.art/w/jiyuan/3d/skill-book?model=pastel)
+[![迟到的星期日](../images/pastel.jpg)](https://neta.art/app/3d-skill-book?model=pastel)
 
-[View in 3D · 旋转查看](https://neta.art/w/jiyuan/3d/skill-book?model=pastel) · 治愈 / 俏皮 / 明亮粉彩 / 日光
+[View in 3D · 旋转查看](https://neta.art/app/3d-skill-book?model=pastel) · 治愈 / 俏皮 / 明亮粉彩 / 日光
 
 Inspiration · 灵感来源：jiyuan《星铃屿》 · 迟到的星期日
 
@@ -255,9 +255,9 @@ Inspiration · 灵感来源：jiyuan《星铃屿》 · 迟到的星期日
 
 ## 花潮来信
 
-[![花潮来信](../images/illustration.jpg)](https://neta.art/w/jiyuan/3d/skill-book?model=illustration)
+[![花潮来信](../images/illustration.jpg)](https://neta.art/app/3d-skill-book?model=illustration)
 
-[View in 3D · 旋转查看](https://neta.art/w/jiyuan/3d/skill-book?model=illustration) · 温暖 / 神秘 / 高饱和 / 夜景
+[View in 3D · 旋转查看](https://neta.art/app/3d-skill-book?model=illustration) · 温暖 / 神秘 / 高饱和 / 夜景
 
 Inspiration · 灵感来源：jiyuan《星铃屿》 · 花潮来信
 
@@ -286,9 +286,9 @@ Inspiration · 灵感来源：jiyuan《星铃屿》 · 花潮来信
 
 ## 极简水彩留白
 
-[![极简水彩留白](../images/neva.jpg)](https://neta.art/w/jiyuan/3d/skill-book?model=neva)
+[![极简水彩留白](../images/neva.jpg)](https://neta.art/app/3d-skill-book?model=neva)
 
-[View in 3D · 旋转查看](https://neta.art/w/jiyuan/3d/skill-book?model=neva) · 宁静 / 清冷 / 明亮粉彩 / 日光
+[View in 3D · 旋转查看](https://neta.art/app/3d-skill-book?model=neva) · 宁静 / 清冷 / 明亮粉彩 / 日光
 
 Inspiration · 灵感来源：《Neva》
 
@@ -322,9 +322,9 @@ Y 轴向上，海面 y=0。沿角度 t 取岛岸半径 r=5.3+0.23sin(3t+0.24)+0.
 
 ## 繁花邮局
 
-[![繁花邮局](../images/sketch.jpg)](https://neta.art/w/jiyuan/3d/skill-book?model=sketch)
+[![繁花邮局](../images/sketch.jpg)](https://neta.art/app/3d-skill-book?model=sketch)
 
-[View in 3D · 旋转查看](https://neta.art/w/jiyuan/3d/skill-book?model=sketch) · 俏皮 / 温暖 / 明亮粉彩 / 日光
+[View in 3D · 旋转查看](https://neta.art/app/3d-skill-book?model=sketch) · 俏皮 / 温暖 / 明亮粉彩 / 日光
 
 Inspiration · 灵感来源：jiyuan《星铃屿》 · 繁花邮局
 
@@ -353,9 +353,9 @@ Inspiration · 灵感来源：jiyuan《星铃屿》 · 繁花邮局
 
 ## 双塔墨绘
 
-[![双塔墨绘](../images/ink.jpg)](https://neta.art/w/jiyuan/3d/skill-book?model=ink)
+[![双塔墨绘](../images/ink.jpg)](https://neta.art/app/3d-skill-book?model=ink)
 
-[View in 3D · 旋转查看](https://neta.art/w/jiyuan/3d/skill-book?model=ink) · 宁静 / 清冷 / 单色 / 限色 / 日光
+[View in 3D · 旋转查看](https://neta.art/app/3d-skill-book?model=ink) · 宁静 / 清冷 / 单色 / 限色 / 日光
 
 Inspiration · 灵感来源：自制 · 3D 风格库
 
@@ -389,9 +389,9 @@ Y 轴向上，海面 y=0。沿角度 t 取岛岸半径 r=5.3+0.23sin(3t+0.24)+0.
 
 ## 手绘动画
 
-[![手绘动画](../images/paint.jpg)](https://neta.art/w/jiyuan/3d/skill-book?model=paint)
+[![手绘动画](../images/paint.jpg)](https://neta.art/app/3d-skill-book?model=paint)
 
-[View in 3D · 旋转查看](https://neta.art/w/jiyuan/3d/skill-book?model=paint) · 治愈 / 宁静 / 低饱和 / 日光
+[View in 3D · 旋转查看](https://neta.art/app/3d-skill-book?model=paint) · 治愈 / 宁静 / 低饱和 / 日光
 
 Inspiration · 灵感来源：自制 · 3D 风格库
 
@@ -425,9 +425,9 @@ Y 轴向上，海面 y=0。沿角度 t 取岛岸半径 r=5.3+0.23sin(3t+0.24)+0.
 
 ## 江南浅绛
 
-[![江南浅绛](../images/jiangnan.jpg)](https://neta.art/w/jiyuan/3d/skill-book?model=jiangnan)
+[![江南浅绛](../images/jiangnan.jpg)](https://neta.art/app/3d-skill-book?model=jiangnan)
 
-[View in 3D · 旋转查看](https://neta.art/w/jiyuan/3d/skill-book?model=jiangnan) · 宁静 / 治愈 / 低饱和 / 日光
+[View in 3D · 旋转查看](https://neta.art/app/3d-skill-book?model=jiangnan) · 宁静 / 治愈 / 低饱和 / 日光
 
 Inspiration · 灵感来源：自制 · 星铃屿
 
@@ -461,9 +461,9 @@ Y 轴向上，海面 y=0。沿角度 t 取岛岸半径 r=5.3+0.23sin(3t+0.24)+0.
 
 ## 花信灯屿
 
-[![花信灯屿](../images/wash.jpg)](https://neta.art/w/jiyuan/3d/skill-book?model=wash)
+[![花信灯屿](../images/wash.jpg)](https://neta.art/app/3d-skill-book?model=wash)
 
-[View in 3D · 旋转查看](https://neta.art/w/jiyuan/3d/skill-book?model=wash) · 宁静 / 梦幻 / 明亮粉彩 / 日光
+[View in 3D · 旋转查看](https://neta.art/app/3d-skill-book?model=wash) · 宁静 / 梦幻 / 明亮粉彩 / 日光
 
 Inspiration · 灵感来源：jiyuan《星铃屿》 · 花信灯屿
 

@@ -8,9 +8,9 @@
 
 ## 粗野主义
 
-[![粗野主义](../images/award-control.jpg)](https://neta.art/w/jiyuan/3d/skill-book?model=award-control)
+[![粗野主义](../images/award-control.jpg)](https://neta.art/app/3d-skill-book?model=award-control)
 
-[View in 3D · 旋转查看](https://neta.art/w/jiyuan/3d/skill-book?model=award-control) · 诡异 / 庄重 / 单色 / 限色 / 阴雨雾
+[View in 3D · 旋转查看](https://neta.art/app/3d-skill-book?model=award-control) · 诡异 / 庄重 / 单色 / 限色 / 阴雨雾
 
 Inspiration · 灵感来源：《控制》
 
@@ -44,9 +44,9 @@ Y 轴向上，海面 y=0。沿角度 t 取岛岸半径 r=5.3+0.23sin(3t+0.24)+0.
 
 ## 黑白金线爵士
 
-[![黑白金线爵士](../images/genesisnoir.jpg)](https://neta.art/w/jiyuan/3d/skill-book?model=genesisnoir)
+[![黑白金线爵士](../images/genesisnoir.jpg)](https://neta.art/app/3d-skill-book?model=genesisnoir)
 
-[View in 3D · 旋转查看](https://neta.art/w/jiyuan/3d/skill-book?model=genesisnoir) · 神秘 / 怀旧 / 暗调 / 夜景
+[View in 3D · 旋转查看](https://neta.art/app/3d-skill-book?model=genesisnoir) · 神秘 / 怀旧 / 暗调 / 夜景
 
 Inspiration · 灵感来源：《Genesis Noir》
 
@@ -80,9 +80,9 @@ Y 轴向上，海面 y=0。沿角度 t 取岛岸半径 r=5.3+0.23sin(3t+0.24)+0.
 
 ## 矢量光绘
 
-[![矢量光绘](../images/vector.jpg)](https://neta.art/w/jiyuan/3d/skill-book?model=vector)
+[![矢量光绘](../images/vector.jpg)](https://neta.art/app/3d-skill-book?model=vector)
 
-[View in 3D · 旋转查看](https://neta.art/w/jiyuan/3d/skill-book?model=vector) · 神秘 / 清冷 / 暗调 / 夜景
+[View in 3D · 旋转查看](https://neta.art/app/3d-skill-book?model=vector) · 神秘 / 清冷 / 暗调 / 夜景
 
 Inspiration · 灵感来源：《几何战争 3》
 
@@ -116,9 +116,9 @@ Y 轴向上，海面 y=0。沿角度 t 取岛岸半径 r=5.3+0.23sin(3t+0.24)+0.
 
 ## 体素世界
 
-[![体素世界](../images/voxel.jpg)](https://neta.art/w/jiyuan/3d/skill-book?model=voxel)
+[![体素世界](../images/voxel.jpg)](https://neta.art/app/3d-skill-book?model=voxel)
 
-[View in 3D · 旋转查看](https://neta.art/w/jiyuan/3d/skill-book?model=voxel) · 俏皮 / 自然色 / 日光
+[View in 3D · 旋转查看](https://neta.art/app/3d-skill-book?model=voxel) · 俏皮 / 自然色 / 日光
 
 Inspiration · 灵感来源：《Teardown》《Cloudpunk》
 
@@ -152,9 +152,9 @@ Y 轴向上，海面 y=0。沿角度 t 取岛岸半径 r=5.3+0.23sin(3t+0.24)+0.
 
 ## 迷幻宇宙摇滚
 
-[![迷幻宇宙摇滚](../images/award-artful.jpg)](https://neta.art/w/jiyuan/3d/skill-book?model=award-artful)
+[![迷幻宇宙摇滚](../images/award-artful.jpg)](https://neta.art/app/3d-skill-book?model=award-artful)
 
-[View in 3D · 旋转查看](https://neta.art/w/jiyuan/3d/skill-book?model=award-artful) · 梦幻 / 热烈 / 高饱和 / 夜景
+[View in 3D · 旋转查看](https://neta.art/app/3d-skill-book?model=award-artful) · 梦幻 / 热烈 / 高饱和 / 夜景
 
 Inspiration · 灵感来源：《The Artful Escape》
 
@@ -188,9 +188,9 @@ Y 轴向上，海面 y=0。沿角度 t 取岛岸半径 r=5.3+0.23sin(3t+0.24)+0.
 
 ## 螺夜航标
 
-[![螺夜航标](../images/works-laststar.jpg)](https://neta.art/w/jiyuan/3d/skill-book?model=works-laststar)
+[![螺夜航标](../images/works-laststar.jpg)](https://neta.art/app/3d-skill-book?model=works-laststar)
 
-[View in 3D · 旋转查看](https://neta.art/w/jiyuan/3d/skill-book?model=works-laststar) · 宁静 / 神秘 / 暗调 / 夜景
+[View in 3D · 旋转查看](https://neta.art/app/3d-skill-book?model=works-laststar) · 宁静 / 神秘 / 暗调 / 夜景
 
 Inspiration · 灵感来源：jiyuan《星铃屿》 · 螺夜航标
 
@@ -219,9 +219,9 @@ Inspiration · 灵感来源：jiyuan《星铃屿》 · 螺夜航标
 
 ## 迷幻图案
 
-[![迷幻图案](../images/nine-pattern.jpg)](https://neta.art/w/jiyuan/3d/skill-book?model=nine-pattern)
+[![迷幻图案](../images/nine-pattern.jpg)](https://neta.art/app/3d-skill-book?model=nine-pattern)
 
-[View in 3D · 旋转查看](https://neta.art/w/jiyuan/3d/skill-book?model=nine-pattern) · 诡异 / 热烈 / 高饱和 / 日光
+[View in 3D · 旋转查看](https://neta.art/app/3d-skill-book?model=nine-pattern) · 诡异 / 热烈 / 高饱和 / 日光
 
 Inspiration · 灵感来源：插画转 3D · 九种画法
 
@@ -255,9 +255,9 @@ Y 轴向上，海面 y=0。沿角度 t 取岛岸半径 r=5.3+0.23sin(3t+0.24)+0.
 
 ## 青柠频率
 
-[![青柠频率](../images/lowpoly.jpg)](https://neta.art/w/jiyuan/3d/skill-book?model=lowpoly)
+[![青柠频率](../images/lowpoly.jpg)](https://neta.art/app/3d-skill-book?model=lowpoly)
 
-[View in 3D · 旋转查看](https://neta.art/w/jiyuan/3d/skill-book?model=lowpoly) · 治愈 / 宁静 / 自然色 / 日光
+[View in 3D · 旋转查看](https://neta.art/app/3d-skill-book?model=lowpoly) · 治愈 / 宁静 / 自然色 / 日光
 
 Inspiration · 灵感来源：jiyuan《星铃屿》 · 青柠频率
 
@@ -286,9 +286,9 @@ Inspiration · 灵感来源：jiyuan《星铃屿》 · 青柠频率
 
 ## 平涂剪影夕照
 
-[![平涂剪影夕照](../images/firewatch.jpg)](https://neta.art/w/jiyuan/3d/skill-book?model=firewatch)
+[![平涂剪影夕照](../images/firewatch.jpg)](https://neta.art/app/3d-skill-book?model=firewatch)
 
-[View in 3D · 旋转查看](https://neta.art/w/jiyuan/3d/skill-book?model=firewatch) · 宁静 / 温暖 / 高饱和 / 黄昏暖光
+[View in 3D · 旋转查看](https://neta.art/app/3d-skill-book?model=firewatch) · 宁静 / 温暖 / 高饱和 / 黄昏暖光
 
 Inspiration · 灵感来源：《看火人》
 

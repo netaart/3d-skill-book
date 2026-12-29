@@ -8,9 +8,9 @@
 
 ## 宝石浅湾
 
-[![宝石浅湾](../images/works-slack.jpg)](https://neta.art/w/jiyuan/3d/skill-book?model=works-slack)
+[![宝石浅湾](../images/works-slack.jpg)](https://neta.art/app/3d-skill-book?model=works-slack)
 
-[View in 3D · 旋转查看](https://neta.art/w/jiyuan/3d/skill-book?model=works-slack) · 治愈 / 宁静 / 高饱和 / 日光
+[View in 3D · 旋转查看](https://neta.art/app/3d-skill-book?model=works-slack) · 治愈 / 宁静 / 高饱和 / 日光
 
 Inspiration · 灵感来源：《浅水垂钓 · Slackwater》
 
@@ -44,9 +44,9 @@ Y 轴向上，海面 y=0。沿角度 t 取岛岸半径 r=5.3+0.23sin(3t+0.24)+0.
 
 ## 厚墨线手绘漫画
 
-[![厚墨线手绘漫画](../images/hades.jpg)](https://neta.art/w/jiyuan/3d/skill-book?model=hades)
+[![厚墨线手绘漫画](../images/hades.jpg)](https://neta.art/app/3d-skill-book?model=hades)
 
-[View in 3D · 旋转查看](https://neta.art/w/jiyuan/3d/skill-book?model=hades) · 热烈 / 神秘 / 暗调 / 夜景
+[View in 3D · 旋转查看](https://neta.art/app/3d-skill-book?model=hades) · 热烈 / 神秘 / 暗调 / 夜景
 
 Inspiration · 灵感来源：《哈迪斯》
 
@@ -80,9 +80,9 @@ Y 轴向上，海面 y=0。沿角度 t 取岛岸半径 r=5.3+0.23sin(3t+0.24)+0.
 
 ## 节奏漫画赛璐璐
 
-[![节奏漫画赛璐璐](../images/hifirush.jpg)](https://neta.art/w/jiyuan/3d/skill-book?model=hifirush)
+[![节奏漫画赛璐璐](../images/hifirush.jpg)](https://neta.art/app/3d-skill-book?model=hifirush)
 
-[View in 3D · 旋转查看](https://neta.art/w/jiyuan/3d/skill-book?model=hifirush) · 热烈 / 俏皮 / 高饱和 / 日光
+[View in 3D · 旋转查看](https://neta.art/app/3d-skill-book?model=hifirush) · 热烈 / 俏皮 / 高饱和 / 日光
 
 Inspiration · 灵感来源：《Hi-Fi Rush》
 
@@ -116,9 +116,9 @@ Y 轴向上，海面 y=0。沿角度 t 取岛岸半径 r=5.3+0.23sin(3t+0.24)+0.
 
 ## 橡皮管动画
 
-[![橡皮管动画](../images/rubber.jpg)](https://neta.art/w/jiyuan/3d/skill-book?model=rubber)
+[![橡皮管动画](../images/rubber.jpg)](https://neta.art/app/3d-skill-book?model=rubber)
 
-[View in 3D · 旋转查看](https://neta.art/w/jiyuan/3d/skill-book?model=rubber) · 俏皮 / 怀旧 / 单色 / 限色 / 日光
+[View in 3D · 旋转查看](https://neta.art/app/3d-skill-book?model=rubber) · 俏皮 / 怀旧 / 单色 / 限色 / 日光
 
 Inspiration · 灵感来源：《茶杯头》《MOUSE: P.I. For Hire》
 
@@ -152,9 +152,9 @@ Y 轴向上，海面 y=0。沿角度 t 取岛岸半径 r=5.3+0.23sin(3t+0.24)+0.
 
 ## 赛璐璐海浪
 
-[![赛璐璐海浪](../images/works-inktide.jpg)](https://neta.art/w/jiyuan/3d/skill-book?model=works-inktide)
+[![赛璐璐海浪](../images/works-inktide.jpg)](https://neta.art/app/3d-skill-book?model=works-inktide)
 
-[View in 3D · 旋转查看](https://neta.art/w/jiyuan/3d/skill-book?model=works-inktide) · 热烈 / 俏皮 / 高饱和 / 日光
+[View in 3D · 旋转查看](https://neta.art/app/3d-skill-book?model=works-inktide) · 热烈 / 俏皮 / 高饱和 / 日光
 
 Inspiration · 灵感来源：《INK TIDE · 海上竞速》
 
@@ -188,9 +188,9 @@ Y 轴向上，海面 y=0。沿角度 t 取岛岸半径 r=5.3+0.23sin(3t+0.24)+0.
 
 ## 双色版画
 
-[![双色版画](../images/lab-twotone.jpg)](https://neta.art/w/jiyuan/3d/skill-book?model=lab-twotone)
+[![双色版画](../images/lab-twotone.jpg)](https://neta.art/app/3d-skill-book?model=lab-twotone)
 
-[View in 3D · 旋转查看](https://neta.art/w/jiyuan/3d/skill-book?model=lab-twotone) · 清冷 / 宁静 / 单色 / 限色 / 日光
+[View in 3D · 旋转查看](https://neta.art/app/3d-skill-book?model=lab-twotone) · 清冷 / 宁静 / 单色 / 限色 / 日光
 
 Inspiration · 灵感来源：安诺涅《雪夜持烛 · 3D 赛璐璐箱庭》 · 安诺涅
 
@@ -224,9 +224,9 @@ Y 轴向上，海面 y=0。沿角度 t 取岛岸半径 r=5.3+0.23sin(3t+0.24)+0.
 
 ## 水彩赛璐璐原野
 
-[![水彩赛璐璐原野](../images/botw.jpg)](https://neta.art/w/jiyuan/3d/skill-book?model=botw)
+[![水彩赛璐璐原野](../images/botw.jpg)](https://neta.art/app/3d-skill-book?model=botw)
 
-[View in 3D · 旋转查看](https://neta.art/w/jiyuan/3d/skill-book?model=botw) · 治愈 / 宁静 / 自然色 / 日光
+[View in 3D · 旋转查看](https://neta.art/app/3d-skill-book?model=botw) · 治愈 / 宁静 / 自然色 / 日光
 
 Inspiration · 灵感来源：《塞尔达传说：旷野之息》
 
@@ -260,9 +260,9 @@ Y 轴向上，海面 y=0。沿角度 t 取岛岸半径 r=5.3+0.23sin(3t+0.24)+0.
 
 ## 晴空飞行节
 
-[![晴空飞行节](../images/sky-regatta.jpg)](https://neta.art/w/jiyuan/3d/skill-book?model=sky-regatta)
+[![晴空飞行节](../images/sky-regatta.jpg)](https://neta.art/app/3d-skill-book?model=sky-regatta)
 
-[View in 3D · 旋转查看](https://neta.art/w/jiyuan/3d/skill-book?model=sky-regatta) · 俏皮 / 热烈 / 高饱和 / 日光
+[View in 3D · 旋转查看](https://neta.art/app/3d-skill-book?model=sky-regatta) · 俏皮 / 热烈 / 高饱和 / 日光
 
 Inspiration · 灵感来源：自制 · 星铃屿
 
@@ -296,9 +296,9 @@ Y 轴向上，海面 y=0。沿角度 t 取岛岸半径 r=5.3+0.23sin(3t+0.24)+0.
 
 ## 冲浪漫画
 
-[![冲浪漫画](../images/surf.jpg)](https://neta.art/w/jiyuan/3d/skill-book?model=surf)
+[![冲浪漫画](../images/surf.jpg)](https://neta.art/app/3d-skill-book?model=surf)
 
-[View in 3D · 旋转查看](https://neta.art/w/jiyuan/3d/skill-book?model=surf) · 热烈 / 俏皮 / 高饱和 / 日光
+[View in 3D · 旋转查看](https://neta.art/app/3d-skill-book?model=surf) · 热烈 / 俏皮 / 高饱和 / 日光
 
 Inspiration · 灵感来源：插画转 3D · 九种画法
 
@@ -332,9 +332,9 @@ Y 轴向上，海面 y=0。沿角度 t 取岛岸半径 r=5.3+0.23sin(3t+0.24)+0.
 
 ## 强色漫画
 
-[![强色漫画](../images/bold.jpg)](https://neta.art/w/jiyuan/3d/skill-book?model=bold)
+[![强色漫画](../images/bold.jpg)](https://neta.art/app/3d-skill-book?model=bold)
 
-[View in 3D · 旋转查看](https://neta.art/w/jiyuan/3d/skill-book?model=bold) · 热烈 / 俏皮 / 高饱和 / 黄昏暖光
+[View in 3D · 旋转查看](https://neta.art/app/3d-skill-book?model=bold) · 热烈 / 俏皮 / 高饱和 / 黄昏暖光
 
 Inspiration · 灵感来源：《哈迪斯》《Pyre》
 
@@ -368,9 +368,9 @@ Y 轴向上，海面 y=0。沿角度 t 取岛岸半径 r=5.3+0.23sin(3t+0.24)+0.
 
 ## 皮克斯式电影卡通
 
-[![皮克斯式电影卡通](../images/ittakestwo.jpg)](https://neta.art/w/jiyuan/3d/skill-book?model=ittakestwo)
+[![皮克斯式电影卡通](../images/ittakestwo.jpg)](https://neta.art/app/3d-skill-book?model=ittakestwo)
 
-[View in 3D · 旋转查看](https://neta.art/w/jiyuan/3d/skill-book?model=ittakestwo) · 治愈 / 俏皮 / 高饱和 / 日光
+[View in 3D · 旋转查看](https://neta.art/app/3d-skill-book?model=ittakestwo) · 治愈 / 俏皮 / 高饱和 / 日光
 
 Inspiration · 灵感来源：《双人成行》
 
@@ -404,9 +404,9 @@ Y 轴向上，海面 y=0。沿角度 t 取岛岸半径 r=5.3+0.23sin(3t+0.24)+0.
 
 ## 夸张怪诞卡通
 
-[![夸张怪诞卡通](../images/psychonauts.jpg)](https://neta.art/w/jiyuan/3d/skill-book?model=psychonauts)
+[![夸张怪诞卡通](../images/psychonauts.jpg)](https://neta.art/app/3d-skill-book?model=psychonauts)
 
-[View in 3D · 旋转查看](https://neta.art/w/jiyuan/3d/skill-book?model=psychonauts) · 俏皮 / 诡异 / 高饱和 / 日光
+[View in 3D · 旋转查看](https://neta.art/app/3d-skill-book?model=psychonauts) · 俏皮 / 诡异 / 高饱和 / 日光
 
 Inspiration · 灵感来源：《Psychonauts 2》
 
@@ -440,9 +440,9 @@ Y 轴向上，海面 y=0。沿角度 t 取岛岸半径 r=5.3+0.23sin(3t+0.24)+0.
 
 ## 赛璐璐
 
-[![赛璐璐](../images/cel.jpg)](https://neta.art/w/jiyuan/3d/skill-book?model=cel)
+[![赛璐璐](../images/cel.jpg)](https://neta.art/app/3d-skill-book?model=cel)
 
-[View in 3D · 旋转查看](https://neta.art/w/jiyuan/3d/skill-book?model=cel) · 俏皮 / 热烈 / 自然色 / 日光
+[View in 3D · 旋转查看](https://neta.art/app/3d-skill-book?model=cel) · 俏皮 / 热烈 / 自然色 / 日光
 
 Inspiration · 灵感来源：《罪恶装备 -STRIVE-》《龙珠斗士Z》
 

@@ -6,7 +6,7 @@ data=json.loads((root/'prompts.json').read_text(encoding='utf8'))
 styles={'卡通渲染':'Toon','绘画渲染':'Painterly','实物材质':'Materials','写实与光影':'Lighting','像素与复古成像':'Retro','几何与图形':'Geometry','线稿与版画':'Linework'}
 byid={x['id']:x for x in data}
 assert len(data)==len(byid) and set(styles)==set(x['fam'] for x in data)
-url='https://neta.art/w/jiyuan/3d/skill-book'
+url='https://neta.art/app/3d-skill-book'
 repo='netaart/3d-skill-book'
 def link(x):return 'docs/'+styles[x['fam']]+'.md#'+x['id']
 def save(f,s):(root/f).write_text(s.strip()+'\n',encoding='utf8')
