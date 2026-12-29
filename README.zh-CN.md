@@ -2,7 +2,7 @@
 
 # 钟楼百景
 
-[![收藏数](https://img.shields.io/github/stars/netaart/3d-skill-book?style=social&label=%E6%94%B6%E8%97%8F)](https://github.com/netaart/3d-skill-book) ![场景](https://img.shields.io/badge/%E5%9C%BA%E6%99%AF-165-16796c) ![Three.js](https://img.shields.io/badge/Three.js-WebGL2-222222)
+[![收藏数](https://img.shields.io/github/stars/netaart/3d-skill-book?style=social&label=%E6%94%B6%E8%97%8F&cacheSeconds=300)](https://github.com/netaart/3d-skill-book) ![场景](https://img.shields.io/badge/%E5%9C%BA%E6%99%AF-165-16796c) ![Three.js](https://img.shields.io/badge/Three.js-WebGL2-222222)
 
 [英文版](README.md) · [在线画廊](https://neta.art/app/3d-skill-book?lang=zh-CN) · [提示词数据](prompts.json) · [参与贡献](CONTRIBUTING.zh-CN.md) · [源码指南](src/README.zh-CN.md)
 

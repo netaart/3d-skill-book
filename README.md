@@ -2,7 +2,7 @@
 
 # 3D Skill Book
 
-[![Stars](https://img.shields.io/github/stars/netaart/3d-skill-book?style=social&label=Stars)](https://github.com/netaart/3d-skill-book) ![Scenes](https://img.shields.io/badge/scenes-165-16796c) ![Three.js](https://img.shields.io/badge/Three.js-WebGL2-222222)
+[![Stars](https://img.shields.io/github/stars/netaart/3d-skill-book?style=social&label=Stars&cacheSeconds=300)](https://github.com/netaart/3d-skill-book) ![Scenes](https://img.shields.io/badge/scenes-165-16796c) ![Three.js](https://img.shields.io/badge/Three.js-WebGL2-222222)
 
 [Chinese edition](README.zh-CN.md) · [Live gallery](https://neta.art/app/3d-skill-book?lang=en) · [Prompt data](prompts.en.json) · [Contribute](CONTRIBUTING.md) · [Source guide](src/README.md)
 

@@ -65,7 +65,7 @@ for zh in (True,False):
 
 # {t('钟楼百景','3D Skill Book')}
 
-[![{t('收藏数','Stars')}](https://img.shields.io/github/stars/{repo}?style=social&label={t('%E6%94%B6%E8%97%8F','Stars')})](https://github.com/{repo}) ![{t('场景','Scenes')}](https://img.shields.io/badge/{t('%E5%9C%BA%E6%99%AF','scenes')}-{len(data)}-16796c) ![Three.js](https://img.shields.io/badge/Three.js-WebGL2-222222)
+[![{t('收藏数','Stars')}](https://img.shields.io/github/stars/{repo}?style=social&label={t('%E6%94%B6%E8%97%8F','Stars')}&cacheSeconds=300)](https://github.com/{repo}) ![{t('场景','Scenes')}](https://img.shields.io/badge/{t('%E5%9C%BA%E6%99%AF','scenes')}-{len(data)}-16796c) ![Three.js](https://img.shields.io/badge/Three.js-WebGL2-222222)
 
 {switch} · [{t('在线画廊','Live gallery')}]({url}) · [{t('提示词数据','Prompt data')}]({t('prompts.json','prompts.en.json')}) · [{t('参与贡献','Contribute')}](CONTRIBUTING{suffix}) · [{t('源码指南','Source guide')}](src/README{suffix})
 
