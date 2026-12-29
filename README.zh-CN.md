@@ -1,10 +1,10 @@
-[![Clocktower Island](images/cover.jpg)](https://neta.art/w/jiyuan/3d/skill-book)
+[![钟楼岛](images/cover.jpg)](https://neta.art/w/jiyuan/3d/skill-book)
 
-# 3D Skill Book · 钟楼百景
+# 钟楼百景
 
-[![Stars](https://img.shields.io/github/stars/netaart/3d-skill-book?style=social)](https://github.com/netaart/3d-skill-book) ![Prompts](https://img.shields.io/badge/prompts-100-16796c) ![Three.js](https://img.shields.io/badge/Three.js-WebGL2-222222)
+[![收藏数](https://img.shields.io/github/stars/netaart/3d-skill-book?style=social&label=%E6%94%B6%E8%97%8F)](https://github.com/netaart/3d-skill-book) ![提示词](https://img.shields.io/badge/%E6%8F%90%E7%A4%BA%E8%AF%8D-100-16796c) ![Three.js](https://img.shields.io/badge/Three.js-WebGL2-222222)
 
-[English](README.md) · [简体中文](README.zh-CN.md) · [在线画廊](https://neta.art/w/jiyuan/3d/skill-book) · [JSON](prompts.json) · [参与贡献](CONTRIBUTING.md)
+[英文版](README.md) · [在线画廊](https://neta.art/w/jiyuan/3d/skill-book) · [提示词数据](prompts.json) · [参与贡献](CONTRIBUTING.md)
 
 同一座钟楼，换一种画法，水面、屋顶和远山会怎样变化？这里收录了 100 条中文 Three.js 场景提示词。每条都写明机位、几何比例、材质和首帧验收标准。
 
@@ -13,12 +13,12 @@
 宝石浅湾 | 双塔墨绘 | 虎灯守渡
 :---: | :---: | :---:
 [![宝石浅湾](images/works-slack.jpg)](docs/Toon.md#works-slack) | [![双塔墨绘](images/ink.jpg)](docs/Painterly.md#ink) | [![虎灯守渡](images/house-ginger.jpg)](docs/Materials.md#house-ginger)
-[3D ↗](https://neta.art/w/jiyuan/3d/skill-book?model=works-slack) | [3D ↗](https://neta.art/w/jiyuan/3d/skill-book?model=ink) | [3D ↗](https://neta.art/w/jiyuan/3d/skill-book?model=house-ginger)
+[查看三维场景 ↗](https://neta.art/w/jiyuan/3d/skill-book?model=works-slack) | [查看三维场景 ↗](https://neta.art/w/jiyuan/3d/skill-book?model=ink) | [查看三维场景 ↗](https://neta.art/w/jiyuan/3d/skill-book?model=house-ginger)
 
 微缩 | 迟到的星期日 | 萤灯深林
 :---: | :---: | :---:
 [![微缩](images/mini.jpg)](docs/Materials.md#mini) | [![迟到的星期日](images/pastel.jpg)](docs/Painterly.md#pastel) | [![萤灯深林](images/house-fungi.jpg)](docs/Lighting.md#house-fungi)
-[3D ↗](https://neta.art/w/jiyuan/3d/skill-book?model=mini) | [3D ↗](https://neta.art/w/jiyuan/3d/skill-book?model=pastel) | [3D ↗](https://neta.art/w/jiyuan/3d/skill-book?model=house-fungi)
+[查看三维场景 ↗](https://neta.art/w/jiyuan/3d/skill-book?model=mini) | [查看三维场景 ↗](https://neta.art/w/jiyuan/3d/skill-book?model=pastel) | [查看三维场景 ↗](https://neta.art/w/jiyuan/3d/skill-book?model=house-fungi)
 
 ## 全部提示词
 

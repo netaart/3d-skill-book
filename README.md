@@ -1,36 +1,36 @@
 [![Clocktower Island](images/cover.jpg)](https://neta.art/w/jiyuan/3d/skill-book)
 
-# 3D Skill Book · 钟楼百景
+# 3D Skill Book
 
-[![Stars](https://img.shields.io/github/stars/netaart/3d-skill-book?style=social)](https://github.com/netaart/3d-skill-book) ![Prompts](https://img.shields.io/badge/prompts-100-16796c) ![Three.js](https://img.shields.io/badge/Three.js-WebGL2-222222)
+[![Stars](https://img.shields.io/github/stars/netaart/3d-skill-book?style=social&label=Stars)](https://github.com/netaart/3d-skill-book) ![Prompts](https://img.shields.io/badge/prompts-100-16796c) ![Three.js](https://img.shields.io/badge/Three.js-WebGL2-222222)
 
-[English](README.md) · [简体中文](README.zh-CN.md) · [Live gallery](https://neta.art/w/jiyuan/3d/skill-book) · [JSON](prompts.json) · [Contribute](CONTRIBUTING.md)
+[Chinese edition](README.zh-CN.md) · [Live gallery](https://neta.art/w/jiyuan/3d/skill-book) · [Prompt data](prompts.json) · [Contribute](CONTRIBUTING.md)
 
 One clocktower island, 100 ways to render it in Three.js. Each Chinese prompt describes the camera, geometry, materials and what to check in the first frame.
 
 ## Featured · Click a preview for its prompt
 
-宝石浅湾 | 双塔墨绘 | 虎灯守渡
+Jewel Cove | Twin Towers in Ink | Tiger Lantern at the Ferry
 :---: | :---: | :---:
-[![宝石浅湾](images/works-slack.jpg)](docs/Toon.md#works-slack) | [![双塔墨绘](images/ink.jpg)](docs/Painterly.md#ink) | [![虎灯守渡](images/house-ginger.jpg)](docs/Materials.md#house-ginger)
-[3D ↗](https://neta.art/w/jiyuan/3d/skill-book?model=works-slack) | [3D ↗](https://neta.art/w/jiyuan/3d/skill-book?model=ink) | [3D ↗](https://neta.art/w/jiyuan/3d/skill-book?model=house-ginger)
+[![Jewel Cove](images/works-slack.jpg)](docs/Toon.md#works-slack) | [![Twin Towers in Ink](images/ink.jpg)](docs/Painterly.md#ink) | [![Tiger Lantern at the Ferry](images/house-ginger.jpg)](docs/Materials.md#house-ginger)
+[View in 3D ↗](https://neta.art/w/jiyuan/3d/skill-book?model=works-slack) | [View in 3D ↗](https://neta.art/w/jiyuan/3d/skill-book?model=ink) | [View in 3D ↗](https://neta.art/w/jiyuan/3d/skill-book?model=house-ginger)
 
-微缩 | 迟到的星期日 | 萤灯深林
+Miniature Island | A Belated Sunday | Firefly Forest
 :---: | :---: | :---:
-[![微缩](images/mini.jpg)](docs/Materials.md#mini) | [![迟到的星期日](images/pastel.jpg)](docs/Painterly.md#pastel) | [![萤灯深林](images/house-fungi.jpg)](docs/Lighting.md#house-fungi)
-[3D ↗](https://neta.art/w/jiyuan/3d/skill-book?model=mini) | [3D ↗](https://neta.art/w/jiyuan/3d/skill-book?model=pastel) | [3D ↗](https://neta.art/w/jiyuan/3d/skill-book?model=house-fungi)
+[![Miniature Island](images/mini.jpg)](docs/Materials.md#mini) | [![A Belated Sunday](images/pastel.jpg)](docs/Painterly.md#pastel) | [![Firefly Forest](images/house-fungi.jpg)](docs/Lighting.md#house-fungi)
+[View in 3D ↗](https://neta.art/w/jiyuan/3d/skill-book?model=mini) | [View in 3D ↗](https://neta.art/w/jiyuan/3d/skill-book?model=pastel) | [View in 3D ↗](https://neta.art/w/jiyuan/3d/skill-book?model=house-fungi)
 
 ## All prompts
 
 Style | Count | Examples
 ---|---:|---
-[Toon](docs/Toon.md) | 13 | 宝石浅湾 · 厚墨线手绘漫画 · 节奏漫画赛璐璐
-[Painterly](docs/Painterly.md) | 14 | 美好年代油画奇幻 · 星月夜 · 墨林残枫
-[Materials](docs/Materials.md) | 20 | 冰雪水晶 · 雪景球 · 蜜卷灯屿
-[Lighting](docs/Lighting.md) | 27 | 雨夜森林惊悚 · 冷灰单光源剪影 · 多层发光环境
-[Retro](docs/Retro.md) | 9 | 霓虹像素 · 粗颗粒像素 · 像素与三维融合
-[Geometry](docs/Geometry.md) | 9 | 粗野主义 · 黑白金线爵士 · 矢量光绘
-[Linework](docs/Linework.md) | 8 | 铜版画 · 黑绘陶器 · 湖区旅行版画
+[Toon](docs/Toon.md) | 13 | Jewel Cove · Bold Ink Comics · Rhythmic Cel Shading
+[Painterly](docs/Painterly.md) | 14 | Belle Époque Fantasy in Oils · Starry Night · Autumn Maples in Ink
+[Materials](docs/Materials.md) | 20 | Ice Crystals · Snow Globe · Honey Roll Lantern Island
+[Lighting](docs/Lighting.md) | 27 | Rainy Forest Thriller · Cool Gray Silhouettes · Layered Glow
+[Retro](docs/Retro.md) | 9 | Neon Pixels · Chunky Pixels · Pixel Art in 3D
+[Geometry](docs/Geometry.md) | 9 | Brutalism · Jazz in Black, White and Gold · Vector Light Painting
+[Linework](docs/Linework.md) | 8 | Copperplate Engraving · Black-Figure Pottery · Lake District Travel Print
 
 ## How to use
 
@@ -40,6 +40,6 @@ Style | Count | Examples
 
 ## Credits and licensing
 
-Thanks to 西西 and the creators credited in each entry. This collection includes prompts and previews, not the player or models.
+Thanks to Xixi and the creators credited in each entry. This collection includes prompts and previews, not the player or models.
 
 Review draft. No redistribution license granted yet.

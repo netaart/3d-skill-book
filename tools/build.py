@@ -37,15 +37,28 @@ Inspiration · 灵感来源：{credit}
 
 '''
  save(f'docs/{en}.md',s)
+english={
+ '宝石浅湾':'Jewel Cove','双塔墨绘':'Twin Towers in Ink','虎灯守渡':'Tiger Lantern at the Ferry',
+ '微缩':'Miniature Island','迟到的星期日':'A Belated Sunday','萤灯深林':'Firefly Forest',
+ '厚墨线手绘漫画':'Bold Ink Comics','节奏漫画赛璐璐':'Rhythmic Cel Shading',
+ '美好年代油画奇幻':'Belle Époque Fantasy in Oils','星月夜':'Starry Night','墨林残枫':'Autumn Maples in Ink',
+ '冰雪水晶':'Ice Crystals','雪景球':'Snow Globe','蜜卷灯屿':'Honey Roll Lantern Island',
+ '雨夜森林惊悚':'Rainy Forest Thriller','冷灰单光源剪影':'Cool Gray Silhouettes','多层发光环境':'Layered Glow',
+ '霓虹像素':'Neon Pixels','粗颗粒像素':'Chunky Pixels','像素与三维融合':'Pixel Art in 3D',
+ '粗野主义':'Brutalism','黑白金线爵士':'Jazz in Black, White and Gold','矢量光绘':'Vector Light Painting',
+ '铜版画':'Copperplate Engraving','黑绘陶器':'Black-Figure Pottery','湖区旅行版画':'Lake District Travel Print'
+}
 for zh in (True,False):
  def t(a,b):return a if zh else b
- s=f'''[![Clocktower Island](images/cover.jpg)]({url})
+ def title(x):return x['name'] if zh else english[x['name']]
+ switch='[英文版](README.md)' if zh else '[Chinese edition](README.zh-CN.md)'
+ s=f'''[![{t('钟楼岛','Clocktower Island')}](images/cover.jpg)]({url})
 
-# 3D Skill Book · 钟楼百景
+# {t('钟楼百景','3D Skill Book')}
 
-[![Stars](https://img.shields.io/github/stars/{repo}?style=social)](https://github.com/{repo}) ![Prompts](https://img.shields.io/badge/prompts-{len(data)}-16796c) ![Three.js](https://img.shields.io/badge/Three.js-WebGL2-222222)
+[![{t('收藏数','Stars')}](https://img.shields.io/github/stars/{repo}?style=social&label={t('%E6%94%B6%E8%97%8F','Stars')})](https://github.com/{repo}) ![{t('提示词','Prompts')}](https://img.shields.io/badge/{t('%E6%8F%90%E7%A4%BA%E8%AF%8D','prompts')}-{len(data)}-16796c) ![Three.js](https://img.shields.io/badge/Three.js-WebGL2-222222)
 
-[English](README.md) · [简体中文](README.zh-CN.md) · [{t('在线画廊','Live gallery')}]({url}) · [JSON](prompts.json) · [{t('参与贡献','Contribute')}](CONTRIBUTING.md)
+{switch} · [{t('在线画廊','Live gallery')}]({url}) · [{t('提示词数据','Prompt data')}](prompts.json) · [{t('参与贡献','Contribute')}](CONTRIBUTING.md)
 
 {t('同一座钟楼，换一种画法，水面、屋顶和远山会怎样变化？这里收录了 '+str(len(data))+' 条中文 Three.js 场景提示词。每条都写明机位、几何比例、材质和首帧验收标准。','One clocktower island, '+str(len(data))+' ways to render it in Three.js. Each Chinese prompt describes the camera, geometry, materials and what to check in the first frame.')}
 
@@ -53,10 +66,10 @@ for zh in (True,False):
 
 '''
  for keys in [['works-slack','ink','house-ginger'],['mini','pastel','house-fungi']]:
-  items=[byid[k] for k in keys];s+=' | '.join(x['name'] for x in items)+'\n:---: | :---: | :---:\n'+' | '.join(f"[![{x['name']}](images/{x['id']}.jpg)]({link(x)})" for x in items)+'\n'+' | '.join(f"[3D ↗]({url}?model={x['id']})" for x in items)+'\n\n'
+  items=[byid[k] for k in keys];s+=' | '.join(title(x) for x in items)+'\n:---: | :---: | :---:\n'+' | '.join(f"[![{title(x)}](images/{x['id']}.jpg)]({link(x)})" for x in items)+'\n'+' | '.join(f"[{t('查看三维场景','View in 3D')} ↗]({url}?model={x['id']})" for x in items)+'\n\n'
  s+=t('## 全部提示词','## All prompts')+'\n\n'+t('流派 | 数量 | 示例','Style | Count | Examples')+'\n---|---:|---\n'
  for fam,en in styles.items():
-  rows=[x for x in data if x['fam']==fam];s+=f'[{t(fam,en)}](docs/{en}.md) | {len(rows)} | '+ ' · '.join(x['name'] for x in rows[:3])+'\n'
+  rows=[x for x in data if x['fam']==fam];s+=f'[{t(fam,en)}](docs/{en}.md) | {len(rows)} | '+ ' · '.join(title(x) for x in rows[:3])+'\n'
  s+='\n'+t('''## 如何使用
 
 1. 选一张图，展开提示词，复制整个代码块给能生成 HTML 的编程助手。
@@ -73,5 +86,5 @@ for zh in (True,False):
 
 ## Credits and licensing
 
-Thanks to 西西 and the creators credited in each entry. This collection includes prompts and previews, not the player or models.''')+'\n\n'+t('审阅草案，尚未授予公开再分发许可。','Review draft. No redistribution license granted yet.')
+Thanks to Xixi and the creators credited in each entry. This collection includes prompts and previews, not the player or models.''')+'\n\n'+t('审阅草案，尚未授予公开再分发许可。','Review draft. No redistribution license granted yet.')
  save('README.zh-CN.md' if zh else 'README.md',s)
