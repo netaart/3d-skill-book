@@ -1,962 +1,1587 @@
 [← Home](../README.md)
 
-# Lighting (27)
+# Lighting (49)
 
-[Rainy Forest Thriller](#alanwake) · [Cool Gray Silhouettes](#inside) · [Layered Glow](#lumen) · [Phosphor Dots](#lab-phosphor) · [Neon Pop](#sayonara) · [Glowing Particles](#glow) · [Volumetric Light](#lab-godray) · [Gate of Lights](#works-canyon) · [Firefly Forest](#house-fungi) · [White Model](#works-switch) · [Eastern Mythology](#wukong) · [Aurora Fjord](#polar-fjord) · [Dream Pool](#lab-dreamcore) · [Body Camera](#lab-bodycam) · [Moonlit Night](#night) · [Alien Gloss](#cocoon) · [Night Voyage](#house-pearl) · [Holographic Foil](#works-holo) · [Wind in the Grass](#ghost) · [Neon Souls](#hauntii) · [Golden Autumn](#autumn) · [Muted Drama](#drama) · [Blue City Nights](#works-bluehour) · [Sci-Fi Wasteland](#ds2) · [Seaside Hill at Dusk](#works-railway) · [Glow Graffiti](#concretegenie) · [Magical Realism](#award-kentucky)
+[Rainy Forest Thriller](#alanwake) · [Cool Gray Silhouettes](#inside) · [Layered Glow](#lumen) · [Phosphor Dots](#lab-phosphor) · [Neon Pop](#sayonara) · [Glowing Particles](#glow) · [Volumetric Light](#lab-godray) · [Gate of Lights · works-canyon](#works-canyon) · [Firefly Forest · house-fungi](#house-fungi) · [White Model](#works-switch) · [Eastern Mythology](#wukong) · [Aurora Fjord](#polar-fjord) · [Dream Pool](#lab-dreamcore) · [Body Camera](#lab-bodycam) · [Moonlit Night](#night) · [Alien Gloss](#cocoon) · [Night Voyage · house-pearl](#house-pearl) · [Holographic Foil](#works-holo) · [Wind in the Grass](#ghost) · [Neon Souls](#hauntii) · [Golden Autumn](#autumn) · [Muted Drama](#drama) · [Blue City Nights](#works-bluehour) · [Sci-Fi Wasteland](#ds2) · [Seaside Hill at Dusk](#works-railway) · [Glow Graffiti](#concretegenie) · [Magical Realism](#award-kentucky) · [Firefly Court](#starbell-08) · [Fog Valley Lanterns](#starbell-09) · [Railway in the Mist](#starbell-11) · [Abyssal Gold](#starbell-14) · [Stained Glass Chapel](#starbell-18) · [Iron Gate Lanterns](#starbell-21) · [Misty River](#starbell-22) · [Backlit City](#starbell-23) · [Sunset Steps](#starbell-24) · [Silent Shore](#starbell-27) · [Rock Watch](#starbell-28) · [Stone Gate](#starbell-31) · [Forest Lanterns](#starbell-36) · [Ancient Blue Tree](#starbell-37) · [Emerald Grotto](#starbell-41) · [Golden Passage](#starbell-46) · [Deep Blue Silence](#starbell-47) · [Foggy Shore](#starbell-49) · [Night Ferry](#starbell-50) · [Firefly Forest · starbell-53](#starbell-53) · [Gate of Lights · starbell-56](#starbell-56) · [Night Voyage · starbell-62](#starbell-62)
 
 <a name="alanwake"></a>
 
-## Rainy Forest Thriller
+## Rainy Forest Thriller · `alanwake`
 
 [![Rainy Forest Thriller](../images/alanwake.jpg)](https://neta.art/app/3d-skill-book?lang=en&model=alanwake)
 
-[View in 3D](https://neta.art/app/3d-skill-book?lang=en&model=alanwake) · 诡异 / 压抑 / 暗调 / 夜景
+[View in 3D](https://neta.art/app/3d-skill-book?lang=en&model=alanwake) · Eerie / Moody / Low key / Night
 
-Inspiration：《心灵杀手 2》
+Inspiration: 《心灵杀手 2》
 
 <details>
-<summary>Copy prompt (Chinese)</summary>
+<summary>Show English prompt · Copy from the code block</summary>
 
 ```text
-请交付一个可直接运行的 HTML，用 Three.js 实现可自由环视的「雨夜森林惊悚」。固定库版本，程序生成几何与材质，不依赖本地素材。若附参考图，只用它校对构图与光色，不能把图片当作岛屿或背景贴片。
+Deliver a single runnable HTML file implementing “Rainy Forest Thriller” as a freely orbitable Three.js scene. Pin library versions, generate geometry and materials procedurally and require no local assets. Use any reference image only to check composition, color and lighting, never as a flat island or backdrop.
 
-【首帧目标】
-从海上斜看钟楼小岛。前景小船和码头引向石阶，中景钟楼是视觉中心，远山衬出塔尖。写实与光影，突出冷雾、断续窗火、云光。让海雾从码头掠过，偶尔露出塔基；云隙光缓慢扫过海面，只有几扇窗透出断续暖光。
-暗调，夜景，诡异、压抑。材质与环境起始色：天空 #08101E，雾 #687879，远山 #192A34，水 #142733，阴影 #060F19，亮部 #608087。成图明暗对照色：#0B1B2A、#142534、#253949、#3B5264、#7B6A55。
+【First frame】
+View the clocktower island obliquely from the sea. A foreground boat and pier lead to stone steps. Center attention on the midground clocktower, with distant mountains behind its spire. Style: Realism and lighting. Emphasize Cold mist · Flickering windows · Lit clouds. Let sea fog sweep over the pier, occasionally exposing the tower base. Shafts of light through the clouds drift over the water; only a few windows flicker warmly.
+Low key, Night, Eerie, Moody. Starting colors for materials and environment: sky #08101E, fog #687879, distant peaks #192A34, water #142733, shadow #060F19, highlights #608087. Final value and color references: #0B1B2A, #142534, #253949, #3B5264, #7B6A55.
 
-【先搭白模，锁定比例】
-Y 轴向上，海面 y=0。沿角度 t 取岛岸半径 r=5.3+0.23sin(3t+0.24)+0.153cos(6t)+0.106sin(11t)，岸线 (x,z)=(r cos t,0.823r sin t)。中央抬高，边缘做岩石断面。主塔轴心 (x,z)=(-0.94,-1.53)，钟面中心约 (-0.94,5.242,-0.179)，朝 +Z。分件建出石基、塔身、檐口、尖顶、钟盘和指针。沿 +Z 留出下行台阶，码头向前延至 z≈7，低房和树丛分列两侧，不挡钟面。
+【Blockout and proportions】
+Use Y up and sea level y=0. At angle t use island radius r=5.3+0.23sin(3t+0.24)+0.153cos(6t)+0.106sin(11t) and shoreline (x,z)=(r cos t,0.823r sin t). Raise the center and expose rocky cuts at the edge. Place the tower axis at (x,z)=(-0.94,-1.53), with the clock center near (-0.94,5.242,-0.179) facing +Z. Build the stone base, shaft, cornice, spire, dial and hands separately. Leave descending steps along +Z. Extend the pier forward to z≈7. Flank it with low houses and shrubs without blocking the clock.
 
-【竖屏相机起点】
-透视相机 near=0.08、far=240。令 q=视口宽/高，垂直视角为 2×atan(tan(17°)×max(1,0.75/q))，转为度数传入。目标 P=(0,4.16,1.62)，方位 a=0.255、仰角 b=0.317（弧度），距离 D=max(18.25,14.93/max(0.75,q))×1.225/0.612。机位 P+D×(sin(a)cos(b),sin(b),cos(a)cos(b))，看向 P。竖屏 setViewOffset(w,h,0,round(0.037h),w,h)。先保证塔尖与前景船完整，再微调距离。
+【Portrait camera】
+Perspective camera: near=0.08, far=240. Let q=viewport width/height. Set vertical FOV to 2×atan(tan(17°)×max(1,0.75/q)), converted to degrees before passing it to the camera. Target P=(0,4.16,1.62), azimuth a=0.255, elevation b=0.317 (radians), distance D=max(18.25,14.93/max(0.75,q))×1.225/0.612. Position the camera at P+D×(sin(a)cos(b),sin(b),cos(a)cos(b)), looking at P. In portrait use setViewOffset(w,h,0,round(0.037h),w,h). Keep the entire spire and foreground boat in frame before fine-tuning the distance.
 
-【着色与运动建议】
-用方向光确定亮暗面，半球光只补暗部。按相机深度分层混雾，保留近景屋檐的黑位；仅对亮部做柔光。用镜像相机把岸上景物画入半分辨率纹理，反射时排除水面自身。两层错速波纹横向扰动反射，船体随波轻微起伏。固定随机种子，动画使用秒计时。单指拖动环视、双指或滚轮缩放；调整窗口时重算投影。重复构件用实例化，限制像素比，画面无文字按钮。
+【Shading and motion】
+Use directional light for form and hemisphere light only for shadow fill. Layer fog by camera depth, retain blacks under nearby eaves and apply soft glow only to highlights. Use a mirrored camera to render shore objects to a half-resolution texture, excluding the water itself. Distort reflections laterally with two ripple layers at different speeds. Let the boat bob gently. Fix the random seed and time animation in seconds. Support one-finger orbit and pinch or wheel zoom. Recompute projection on resize. Instance repeated geometry, limit pixel ratio and keep text and buttons out of frame.
 
-【对照验收】
-先看最暗的树林，再找塔下那几盏灯。雨雾抹掉了岸线，断续的微光给这个几乎看不见的港口标出了尺度。
-在 390×844 首帧核对上述特征，再旋转 90° 检查背面、遮挡和倒影。若不符，先改机位与轮廓，再调光色，最后加细节。输出完整代码，不省略着色器或交互逻辑。
+【Visual checks】
+Start in the darkest trees and find the lamps below the tower. Rain and mist erase the shoreline; intermittent glimmers give scale to the barely visible harbor.
+Check these features in the first frame at 390×844. Orbit 90° to inspect the back, occlusion and reflections. Correct camera and silhouettes first, then light and color, and details last. Output complete code including shaders and interaction logic.
 ```
 
 </details>
 
 <a name="inside"></a>
 
-## Cool Gray Silhouettes
+## Cool Gray Silhouettes · `inside`
 
 [![Cool Gray Silhouettes](../images/inside.jpg)](https://neta.art/app/3d-skill-book?lang=en&model=inside)
 
-[View in 3D](https://neta.art/app/3d-skill-book?lang=en&model=inside) · 压抑 / 神秘 / 单色 / 限色 / 阴雨雾
+[View in 3D](https://neta.art/app/3d-skill-book?lang=en&model=inside) · Moody / Mysterious / Monochrome or limited palette / Rain and mist
 
-Inspiration：《Inside》
+Inspiration: 《Inside》
 
 <details>
-<summary>Copy prompt (Chinese)</summary>
+<summary>Show English prompt · Copy from the code block</summary>
 
 ```text
-请交付一个可直接运行的 HTML，用 Three.js 实现可自由环视的「冷灰单光源剪影」。固定库版本，程序生成几何与材质，不依赖本地素材。若附参考图，只用它校对构图与光色，不能把图片当作岛屿或背景贴片。
+Deliver a single runnable HTML file implementing “Cool Gray Silhouettes” as a freely orbitable Three.js scene. Pin library versions, generate geometry and materials procedurally and require no local assets. Use any reference image only to check composition, color and lighting, never as a flat island or backdrop.
 
-【首帧目标】
-从海上斜看钟楼小岛。前景小船和码头引向石阶，中景钟楼是视觉中心，远山衬出塔尖。写实与光影，突出海雾、一束冷光。让塔身大部分沉入雾灰剪影，只留一束冷光斜切码头。远处海雾吞没地平线，船影缓慢穿过亮区。
-单色 / 限色，阴雨雾，压抑、神秘。材质与环境起始色：天空 #34464D，雾 #B0BDB2，远山 #647477，水 #435458，阴影 #0D1519，亮部 #82938F。成图明暗对照色：#4E5852、#687670、#89978F、#AAB6AB、#FCFEE8。
+【First frame】
+View the clocktower island obliquely from the sea. A foreground boat and pier lead to stone steps. Center attention on the midground clocktower, with distant mountains behind its spire. Style: Realism and lighting. Emphasize Sea fog · A single cold beam. Lose most of the tower in a fog-gray silhouette. A single cold beam cuts diagonally across the pier. Sea mist swallows the horizon while a boat silhouette crosses the light slowly.
+Monochrome or limited palette, Rain and mist, Moody, Mysterious. Starting colors for materials and environment: sky #34464D, fog #B0BDB2, distant peaks #647477, water #435458, shadow #0D1519, highlights #82938F. Final value and color references: #4E5852, #687670, #89978F, #AAB6AB, #FCFEE8.
 
-【先搭白模，锁定比例】
-Y 轴向上，海面 y=0。沿角度 t 取岛岸半径 r=5.3+0.23sin(3t+0.24)+0.153cos(6t)+0.106sin(11t)，岸线 (x,z)=(r cos t,0.823r sin t)。中央抬高，边缘做岩石断面。主塔轴心 (x,z)=(-0.94,-1.53)，钟面中心约 (-0.94,5.242,-0.179)，朝 +Z。分件建出石基、塔身、檐口、尖顶、钟盘和指针。沿 +Z 留出下行台阶，码头向前延至 z≈7，低房和树丛分列两侧，不挡钟面。
+【Blockout and proportions】
+Use Y up and sea level y=0. At angle t use island radius r=5.3+0.23sin(3t+0.24)+0.153cos(6t)+0.106sin(11t) and shoreline (x,z)=(r cos t,0.823r sin t). Raise the center and expose rocky cuts at the edge. Place the tower axis at (x,z)=(-0.94,-1.53), with the clock center near (-0.94,5.242,-0.179) facing +Z. Build the stone base, shaft, cornice, spire, dial and hands separately. Leave descending steps along +Z. Extend the pier forward to z≈7. Flank it with low houses and shrubs without blocking the clock.
 
-【竖屏相机起点】
-透视相机 near=0.08、far=240。令 q=视口宽/高，垂直视角为 2×atan(tan(17°)×max(1,0.75/q))，转为度数传入。目标 P=(0,4.16,1.62)，方位 a=0.255、仰角 b=0.317（弧度），距离 D=max(18.25,14.93/max(0.75,q))×1.225/0.612。机位 P+D×(sin(a)cos(b),sin(b),cos(a)cos(b))，看向 P。竖屏 setViewOffset(w,h,0,round(0.037h),w,h)。先保证塔尖与前景船完整，再微调距离。
+【Portrait camera】
+Perspective camera: near=0.08, far=240. Let q=viewport width/height. Set vertical FOV to 2×atan(tan(17°)×max(1,0.75/q)), converted to degrees before passing it to the camera. Target P=(0,4.16,1.62), azimuth a=0.255, elevation b=0.317 (radians), distance D=max(18.25,14.93/max(0.75,q))×1.225/0.612. Position the camera at P+D×(sin(a)cos(b),sin(b),cos(a)cos(b)), looking at P. In portrait use setViewOffset(w,h,0,round(0.037h),w,h). Keep the entire spire and foreground boat in frame before fine-tuning the distance.
 
-【着色与运动建议】
-用方向光确定亮暗面，半球光只补暗部。按相机深度分层混雾，保留近景屋檐的黑位；仅对亮部做柔光。用镜像相机把岸上景物画入半分辨率纹理，反射时排除水面自身。两层错速波纹横向扰动反射，船体随波轻微起伏。固定随机种子，动画使用秒计时。单指拖动环视、双指或滚轮缩放；调整窗口时重算投影。重复构件用实例化，限制像素比，画面无文字按钮。
+【Shading and motion】
+Use directional light for form and hemisphere light only for shadow fill. Layer fog by camera depth, retain blacks under nearby eaves and apply soft glow only to highlights. Use a mirrored camera to render shore objects to a half-resolution texture, excluding the water itself. Distort reflections laterally with two ripple layers at different speeds. Let the boat bob gently. Fix the random seed and time animation in seconds. Support one-finger orbit and pinch or wheel zoom. Recompute projection on resize. Instance repeated geometry, limit pixel ratio and keep text and buttons out of frame.
 
-【对照验收】
-一束冷光从远山后方穿出，照亮平静的海。塔身几乎没有细节，靠雾中一深一浅的剪影交代前后距离。
-在 390×844 首帧核对上述特征，再旋转 90° 检查背面、遮挡和倒影。若不符，先改机位与轮廓，再调光色，最后加细节。输出完整代码，不省略着色器或交互逻辑。
+【Visual checks】
+A cold beam cuts through the mountains to light the still sea. The tower is nearly featureless; silhouettes of different values establish depth in fog.
+Check these features in the first frame at 390×844. Orbit 90° to inspect the back, occlusion and reflections. Correct camera and silhouettes first, then light and color, and details last. Output complete code including shaders and interaction logic.
 ```
 
 </details>
 
 <a name="lumen"></a>
 
-## Layered Glow
+## Layered Glow · `lumen`
 
 [![Layered Glow](../images/lumen.jpg)](https://neta.art/app/3d-skill-book?lang=en&model=lumen)
 
-[View in 3D](https://neta.art/app/3d-skill-book?lang=en&model=lumen) · 温暖 / 梦幻 / 自然色 / 黄昏暖光
+[View in 3D](https://neta.art/app/3d-skill-book?lang=en&model=lumen) · Warm / Dreamy / Natural colors / Warm sunset light
 
-Inspiration：《奥日与黑暗森林》《奥日与萤火意志》
+Inspiration: 《奥日与黑暗森林》《奥日与萤火意志》
 
 <details>
-<summary>Copy prompt (Chinese)</summary>
+<summary>Show English prompt · Copy from the code block</summary>
 
 ```text
-请交付一个可直接运行的 HTML，用 Three.js 实现可自由环视的「多层发光环境」。固定库版本，程序生成几何与材质，不依赖本地素材。若附参考图，只用它校对构图与光色，不能把图片当作岛屿或背景贴片。
+Deliver a single runnable HTML file implementing “Layered Glow” as a freely orbitable Three.js scene. Pin library versions, generate geometry and materials procedurally and require no local assets. Use any reference image only to check composition, color and lighting, never as a flat island or backdrop.
 
-【首帧目标】
-从海上斜看钟楼小岛。前景小船和码头引向石阶，中景钟楼是视觉中心，远山衬出塔尖。写实与光影，突出体积光与氛围。用一束有方向的主光勾出塔尖和屋檐，水面反光补亮背光侧。远山分三层随距离融入薄雾，雾带从山脚缓慢横移。
-自然色，黄昏暖光，温暖、梦幻。成图明暗对照色：#383A55、#4E4F67、#906C54、#D4A592、#FAED96。
+【First frame】
+View the clocktower island obliquely from the sea. A foreground boat and pier lead to stone steps. Center attention on the midground clocktower, with distant mountains behind its spire. Style: Realism and lighting. Emphasize Volumetric light · Haze. Use a directional key to define the spire and eaves. Bounce light off the water into shadow. Fade three mountain layers into haze with distance; drift a mist bank sideways at their feet.
+Natural colors, Warm sunset light, Warm, Dreamy. Final value and color references: #383A55, #4E4F67, #906C54, #D4A592, #FAED96.
 
-【先搭白模，锁定比例】
-Y 轴向上，海面 y=0。沿角度 t 取岛岸半径 r=5.3+0.23sin(3t+0.24)+0.153cos(6t)+0.106sin(11t)，岸线 (x,z)=(r cos t,0.823r sin t)。中央抬高，边缘做岩石断面。主塔轴心 (x,z)=(-0.94,-1.53)，钟面中心约 (-0.94,5.242,-0.179)，朝 +Z。分件建出石基、塔身、檐口、尖顶、钟盘和指针。沿 +Z 留出下行台阶，码头向前延至 z≈7，低房和树丛分列两侧，不挡钟面。
+【Blockout and proportions】
+Use Y up and sea level y=0. At angle t use island radius r=5.3+0.23sin(3t+0.24)+0.153cos(6t)+0.106sin(11t) and shoreline (x,z)=(r cos t,0.823r sin t). Raise the center and expose rocky cuts at the edge. Place the tower axis at (x,z)=(-0.94,-1.53), with the clock center near (-0.94,5.242,-0.179) facing +Z. Build the stone base, shaft, cornice, spire, dial and hands separately. Leave descending steps along +Z. Extend the pier forward to z≈7. Flank it with low houses and shrubs without blocking the clock.
 
-【竖屏相机起点】
-透视相机 near=0.08、far=240。令 q=视口宽/高，垂直视角为 2×atan(tan(17°)×max(1,0.75/q))，转为度数传入。目标 P=(0,4.16,1.62)，方位 a=0.255、仰角 b=0.317（弧度），距离 D=max(18.25,14.93/max(0.75,q))×1.225/0.612。机位 P+D×(sin(a)cos(b),sin(b),cos(a)cos(b))，看向 P。竖屏 setViewOffset(w,h,0,round(0.037h),w,h)。先保证塔尖与前景船完整，再微调距离。
+【Portrait camera】
+Perspective camera: near=0.08, far=240. Let q=viewport width/height. Set vertical FOV to 2×atan(tan(17°)×max(1,0.75/q)), converted to degrees before passing it to the camera. Target P=(0,4.16,1.62), azimuth a=0.255, elevation b=0.317 (radians), distance D=max(18.25,14.93/max(0.75,q))×1.225/0.612. Position the camera at P+D×(sin(a)cos(b),sin(b),cos(a)cos(b)), looking at P. In portrait use setViewOffset(w,h,0,round(0.037h),w,h). Keep the entire spire and foreground boat in frame before fine-tuning the distance.
 
-【着色与运动建议】
-用方向光确定亮暗面，半球光只补暗部。按相机深度分层混雾，保留近景屋檐的黑位；仅对亮部做柔光。用镜像相机把岸上景物画入半分辨率纹理，反射时排除水面自身。两层错速波纹横向扰动反射，船体随波轻微起伏。固定随机种子，动画使用秒计时。单指拖动环视、双指或滚轮缩放；调整窗口时重算投影。重复构件用实例化，限制像素比，画面无文字按钮。
+【Shading and motion】
+Use directional light for form and hemisphere light only for shadow fill. Layer fog by camera depth, retain blacks under nearby eaves and apply soft glow only to highlights. Use a mirrored camera to render shore objects to a half-resolution texture, excluding the water itself. Distort reflections laterally with two ripple layers at different speeds. Let the boat bob gently. Fix the random seed and time animation in seconds. Support one-finger orbit and pinch or wheel zoom. Recompute projection on resize. Instance repeated geometry, limit pixel ratio and keep text and buttons out of frame.
 
-【对照验收】
-亮度沿着石阶向上攀，最后停在塔身。把视线移到水边，细小的光晕已经连成一圈柔软的边界。
-在 390×844 首帧核对上述特征，再旋转 90° 检查背面、遮挡和倒影。若不符，先改机位与轮廓，再调光色，最后加细节。输出完整代码，不省略着色器或交互逻辑。
+【Visual checks】
+Light climbs the steps and comes to rest on the tower. Small halos merge into a soft boundary along the water.
+Check these features in the first frame at 390×844. Orbit 90° to inspect the back, occlusion and reflections. Correct camera and silhouettes first, then light and color, and details last. Output complete code including shaders and interaction logic.
 ```
 
 </details>
 
 <a name="lab-phosphor"></a>
 
-## Phosphor Dots
+## Phosphor Dots · `lab-phosphor`
 
 [![Phosphor Dots](../images/lab-phosphor.jpg)](https://neta.art/app/3d-skill-book?lang=en&model=lab-phosphor)
 
-[View in 3D](https://neta.art/app/3d-skill-book?lang=en&model=lab-phosphor) · 神秘 / 梦幻 / 单色 / 限色 / 夜景
+[View in 3D](https://neta.art/app/3d-skill-book?lang=en&model=lab-phosphor) · Mysterious / Dreamy / Monochrome or limited palette / Night
 
-Inspiration：小丫小二郎《Winter Phosphor · 冬夜磷光》 · 小丫小二郎
+Inspiration: 小丫小二郎《Winter Phosphor · 冬夜磷光》 · 小丫小二郎
 
 <details>
-<summary>Copy prompt (Chinese)</summary>
+<summary>Show English prompt · Copy from the code block</summary>
 
 ```text
-请交付一个可直接运行的 HTML，用 Three.js 实现可自由环视的「粒子磷光点阵」。固定库版本，程序生成几何与材质，不依赖本地素材。若附参考图，只用它校对构图与光色，不能把图片当作岛屿或背景贴片。
+Deliver a single runnable HTML file implementing “Phosphor Dots” as a freely orbitable Three.js scene. Pin library versions, generate geometry and materials procedurally and require no local assets. Use any reference image only to check composition, color and lighting, never as a flat island or backdrop.
 
-【首帧目标】
-从海上斜看钟楼小岛。前景小船和码头引向石阶，中景钟楼是视觉中心，远山衬出塔尖。写实与光影，突出余辉、点屏。用一束有方向的主光勾出塔尖和屋檐，水面反光补亮背光侧。远山分三层随距离融入薄雾，雾带从山脚缓慢横移。
-单色 / 限色，夜景，神秘、梦幻。材质与环境起始色：阴影 #080E24，亮部 #72FFB9，强调色 #FFA33B，海水 #259B81，天空 #001424。成图明暗对照色：#081728、#0C2A36、#1B4D45、#2C6D53、#378766。
+【First frame】
+View the clocktower island obliquely from the sea. A foreground boat and pier lead to stone steps. Center attention on the midground clocktower, with distant mountains behind its spire. Style: Realism and lighting. Emphasize Afterglow · Dot display. Use a directional key to define the spire and eaves. Bounce light off the water into shadow. Fade three mountain layers into haze with distance; drift a mist bank sideways at their feet.
+Monochrome or limited palette, Night, Mysterious, Dreamy. Starting colors for materials and environment: shadow #080E24, highlights #72FFB9, accent #FFA33B, sea #259B81, sky #001424. Final value and color references: #081728, #0C2A36, #1B4D45, #2C6D53, #378766.
 
-【先搭白模，锁定比例】
-Y 轴向上，海面 y=0。沿角度 t 取岛岸半径 r=5.3+0.23sin(3t+0.24)+0.153cos(6t)+0.106sin(11t)，岸线 (x,z)=(r cos t,0.823r sin t)。中央抬高，边缘做岩石断面。主塔轴心 (x,z)=(-0.94,-1.53)，钟面中心约 (-0.94,5.242,-0.179)，朝 +Z。分件建出石基、塔身、檐口、尖顶、钟盘和指针。沿 +Z 留出下行台阶，码头向前延至 z≈7，低房和树丛分列两侧，不挡钟面。
+【Blockout and proportions】
+Use Y up and sea level y=0. At angle t use island radius r=5.3+0.23sin(3t+0.24)+0.153cos(6t)+0.106sin(11t) and shoreline (x,z)=(r cos t,0.823r sin t). Raise the center and expose rocky cuts at the edge. Place the tower axis at (x,z)=(-0.94,-1.53), with the clock center near (-0.94,5.242,-0.179) facing +Z. Build the stone base, shaft, cornice, spire, dial and hands separately. Leave descending steps along +Z. Extend the pier forward to z≈7. Flank it with low houses and shrubs without blocking the clock.
 
-【竖屏相机起点】
-透视相机 near=0.08、far=240。令 q=视口宽/高，垂直视角为 2×atan(tan(17°)×max(1,0.75/q))，转为度数传入。目标 P=(0,4.16,1.62)，方位 a=0.255、仰角 b=0.428（弧度），距离 D=max(18.25,14.93/max(0.75,q))×1.225/0.612。机位 P+D×(sin(a)cos(b),sin(b),cos(a)cos(b))，看向 P。竖屏 setViewOffset(w,h,0,round(0.037h),w,h)。先保证塔尖与前景船完整，再微调距离。
+【Portrait camera】
+Perspective camera: near=0.08, far=240. Let q=viewport width/height. Set vertical FOV to 2×atan(tan(17°)×max(1,0.75/q)), converted to degrees before passing it to the camera. Target P=(0,4.16,1.62), azimuth a=0.255, elevation b=0.428 (radians), distance D=max(18.25,14.93/max(0.75,q))×1.225/0.612. Position the camera at P+D×(sin(a)cos(b),sin(b),cos(a)cos(b)), looking at P. In portrait use setViewOffset(w,h,0,round(0.037h),w,h). Keep the entire spire and foreground boat in frame before fine-tuning the distance.
 
-【着色与运动建议】
-用方向光确定亮暗面，半球光只补暗部。按相机深度分层混雾，保留近景屋檐的黑位；仅对亮部做柔光。用镜像相机把岸上景物画入半分辨率纹理，反射时排除水面自身。两层错速波纹横向扰动反射，船体随波轻微起伏。固定随机种子，动画使用秒计时。单指拖动环视、双指或滚轮缩放；调整窗口时重算投影。重复构件用实例化，限制像素比，画面无文字按钮。
+【Shading and motion】
+Use directional light for form and hemisphere light only for shadow fill. Layer fog by camera depth, retain blacks under nearby eaves and apply soft glow only to highlights. Use a mirrored camera to render shore objects to a half-resolution texture, excluding the water itself. Distort reflections laterally with two ripple layers at different speeds. Let the boat bob gently. Fix the random seed and time animation in seconds. Support one-finger orbit and pinch or wheel zoom. Recompute projection on resize. Instance repeated geometry, limit pixel ratio and keep text and buttons out of frame.
 
-【对照验收】
-把绿光看成一粒粒发亮的点，塔尖最密，海面最疏。点阵间露出的深色空隙，让光像刚刚熄灭的屏幕一样有余辉。
-在 390×844 首帧核对上述特征，再旋转 90° 检查背面、遮挡和倒影。若不符，先改机位与轮廓，再调光色，最后加细节。输出完整代码，不省略着色器或交互逻辑。
+【Visual checks】
+Green points cluster at the spire and thin out over the sea. Dark gaps give the matrix the afterglow of a screen just switched off.
+Check these features in the first frame at 390×844. Orbit 90° to inspect the back, occlusion and reflections. Correct camera and silhouettes first, then light and color, and details last. Output complete code including shaders and interaction logic.
 ```
 
 </details>
 
 <a name="sayonara"></a>
 
-## Neon Pop
+## Neon Pop · `sayonara`
 
 [![Neon Pop](../images/sayonara.jpg)](https://neta.art/app/3d-skill-book?lang=en&model=sayonara)
 
-[View in 3D](https://neta.art/app/3d-skill-book?lang=en&model=sayonara) · 热烈 / 梦幻 / 高饱和 / 夜景
+[View in 3D](https://neta.art/app/3d-skill-book?lang=en&model=sayonara) · Vibrant / Dreamy / High saturation / Night
 
-Inspiration：《Sayonara Wild Hearts》
+Inspiration: 《Sayonara Wild Hearts》
 
 <details>
-<summary>Copy prompt (Chinese)</summary>
+<summary>Show English prompt · Copy from the code block</summary>
 
 ```text
-请交付一个可直接运行的 HTML，用 Three.js 实现可自由环视的「霓虹流行乐」。固定库版本，程序生成几何与材质，不依赖本地素材。若附参考图，只用它校对构图与光色，不能把图片当作岛屿或背景贴片。
+Deliver a single runnable HTML file implementing “Neon Pop” as a freely orbitable Three.js scene. Pin library versions, generate geometry and materials procedurally and require no local assets. Use any reference image only to check composition, color and lighting, never as a flat island or backdrop.
 
-【首帧目标】
-从海上斜看钟楼小岛。前景小船和码头引向石阶，中景钟楼是视觉中心，远山衬出塔尖。写实与光影，突出粉月、蓝紫双色光。用一束有方向的主光勾出塔尖和屋檐，水面反光补亮背光侧。远山分三层随距离融入薄雾，雾带从山脚缓慢横移。
-高饱和，夜景，热烈、梦幻。材质与环境起始色：天空 #180C44，雾 #CC3C93，远山 #41247D，水 #291858，阴影 #160D39，亮部 #6EDEFB。成图明暗对照色：#130732、#2D0D4F、#4F116E、#6D1690、#F926B8。
+【First frame】
+View the clocktower island obliquely from the sea. A foreground boat and pier lead to stone steps. Center attention on the midground clocktower, with distant mountains behind its spire. Style: Realism and lighting. Emphasize Pink moon · Blue and violet light. Use a directional key to define the spire and eaves. Bounce light off the water into shadow. Fade three mountain layers into haze with distance; drift a mist bank sideways at their feet.
+High saturation, Night, Vibrant, Dreamy. Starting colors for materials and environment: sky #180C44, fog #CC3C93, distant peaks #41247D, water #291858, shadow #160D39, highlights #6EDEFB. Final value and color references: #130732, #2D0D4F, #4F116E, #6D1690, #F926B8.
 
-【先搭白模，锁定比例】
-Y 轴向上，海面 y=0。沿角度 t 取岛岸半径 r=5.3+0.23sin(3t+0.24)+0.153cos(6t)+0.106sin(11t)，岸线 (x,z)=(r cos t,0.823r sin t)。中央抬高，边缘做岩石断面。主塔轴心 (x,z)=(-0.94,-1.53)，钟面中心约 (-0.94,5.242,-0.179)，朝 +Z。分件建出石基、塔身、檐口、尖顶、钟盘和指针。沿 +Z 留出下行台阶，码头向前延至 z≈7，低房和树丛分列两侧，不挡钟面。
+【Blockout and proportions】
+Use Y up and sea level y=0. At angle t use island radius r=5.3+0.23sin(3t+0.24)+0.153cos(6t)+0.106sin(11t) and shoreline (x,z)=(r cos t,0.823r sin t). Raise the center and expose rocky cuts at the edge. Place the tower axis at (x,z)=(-0.94,-1.53), with the clock center near (-0.94,5.242,-0.179) facing +Z. Build the stone base, shaft, cornice, spire, dial and hands separately. Leave descending steps along +Z. Extend the pier forward to z≈7. Flank it with low houses and shrubs without blocking the clock.
 
-【竖屏相机起点】
-透视相机 near=0.08、far=240。令 q=视口宽/高，垂直视角为 2×atan(tan(17°)×max(1,0.75/q))，转为度数传入。目标 P=(0,4.16,1.62)，方位 a=0.255、仰角 b=0.317（弧度），距离 D=max(18.25,14.93/max(0.75,q))×1.225/0.612。机位 P+D×(sin(a)cos(b),sin(b),cos(a)cos(b))，看向 P。竖屏 setViewOffset(w,h,0,round(0.037h),w,h)。先保证塔尖与前景船完整，再微调距离。
+【Portrait camera】
+Perspective camera: near=0.08, far=240. Let q=viewport width/height. Set vertical FOV to 2×atan(tan(17°)×max(1,0.75/q)), converted to degrees before passing it to the camera. Target P=(0,4.16,1.62), azimuth a=0.255, elevation b=0.317 (radians), distance D=max(18.25,14.93/max(0.75,q))×1.225/0.612. Position the camera at P+D×(sin(a)cos(b),sin(b),cos(a)cos(b)), looking at P. In portrait use setViewOffset(w,h,0,round(0.037h),w,h). Keep the entire spire and foreground boat in frame before fine-tuning the distance.
 
-【着色与运动建议】
-用方向光确定亮暗面，半球光只补暗部。按相机深度分层混雾，保留近景屋檐的黑位；仅对亮部做柔光。用镜像相机把岸上景物画入半分辨率纹理，反射时排除水面自身。两层错速波纹横向扰动反射，船体随波轻微起伏。固定随机种子，动画使用秒计时。单指拖动环视、双指或滚轮缩放；调整窗口时重算投影。重复构件用实例化，限制像素比，画面无文字按钮。
+【Shading and motion】
+Use directional light for form and hemisphere light only for shadow fill. Layer fog by camera depth, retain blacks under nearby eaves and apply soft glow only to highlights. Use a mirrored camera to render shore objects to a half-resolution texture, excluding the water itself. Distort reflections laterally with two ripple layers at different speeds. Let the boat bob gently. Fix the random seed and time animation in seconds. Support one-finger orbit and pinch or wheel zoom. Recompute projection on resize. Instance repeated geometry, limit pixel ratio and keep text and buttons out of frame.
 
-【对照验收】
-圆月把紫色夜空点出一个重音，水里的桃红反光向前延伸。蓝色的塔影正好截断这条光路。
-在 390×844 首帧核对上述特征，再旋转 90° 检查背面、遮挡和倒影。若不符，先改机位与轮廓，再调光色，最后加细节。输出完整代码，不省略着色器或交互逻辑。
+【Visual checks】
+A full moon accents the violet sky. A pink reflection reaches forward until the blue tower shadow cuts across it.
+Check these features in the first frame at 390×844. Orbit 90° to inspect the back, occlusion and reflections. Correct camera and silhouettes first, then light and color, and details last. Output complete code including shaders and interaction logic.
 ```
 
 </details>
 
 <a name="glow"></a>
 
-## Glowing Particles
+## Glowing Particles · `glow`
 
 [![Glowing Particles](../images/glow.jpg)](https://neta.art/app/3d-skill-book?lang=en&model=glow)
 
-[View in 3D](https://neta.art/app/3d-skill-book?lang=en&model=glow) · 梦幻 / 神秘 / 暗调 / 夜景
+[View in 3D](https://neta.art/app/3d-skill-book?lang=en&model=glow) · Dreamy / Mysterious / Low key / Night
 
-Inspiration：自制 · 3D 风格库
+Inspiration: 自制 · 3D 风格库
 
 <details>
-<summary>Copy prompt (Chinese)</summary>
+<summary>Show English prompt · Copy from the code block</summary>
 
 ```text
-请交付一个可直接运行的 HTML，用 Three.js 实现可自由环视的「荧光粒子」。固定库版本，程序生成几何与材质，不依赖本地素材。若附参考图，只用它校对构图与光色，不能把图片当作岛屿或背景贴片。
+Deliver a single runnable HTML file implementing “Glowing Particles” as a freely orbitable Three.js scene. Pin library versions, generate geometry and materials procedurally and require no local assets. Use any reference image only to check composition, color and lighting, never as a flat island or backdrop.
 
-【首帧目标】
-从海上斜看钟楼小岛。前景小船和码头引向石阶，中景钟楼是视觉中心，远山衬出塔尖。写实与光影，突出翡翠萤火、金色灯芯。让深青色水面衬出薄荷绿的颗粒轮廓，塔窗中心留几处暖金高光。只增加亮部的绿色分量，不额外堆叠粒子。
-暗调，夜景，梦幻、神秘。成图明暗对照色：#02151A、#064038、#13A87A、#53F3BE、#FFE78B。
+【First frame】
+View the clocktower island obliquely from the sea. A foreground boat and pier lead to stone steps. Center attention on the midground clocktower, with distant mountains behind its spire. Style: Realism and lighting. Emphasize Emerald fireflies · Golden wicks. Set mint-green particle edges against dark teal water, with warm gold accents in the tower windows. Increase only the green component of highlights; do not add particles.
+Low key, Night, Dreamy, Mysterious. Final value and color references: #02151A, #064038, #13A87A, #53F3BE, #FFE78B.
 
-【先搭白模，锁定比例】
-Y 轴向上，海面 y=0。沿角度 t 取岛岸半径 r=5.3+0.23sin(3t+0.24)+0.153cos(6t)+0.106sin(11t)，岸线 (x,z)=(r cos t,0.823r sin t)。中央抬高，边缘做岩石断面。主塔轴心 (x,z)=(-0.94,-1.53)，钟面中心约 (-0.94,5.242,-0.179)，朝 +Z。分件建出石基、塔身、檐口、尖顶、钟盘和指针。沿 +Z 留出下行台阶，码头向前延至 z≈7，低房和树丛分列两侧，不挡钟面。
+【Blockout and proportions】
+Use Y up and sea level y=0. At angle t use island radius r=5.3+0.23sin(3t+0.24)+0.153cos(6t)+0.106sin(11t) and shoreline (x,z)=(r cos t,0.823r sin t). Raise the center and expose rocky cuts at the edge. Place the tower axis at (x,z)=(-0.94,-1.53), with the clock center near (-0.94,5.242,-0.179) facing +Z. Build the stone base, shaft, cornice, spire, dial and hands separately. Leave descending steps along +Z. Extend the pier forward to z≈7. Flank it with low houses and shrubs without blocking the clock.
 
-【竖屏相机起点】
-透视相机 near=0.08、far=240。令 q=视口宽/高，垂直视角为 2×atan(tan(17°)×max(1,0.75/q))，转为度数传入。目标 P=(0,4.16,1.62)，方位 a=0.255、仰角 b=0.171（弧度），距离 D=max(18.25,14.93/max(0.75,q))×1.225/0.612。机位 P+D×(sin(a)cos(b),sin(b),cos(a)cos(b))，看向 P。竖屏 setViewOffset(w,h,0,round(0.037h),w,h)。先保证塔尖与前景船完整，再微调距离。
+【Portrait camera】
+Perspective camera: near=0.08, far=240. Let q=viewport width/height. Set vertical FOV to 2×atan(tan(17°)×max(1,0.75/q)), converted to degrees before passing it to the camera. Target P=(0,4.16,1.62), azimuth a=0.255, elevation b=0.171 (radians), distance D=max(18.25,14.93/max(0.75,q))×1.225/0.612. Position the camera at P+D×(sin(a)cos(b),sin(b),cos(a)cos(b)), looking at P. In portrait use setViewOffset(w,h,0,round(0.037h),w,h). Keep the entire spire and foreground boat in frame before fine-tuning the distance.
 
-【着色与运动建议】
-用方向光确定亮暗面，半球光只补暗部。按相机深度分层混雾，保留近景屋檐的黑位；仅对亮部做柔光。用镜像相机把岸上景物画入半分辨率纹理，反射时排除水面自身。两层错速波纹横向扰动反射，船体随波轻微起伏。固定随机种子，动画使用秒计时。单指拖动环视、双指或滚轮缩放；调整窗口时重算投影。重复构件用实例化，限制像素比，画面无文字按钮。
+【Shading and motion】
+Use directional light for form and hemisphere light only for shadow fill. Layer fog by camera depth, retain blacks under nearby eaves and apply soft glow only to highlights. Use a mirrored camera to render shore objects to a half-resolution texture, excluding the water itself. Distort reflections laterally with two ripple layers at different speeds. Let the boat bob gently. Fix the random seed and time animation in seconds. Support one-finger orbit and pinch or wheel zoom. Recompute projection on resize. Instance repeated geometry, limit pixel ratio and keep text and buttons out of frame.
 
-【对照验收】
-海水暗得看不出岸线，薄荷绿的光点却把石阶和树冠描了出来。钟楼里的灯芯是暖金色的。
-在 390×844 首帧核对上述特征，再旋转 90° 检查背面、遮挡和倒影。若不符，先改机位与轮廓，再调光色，最后加细节。输出完整代码，不省略着色器或交互逻辑。
+【Visual checks】
+The water is too dark to reveal the shore. Mint lights trace steps and foliage, while the lamp core inside the tower glows warm gold.
+Check these features in the first frame at 390×844. Orbit 90° to inspect the back, occlusion and reflections. Correct camera and silhouettes first, then light and color, and details last. Output complete code including shaders and interaction logic.
 ```
 
 </details>
 
 <a name="lab-godray"></a>
 
-## Volumetric Light
+## Volumetric Light · `lab-godray`
 
 [![Volumetric Light](../images/lab-godray.jpg)](https://neta.art/app/3d-skill-book?lang=en&model=lab-godray)
 
-[View in 3D](https://neta.art/app/3d-skill-book?lang=en&model=lab-godray) · 宁静 / 神秘 / 低饱和 / 黄昏暖光
+[View in 3D](https://neta.art/app/3d-skill-book?lang=en&model=lab-godray) · Calm / Mysterious / Low saturation / Warm sunset light
 
-Inspiration：安诺涅《观察单间 207 · 风格化渲染小样》 · 安诺涅
+Inspiration: 安诺涅《观察单间 207 · 风格化渲染小样》 · 安诺涅
 
 <details>
-<summary>Copy prompt (Chinese)</summary>
+<summary>Show English prompt · Copy from the code block</summary>
 
 ```text
-请交付一个可直接运行的 HTML，用 Three.js 实现可自由环视的「体积光」。固定库版本，程序生成几何与材质，不依赖本地素材。若附参考图，只用它校对构图与光色，不能把图片当作岛屿或背景贴片。
+Deliver a single runnable HTML file implementing “Volumetric Light” as a freely orbitable Three.js scene. Pin library versions, generate geometry and materials procedurally and require no local assets. Use any reference image only to check composition, color and lighting, never as a flat island or backdrop.
 
-【首帧目标】
-从海上斜看钟楼小岛。前景小船和码头引向石阶，中景钟楼是视觉中心，远山衬出塔尖。写实与光影，突出日照屋檐、薄雾散射。用一束有方向的主光勾出塔尖和屋檐，水面反光补亮背光侧。远山分三层随距离融入薄雾，雾带从山脚缓慢横移。
-低饱和，黄昏暖光，宁静、神秘。材质与环境起始色：阴影 #183355，亮部 #FDE8AC，强调色 #C96B47，海水 #508D92，天空 #9AB9CD。成图明暗对照色：#4D4D58、#6F6C73、#A89993、#DBC8B2、#F5EBD1。
+【First frame】
+View the clocktower island obliquely from the sea. A foreground boat and pier lead to stone steps. Center attention on the midground clocktower, with distant mountains behind its spire. Style: Realism and lighting. Emphasize Sunlit eaves · Scattered mist. Use a directional key to define the spire and eaves. Bounce light off the water into shadow. Fade three mountain layers into haze with distance; drift a mist bank sideways at their feet.
+Low saturation, Warm sunset light, Calm, Mysterious. Starting colors for materials and environment: shadow #183355, highlights #FDE8AC, accent #C96B47, sea #508D92, sky #9AB9CD. Final value and color references: #4D4D58, #6F6C73, #A89993, #DBC8B2, #F5EBD1.
 
-【先搭白模，锁定比例】
-Y 轴向上，海面 y=0。沿角度 t 取岛岸半径 r=5.3+0.23sin(3t+0.24)+0.153cos(6t)+0.106sin(11t)，岸线 (x,z)=(r cos t,0.823r sin t)。中央抬高，边缘做岩石断面。主塔轴心 (x,z)=(-0.94,-1.53)，钟面中心约 (-0.94,5.242,-0.179)，朝 +Z。分件建出石基、塔身、檐口、尖顶、钟盘和指针。沿 +Z 留出下行台阶，码头向前延至 z≈7，低房和树丛分列两侧，不挡钟面。
+【Blockout and proportions】
+Use Y up and sea level y=0. At angle t use island radius r=5.3+0.23sin(3t+0.24)+0.153cos(6t)+0.106sin(11t) and shoreline (x,z)=(r cos t,0.823r sin t). Raise the center and expose rocky cuts at the edge. Place the tower axis at (x,z)=(-0.94,-1.53), with the clock center near (-0.94,5.242,-0.179) facing +Z. Build the stone base, shaft, cornice, spire, dial and hands separately. Leave descending steps along +Z. Extend the pier forward to z≈7. Flank it with low houses and shrubs without blocking the clock.
 
-【竖屏相机起点】
-透视相机 near=0.08、far=240。令 q=视口宽/高，垂直视角为 2×atan(tan(17°)×max(1,0.75/q))，转为度数传入。目标 P=(0,4.16,1.62)，方位 a=0.255、仰角 b=0.317（弧度），距离 D=max(18.25,14.93/max(0.75,q))×1.225/0.612。机位 P+D×(sin(a)cos(b),sin(b),cos(a)cos(b))，看向 P。竖屏 setViewOffset(w,h,0,round(0.037h),w,h)。先保证塔尖与前景船完整，再微调距离。
+【Portrait camera】
+Perspective camera: near=0.08, far=240. Let q=viewport width/height. Set vertical FOV to 2×atan(tan(17°)×max(1,0.75/q)), converted to degrees before passing it to the camera. Target P=(0,4.16,1.62), azimuth a=0.255, elevation b=0.317 (radians), distance D=max(18.25,14.93/max(0.75,q))×1.225/0.612. Position the camera at P+D×(sin(a)cos(b),sin(b),cos(a)cos(b)), looking at P. In portrait use setViewOffset(w,h,0,round(0.037h),w,h). Keep the entire spire and foreground boat in frame before fine-tuning the distance.
 
-【着色与运动建议】
-用方向光确定亮暗面，半球光只补暗部。按相机深度分层混雾，保留近景屋檐的黑位；仅对亮部做柔光。用镜像相机把岸上景物画入半分辨率纹理，反射时排除水面自身。两层错速波纹横向扰动反射，船体随波轻微起伏。固定随机种子，动画使用秒计时。单指拖动环视、双指或滚轮缩放；调整窗口时重算投影。重复构件用实例化，限制像素比，画面无文字按钮。
+【Shading and motion】
+Use directional light for form and hemisphere light only for shadow fill. Layer fog by camera depth, retain blacks under nearby eaves and apply soft glow only to highlights. Use a mirrored camera to render shore objects to a half-resolution texture, excluding the water itself. Distort reflections laterally with two ripple layers at different speeds. Let the boat bob gently. Fix the random seed and time animation in seconds. Support one-finger orbit and pinch or wheel zoom. Recompute projection on resize. Instance repeated geometry, limit pixel ratio and keep text and buttons out of frame.
 
-【对照验收】
-塔身挡住斜射的阳光，在雾中留下长长的暗带。沿着光束向下看，海面几乎被照成一张白纸。
-在 390×844 首帧核对上述特征，再旋转 90° 检查背面、遮挡和倒影。若不符，先改机位与轮廓，再调光色，最后加细节。输出完整代码，不省略着色器或交互逻辑。
+【Visual checks】
+The tower blocks slanting sunlight and leaves a long dark band in the mist. Follow the beam down to a sea nearly as white as paper.
+Check these features in the first frame at 390×844. Orbit 90° to inspect the back, occlusion and reflections. Correct camera and silhouettes first, then light and color, and details last. Output complete code including shaders and interaction logic.
 ```
 
 </details>
 
 <a name="works-canyon"></a>
 
-## Gate of Lights
+## Gate of Lights · `works-canyon`
 
 [![Gate of Lights](../images/works-canyon.jpg)](https://neta.art/app/3d-skill-book?lang=en&model=works-canyon)
 
-[View in 3D](https://neta.art/app/3d-skill-book?lang=en&model=works-canyon) · 庄重 / 清冷 / 低饱和 / 阴雨雾
+[View in 3D](https://neta.art/app/3d-skill-book?lang=en&model=works-canyon) · Solemn / Cool / Low saturation / Rain and mist
 
-Inspiration：jiyuan《星铃屿》 · 归墟灯门
+Inspiration: jiyuan《星铃屿》 · 归墟灯门
 
 <details>
-<summary>Copy prompt (Chinese)</summary>
+<summary>Show English prompt · Copy from the code block</summary>
 
 ```text
-用 Three.js 交付可直接打开、可环视的三维场景「归墟灯门」。采用写实与光影，以雪中石门 · 冷灰逆光为辨识点。不把参考图贴成背景，也不把模型压成平面。
+Deliver “Gate of Lights” as a directly runnable, orbitable 3D scene in Three.js. Style: Realism and lighting. Key features: Snowy stone gate · Cool backlight. Do not use the reference as a background or flatten the model into a plane.
 
-【首帧构图】
-厚重石墙上开着一扇圆门，雾里的塔顶刚好落在圆心。石阶两旁的小灯是仅有的暖色。主体位于画面中间略偏上，留出底部操作区。竖屏保留完整的塔尖与岸线，横屏向两侧扩展环境，不横向拉伸模型。
+【Composition】
+A circular gate pierces a massive stone wall, framing the misty tower tip at its center. Lamps beside the steps are the only warm elements. Place the subject just above center and leave room for controls below. In portrait, keep the entire spire and shoreline in frame. In landscape, extend the environment on both sides without stretching the model.
 
-【造型与材质】
-先用石砌巨环框住远塔，再铺向前延伸的雪阶与护栏。区分环的前后厚度，转动视角能看见洞壁；用冷雾分离远近。近景、中景和远景独立建模。转动时应看得见构件的厚度、遮挡与视差，避免轮廓漂移。以#172731、#3C505C、#748694、#ABC1CE、#E7F2F6为主色，保持低饱和，照明以阴雨雾为准。
+【Forms and materials】
+Frame the distant tower with a masonry ring, then extend snowy steps and rails toward the viewer. Give the ring enough depth to reveal its inner wall on rotation. Separate planes with cold mist. Model foreground, middle distance and background separately. Rotation must reveal thickness, occlusion and parallax without drifting outlines. Main palette: #172731, #3C505C, #748694, #ABC1CE, #E7F2F6. Color treatment: Low saturation. Lighting: Rain and mist.
 
-【镜头和交互】
-单指水平拖动环视，垂直拖动调整俯角；滚轮或双指缩放，限制最近距离以免穿模。松手后平稳停住。调整画布时按主体包围盒校正取景，不裁掉主体。
+【Camera and interaction】
+Drag horizontally with one finger to orbit and vertically to adjust elevation. Zoom with a wheel or pinch, setting a minimum distance to prevent clipping through the model. Ease to a stop on release. On resize, reframe using the subject bounding box without cropping it.
 
-【性能】
-共享几何体与材质，重复物件实例化，合并静态网格。设定手机像素上限；离屏或隐藏时暂停，切换时释放不再使用的纹理和渲染目标。
+【Performance】
+Share geometry and materials, instance repeated objects and merge static meshes. Cap mobile pixel counts. Pause when offscreen or hidden. Dispose of unused textures and render targets on scene changes.
 ```
 
 </details>
 
 <a name="house-fungi"></a>
 
-## Firefly Forest
+## Firefly Forest · `house-fungi`
 
 [![Firefly Forest](../images/house-fungi.jpg)](https://neta.art/app/3d-skill-book?lang=en&model=house-fungi)
 
-[View in 3D](https://neta.art/app/3d-skill-book?lang=en&model=house-fungi) · 神秘 / 梦幻 / 暗调 / 夜景
+[View in 3D](https://neta.art/app/3d-skill-book?lang=en&model=house-fungi) · Mysterious / Dreamy / Low key / Night
 
-Inspiration：jiyuan《星铃屿》 · 萤灯深林
+Inspiration: jiyuan《星铃屿》 · 萤灯深林
 
 <details>
-<summary>Copy prompt (Chinese)</summary>
+<summary>Show English prompt · Copy from the code block</summary>
 
 ```text
-用 Three.js 交付可直接打开、可环视的三维场景「萤灯深林」。采用写实与光影，以林间萤灯 · 蓝夜倒影为辨识点。不把参考图贴成背景，也不把模型压成平面。
+Deliver “Firefly Forest” as a directly runnable, orbitable 3D scene in Three.js. Style: Realism and lighting. Key features: Fireflies · Midnight reflections. Do not use the reference as a background or flatten the model into a plane.
 
-【首帧构图】
-垂枝围住了林间的灯塔，水面倒映着一扇金色的小窗。萤火在树影里忽明忽暗。主体位于画面中间略偏上，留出底部操作区。竖屏保留完整的塔尖与岸线，横屏向两侧扩展环境，不横向拉伸模型。
+【Composition】
+Drooping branches frame a woodland lighthouse. A small golden window reflects on the water; fireflies blink among tree shadows. Place the subject just above center and leave room for controls below. In portrait, keep the entire spire and shoreline in frame. In landscape, extend the environment on both sides without stretching the model.
 
-【造型与材质】
-树叶与萤火分开实例化，用近处深蓝剪影框住塔楼。暖窗亮度恒定，细小光点分组呼吸，水面用低分辨率倒影。近景、中景和远景独立建模。转动时应看得见构件的厚度、遮挡与视差，避免轮廓漂移。以#09192C、#193967、#32628B、#74AECC、#FFD988为主色，保持暗调，照明以夜景为准。
+【Forms and materials】
+Instance leaves and fireflies separately. Frame the tower with deep blue silhouettes. Keep window light constant, pulse groups of tiny lights and use low-resolution water reflections. Model foreground, middle distance and background separately. Rotation must reveal thickness, occlusion and parallax without drifting outlines. Main palette: #09192C, #193967, #32628B, #74AECC, #FFD988. Color treatment: Low key. Lighting: Night.
 
-【镜头和交互】
-单指水平拖动环视，垂直拖动调整俯角；滚轮或双指缩放，限制最近距离以免穿模。松手后平稳停住。调整画布时按主体包围盒校正取景，不裁掉主体。
+【Camera and interaction】
+Drag horizontally with one finger to orbit and vertically to adjust elevation. Zoom with a wheel or pinch, setting a minimum distance to prevent clipping through the model. Ease to a stop on release. On resize, reframe using the subject bounding box without cropping it.
 
-【性能】
-共享几何体与材质，重复物件实例化，合并静态网格。设定手机像素上限；离屏或隐藏时暂停，切换时释放不再使用的纹理和渲染目标。
+【Performance】
+Share geometry and materials, instance repeated objects and merge static meshes. Cap mobile pixel counts. Pause when offscreen or hidden. Dispose of unused textures and render targets on scene changes.
 ```
 
 </details>
 
 <a name="works-switch"></a>
 
-## White Model
+## White Model · `works-switch`
 
 [![White Model](../images/works-switch.jpg)](https://neta.art/app/3d-skill-book?lang=en&model=works-switch)
 
-[View in 3D](https://neta.art/app/3d-skill-book?lang=en&model=works-switch) · 清冷 / 宁静 / 单色 / 限色 / 日光
+[View in 3D](https://neta.art/app/3d-skill-book?lang=en&model=works-switch) · Cool / Calm / Monochrome or limited palette / Daylight
 
-Inspiration：《Nintendo Switch · 三代解剖》
+Inspiration: 《Nintendo Switch · 三代解剖》
 
 <details>
-<summary>Copy prompt (Chinese)</summary>
+<summary>Show English prompt · Copy from the code block</summary>
 
 ```text
-请交付一个可直接运行的 HTML，用 Three.js 实现可自由环视的「白模产品图」。固定库版本，程序生成几何与材质，不依赖本地素材。若附参考图，只用它校对构图与光色，不能把图片当作岛屿或背景贴片。
+Deliver a single runnable HTML file implementing “White Model” as a freely orbitable Three.js scene. Pin library versions, generate geometry and materials procedurally and require no local assets. Use any reference image only to check composition, color and lighting, never as a flat island or backdrop.
 
-【首帧目标】
-从海上斜看钟楼小岛。前景小船和码头引向石阶，中景钟楼是视觉中心，远山衬出塔尖。写实与光影，突出哑光白模、红蓝屋顶。用一束有方向的主光勾出塔尖和屋檐，水面反光补亮背光侧。远山分三层随距离融入薄雾，雾带从山脚缓慢横移。
-单色 / 限色，日光，清冷、宁静。材质与环境起始色：阴影 #51647A，亮部 #FDFEFE，强调色 #F54444，海水 #B1BBC4，天空 #DBE2E8。成图明暗对照色：#D92B16、#0AB2F1、#B0B2B7、#CDCFD1、#F2F3F0。
+【First frame】
+View the clocktower island obliquely from the sea. A foreground boat and pier lead to stone steps. Center attention on the midground clocktower, with distant mountains behind its spire. Style: Realism and lighting. Emphasize Matte white · Red and blue roofs. Use a directional key to define the spire and eaves. Bounce light off the water into shadow. Fade three mountain layers into haze with distance; drift a mist bank sideways at their feet.
+Monochrome or limited palette, Daylight, Cool, Calm. Starting colors for materials and environment: shadow #51647A, highlights #FDFEFE, accent #F54444, sea #B1BBC4, sky #DBE2E8. Final value and color references: #D92B16, #0AB2F1, #B0B2B7, #CDCFD1, #F2F3F0.
 
-【先搭白模，锁定比例】
-Y 轴向上，海面 y=0。沿角度 t 取岛岸半径 r=5.3+0.23sin(3t+0.24)+0.153cos(6t)+0.106sin(11t)，岸线 (x,z)=(r cos t,0.823r sin t)。中央抬高，边缘做岩石断面。主塔轴心 (x,z)=(-0.94,-1.53)，钟面中心约 (-0.94,5.242,-0.179)，朝 +Z。分件建出石基、塔身、檐口、尖顶、钟盘和指针。沿 +Z 留出下行台阶，码头向前延至 z≈7，低房和树丛分列两侧，不挡钟面。
+【Blockout and proportions】
+Use Y up and sea level y=0. At angle t use island radius r=5.3+0.23sin(3t+0.24)+0.153cos(6t)+0.106sin(11t) and shoreline (x,z)=(r cos t,0.823r sin t). Raise the center and expose rocky cuts at the edge. Place the tower axis at (x,z)=(-0.94,-1.53), with the clock center near (-0.94,5.242,-0.179) facing +Z. Build the stone base, shaft, cornice, spire, dial and hands separately. Leave descending steps along +Z. Extend the pier forward to z≈7. Flank it with low houses and shrubs without blocking the clock.
 
-【竖屏相机起点】
-透视相机 near=0.08、far=240。令 q=视口宽/高，垂直视角为 2×atan(tan(17°)×max(1,0.75/q))，转为度数传入。目标 P=(0,4.16,1.62)，方位 a=0.255、仰角 b=0.428（弧度），距离 D=max(18.25,14.93/max(0.75,q))×1.225/0.612。机位 P+D×(sin(a)cos(b),sin(b),cos(a)cos(b))，看向 P。竖屏 setViewOffset(w,h,0,round(0.037h),w,h)。先保证塔尖与前景船完整，再微调距离。
+【Portrait camera】
+Perspective camera: near=0.08, far=240. Let q=viewport width/height. Set vertical FOV to 2×atan(tan(17°)×max(1,0.75/q)), converted to degrees before passing it to the camera. Target P=(0,4.16,1.62), azimuth a=0.255, elevation b=0.428 (radians), distance D=max(18.25,14.93/max(0.75,q))×1.225/0.612. Position the camera at P+D×(sin(a)cos(b),sin(b),cos(a)cos(b)), looking at P. In portrait use setViewOffset(w,h,0,round(0.037h),w,h). Keep the entire spire and foreground boat in frame before fine-tuning the distance.
 
-【着色与运动建议】
-用方向光确定亮暗面，半球光只补暗部。按相机深度分层混雾，保留近景屋檐的黑位；仅对亮部做柔光。用镜像相机把岸上景物画入半分辨率纹理，反射时排除水面自身。两层错速波纹横向扰动反射，船体随波轻微起伏。固定随机种子，动画使用秒计时。单指拖动环视、双指或滚轮缩放；调整窗口时重算投影。重复构件用实例化，限制像素比，画面无文字按钮。
+【Shading and motion】
+Use directional light for form and hemisphere light only for shadow fill. Layer fog by camera depth, retain blacks under nearby eaves and apply soft glow only to highlights. Use a mirrored camera to render shore objects to a half-resolution texture, excluding the water itself. Distort reflections laterally with two ripple layers at different speeds. Let the boat bob gently. Fix the random seed and time animation in seconds. Support one-finger orbit and pinch or wheel zoom. Recompute projection on resize. Instance repeated geometry, limit pixel ratio and keep text and buttons out of frame.
 
-【对照验收】
-白底让阴影只剩很浅的一层灰。红蓝两块屋顶像定位标记，让人一眼看清模型各部分的朝向。
-在 390×844 首帧核对上述特征，再旋转 90° 检查背面、遮挡和倒影。若不符，先改机位与轮廓，再调光色，最后加细节。输出完整代码，不省略着色器或交互逻辑。
+【Visual checks】
+A white ground leaves only pale gray shadows. Red and blue roofs act as landmarks that clarify the orientation of each part.
+Check these features in the first frame at 390×844. Orbit 90° to inspect the back, occlusion and reflections. Correct camera and silhouettes first, then light and color, and details last. Output complete code including shaders and interaction logic.
 ```
 
 </details>
 
 <a name="wukong"></a>
 
-## Eastern Mythology
+## Eastern Mythology · `wukong`
 
 [![Eastern Mythology](../images/wukong.jpg)](https://neta.art/app/3d-skill-book?lang=en&model=wukong)
 
-[View in 3D](https://neta.art/app/3d-skill-book?lang=en&model=wukong) · 庄重 / 神秘 / 低饱和 / 阴雨雾
+[View in 3D](https://neta.art/app/3d-skill-book?lang=en&model=wukong) · Solemn / Mysterious / Low saturation / Rain and mist
 
-Inspiration：《黑神话：悟空》
+Inspiration: 《黑神话：悟空》
 
 <details>
-<summary>Copy prompt (Chinese)</summary>
+<summary>Show English prompt · Copy from the code block</summary>
 
 ```text
-请交付一个可直接运行的 HTML，用 Three.js 实现可自由环视的「东方神话写实」。固定库版本，程序生成几何与材质，不依赖本地素材。若附参考图，只用它校对构图与光色，不能把图片当作岛屿或背景贴片。
+Deliver a single runnable HTML file implementing “Eastern Mythology” as a freely orbitable Three.js scene. Pin library versions, generate geometry and materials procedurally and require no local assets. Use any reference image only to check composition, color and lighting, never as a flat island or backdrop.
 
-【首帧目标】
-从海上斜看钟楼小岛。前景小船和码头引向石阶，中景钟楼是视觉中心，远山衬出塔尖。写实与光影，突出古松、灰瓦、山雾。用一束有方向的主光勾出塔尖和屋檐，水面反光补亮背光侧。远山分三层随距离融入薄雾，雾带从山脚缓慢横移。
-低饱和，阴雨雾，庄重、神秘。材质与环境起始色：外墙 #B59771，屋顶 #393E47，梁柱 #603322，树冠 #4D5942，地面 #AC8749，灯光 #FFB33B，高空 #9A9181，雾 #EEE2CA，山 #716F72，水 #71695A。成图明暗对照色：#55564C、#757365、#B3A997、#D4C6AD、#FCF3C7。
+【First frame】
+View the clocktower island obliquely from the sea. A foreground boat and pier lead to stone steps. Center attention on the midground clocktower, with distant mountains behind its spire. Style: Realism and lighting. Emphasize Ancient pines · Gray tiles · Mountain mist. Use a directional key to define the spire and eaves. Bounce light off the water into shadow. Fade three mountain layers into haze with distance; drift a mist bank sideways at their feet.
+Low saturation, Rain and mist, Solemn, Mysterious. Starting colors for materials and environment: exterior walls #B59771, roof #393E47, beams and columns #603322, canopy #4D5942, ground #AC8749, lights #FFB33B, upper sky #9A9181, fog #EEE2CA, mountains #716F72, water #71695A. Final value and color references: #55564C, #757365, #B3A997, #D4C6AD, #FCF3C7.
 
-【先搭白模，锁定比例】
-Y 轴向上，海面 y=0。沿角度 t 取岛岸半径 r=5.3+0.23sin(3t+0.24)+0.153cos(6t)+0.106sin(11t)，岸线 (x,z)=(r cos t,0.823r sin t)。中央抬高，边缘做岩石断面。主塔轴心 (x,z)=(-0.94,-1.53)，钟面中心约 (-0.94,5.242,-0.179)，朝 +Z。分件建出石基、塔身、檐口、尖顶、钟盘和指针。沿 +Z 留出下行台阶，码头向前延至 z≈7，低房和树丛分列两侧，不挡钟面。
+【Blockout and proportions】
+Use Y up and sea level y=0. At angle t use island radius r=5.3+0.23sin(3t+0.24)+0.153cos(6t)+0.106sin(11t) and shoreline (x,z)=(r cos t,0.823r sin t). Raise the center and expose rocky cuts at the edge. Place the tower axis at (x,z)=(-0.94,-1.53), with the clock center near (-0.94,5.242,-0.179) facing +Z. Build the stone base, shaft, cornice, spire, dial and hands separately. Leave descending steps along +Z. Extend the pier forward to z≈7. Flank it with low houses and shrubs without blocking the clock.
 
-【竖屏相机起点】
-透视相机 near=0.08、far=240。令 q=视口宽/高，垂直视角为 2×atan(tan(17°)×max(1,0.75/q))，转为度数传入。目标 P=(0,4.16,1.62)，方位 a=0.255、仰角 b=0.317（弧度），距离 D=max(18.25,14.93/max(0.75,q))×1.225/0.612。机位 P+D×(sin(a)cos(b),sin(b),cos(a)cos(b))，看向 P。竖屏 setViewOffset(w,h,0,round(0.037h),w,h)。先保证塔尖与前景船完整，再微调距离。
+【Portrait camera】
+Perspective camera: near=0.08, far=240. Let q=viewport width/height. Set vertical FOV to 2×atan(tan(17°)×max(1,0.75/q)), converted to degrees before passing it to the camera. Target P=(0,4.16,1.62), azimuth a=0.255, elevation b=0.317 (radians), distance D=max(18.25,14.93/max(0.75,q))×1.225/0.612. Position the camera at P+D×(sin(a)cos(b),sin(b),cos(a)cos(b)), looking at P. In portrait use setViewOffset(w,h,0,round(0.037h),w,h). Keep the entire spire and foreground boat in frame before fine-tuning the distance.
 
-【着色与运动建议】
-用方向光确定亮暗面，半球光只补暗部。按相机深度分层混雾，保留近景屋檐的黑位；仅对亮部做柔光。用镜像相机把岸上景物画入半分辨率纹理，反射时排除水面自身。两层错速波纹横向扰动反射，船体随波轻微起伏。固定随机种子，动画使用秒计时。单指拖动环视、双指或滚轮缩放；调整窗口时重算投影。重复构件用实例化，限制像素比，画面无文字按钮。
+【Shading and motion】
+Use directional light for form and hemisphere light only for shadow fill. Layer fog by camera depth, retain blacks under nearby eaves and apply soft glow only to highlights. Use a mirrored camera to render shore objects to a half-resolution texture, excluding the water itself. Distort reflections laterally with two ripple layers at different speeds. Let the boat bob gently. Fix the random seed and time animation in seconds. Support one-finger orbit and pinch or wheel zoom. Recompute projection on resize. Instance repeated geometry, limit pixel ratio and keep text and buttons out of frame.
 
-【对照验收】
-灰瓦的轮廓一层层压向古松，山雾把远景推开。塔下的金光从暗处透出，像一条通向山门的小路。
-在 390×844 首帧核对上述特征，再旋转 90° 检查背面、遮挡和倒影。若不符，先改机位与轮廓，再调光色，最后加细节。输出完整代码，不省略着色器或交互逻辑。
+【Visual checks】
+Gray tiles overlap toward old pines. Mountain fog pushes the background away. Gold beneath the tower emerges like a path to a mountain gate.
+Check these features in the first frame at 390×844. Orbit 90° to inspect the back, occlusion and reflections. Correct camera and silhouettes first, then light and color, and details last. Output complete code including shaders and interaction logic.
 ```
 
 </details>
 
 <a name="polar-fjord"></a>
 
-## Aurora Fjord
+## Aurora Fjord · `polar-fjord`
 
 [![Aurora Fjord](../images/polar-fjord.jpg)](https://neta.art/app/3d-skill-book?lang=en&model=polar-fjord)
 
-[View in 3D](https://neta.art/app/3d-skill-book?lang=en&model=polar-fjord) · 清冷 / 梦幻 / 暗调 / 夜景
+[View in 3D](https://neta.art/app/3d-skill-book?lang=en&model=polar-fjord) · Cool / Dreamy / Low key / Night
 
-Inspiration：自制 · 星铃屿
+Inspiration: 自制 · 星铃屿
 
 <details>
-<summary>Copy prompt (Chinese)</summary>
+<summary>Show English prompt · Copy from the code block</summary>
 
 ```text
-请交付一个可直接运行的 HTML，用 Three.js 实现可自由环视的「极光峡湾」。固定库版本，程序生成几何与材质，不依赖本地素材。若附参考图，只用它校对构图与光色，不能把图片当作岛屿或背景贴片。
+Deliver a single runnable HTML file implementing “Aurora Fjord” as a freely orbitable Three.js scene. Pin library versions, generate geometry and materials procedurally and require no local assets. Use any reference image only to check composition, color and lighting, never as a flat island or backdrop.
 
-【首帧目标】
-从海上斜看钟楼小岛。前景小船和码头引向石阶，中景钟楼是视觉中心，远山衬出塔尖。写实与光影，突出流动极光、幽蓝海湾。用一束有方向的主光勾出塔尖和屋檐，水面反光补亮背光侧。远山分三层随距离融入薄雾，雾带从山脚缓慢横移。
-暗调，夜景，清冷、梦幻。材质与环境起始色：阴影 #0B132A，亮部 #B4FAFF，强调色 #43E7BB，海水 #11384A，天空 #040922。成图明暗对照色：#071D32、#15334D、#1B6A74、#2B8FAB、#A7A58E。
+【First frame】
+View the clocktower island obliquely from the sea. A foreground boat and pier lead to stone steps. Center attention on the midground clocktower, with distant mountains behind its spire. Style: Realism and lighting. Emphasize Flowing aurora · Deep blue bay. Use a directional key to define the spire and eaves. Bounce light off the water into shadow. Fade three mountain layers into haze with distance; drift a mist bank sideways at their feet.
+Low key, Night, Cool, Dreamy. Starting colors for materials and environment: shadow #0B132A, highlights #B4FAFF, accent #43E7BB, sea #11384A, sky #040922. Final value and color references: #071D32, #15334D, #1B6A74, #2B8FAB, #A7A58E.
 
-【先搭白模，锁定比例】
-Y 轴向上，海面 y=0。沿角度 t 取岛岸半径 r=5.3+0.23sin(3t+0.24)+0.153cos(6t)+0.106sin(11t)，岸线 (x,z)=(r cos t,0.823r sin t)。中央抬高，边缘做岩石断面。主塔轴心 (x,z)=(-0.94,-1.53)，钟面中心约 (-0.94,5.242,-0.179)，朝 +Z。分件建出石基、塔身、檐口、尖顶、钟盘和指针。沿 +Z 留出下行台阶，码头向前延至 z≈7，低房和树丛分列两侧，不挡钟面。
+【Blockout and proportions】
+Use Y up and sea level y=0. At angle t use island radius r=5.3+0.23sin(3t+0.24)+0.153cos(6t)+0.106sin(11t) and shoreline (x,z)=(r cos t,0.823r sin t). Raise the center and expose rocky cuts at the edge. Place the tower axis at (x,z)=(-0.94,-1.53), with the clock center near (-0.94,5.242,-0.179) facing +Z. Build the stone base, shaft, cornice, spire, dial and hands separately. Leave descending steps along +Z. Extend the pier forward to z≈7. Flank it with low houses and shrubs without blocking the clock.
 
-【竖屏相机起点】
-透视相机 near=0.08、far=240。令 q=视口宽/高，垂直视角为 2×atan(tan(17°)×max(1,0.75/q))，转为度数传入。目标 P=(0,4.16,1.62)，方位 a=0.255、仰角 b=0.224（弧度），距离 D=max(18.25,14.93/max(0.75,q))×1.225/0.612。机位 P+D×(sin(a)cos(b),sin(b),cos(a)cos(b))，看向 P。竖屏 setViewOffset(w,h,0,round(0.037h),w,h)。先保证塔尖与前景船完整，再微调距离。
+【Portrait camera】
+Perspective camera: near=0.08, far=240. Let q=viewport width/height. Set vertical FOV to 2×atan(tan(17°)×max(1,0.75/q)), converted to degrees before passing it to the camera. Target P=(0,4.16,1.62), azimuth a=0.255, elevation b=0.224 (radians), distance D=max(18.25,14.93/max(0.75,q))×1.225/0.612. Position the camera at P+D×(sin(a)cos(b),sin(b),cos(a)cos(b)), looking at P. In portrait use setViewOffset(w,h,0,round(0.037h),w,h). Keep the entire spire and foreground boat in frame before fine-tuning the distance.
 
-【着色与运动建议】
-用方向光确定亮暗面，半球光只补暗部。按相机深度分层混雾，保留近景屋檐的黑位；仅对亮部做柔光。用镜像相机把岸上景物画入半分辨率纹理，反射时排除水面自身。两层错速波纹横向扰动反射，船体随波轻微起伏。固定随机种子，动画使用秒计时。单指拖动环视、双指或滚轮缩放；调整窗口时重算投影。重复构件用实例化，限制像素比，画面无文字按钮。
+【Shading and motion】
+Use directional light for form and hemisphere light only for shadow fill. Layer fog by camera depth, retain blacks under nearby eaves and apply soft glow only to highlights. Use a mirrored camera to render shore objects to a half-resolution texture, excluding the water itself. Distort reflections laterally with two ripple layers at different speeds. Let the boat bob gently. Fix the random seed and time animation in seconds. Support one-finger orbit and pinch or wheel zoom. Recompute projection on resize. Instance repeated geometry, limit pixel ratio and keep text and buttons out of frame.
 
-【对照验收】
-极光在天边铺开一条柔软的绿带，冰面只接住几缕冷光。深蓝海湾托着安静的塔影，整个画面重心很低。
-在 390×844 首帧核对上述特征，再旋转 90° 检查背面、遮挡和倒影。若不符，先改机位与轮廓，再调光色，最后加细节。输出完整代码，不省略着色器或交互逻辑。
+【Visual checks】
+A soft green aurora spreads across the horizon. Ice catches only a few cool rays. Deep blue water carries a quiet tower silhouette low in the frame.
+Check these features in the first frame at 390×844. Orbit 90° to inspect the back, occlusion and reflections. Correct camera and silhouettes first, then light and color, and details last. Output complete code including shaders and interaction logic.
 ```
 
 </details>
 
 <a name="lab-dreamcore"></a>
 
-## Dream Pool
+## Dream Pool · `lab-dreamcore`
 
 [![Dream Pool](../images/lab-dreamcore.jpg)](https://neta.art/app/3d-skill-book?lang=en&model=lab-dreamcore)
 
-[View in 3D](https://neta.art/app/3d-skill-book?lang=en&model=lab-dreamcore) · 梦幻 / 诡异 / 明亮粉彩 / 日光
+[View in 3D](https://neta.art/app/3d-skill-book?lang=en&model=lab-dreamcore) · Dreamy / Eerie / Bright pastels / Daylight
 
-Inspiration：Sira《同一场梦》 等 4 件 · Sira · 霜糖
+Inspiration: Sira《同一场梦》 等 4 件 · Sira · 霜糖
 
 <details>
-<summary>Copy prompt (Chinese)</summary>
+<summary>Show English prompt · Copy from the code block</summary>
 
 ```text
-请交付一个可直接运行的 HTML，用 Three.js 实现可自由环视的「梦核泳池」。固定库版本，程序生成几何与材质，不依赖本地素材。若附参考图，只用它校对构图与光色，不能把图片当作岛屿或背景贴片。
+Deliver a single runnable HTML file implementing “Dream Pool” as a freely orbitable Three.js scene. Pin library versions, generate geometry and materials procedurally and require no local assets. Use any reference image only to check composition, color and lighting, never as a flat island or backdrop.
 
-【首帧目标】
-从海上斜看钟楼小岛。前景小船和码头引向石阶，中景钟楼是视觉中心，远山衬出塔尖。写实与光影，突出白瓷池岸、薄荷水光。用一束有方向的主光勾出塔尖和屋檐，水面反光补亮背光侧。远山分三层随距离融入薄雾，雾带从山脚缓慢横移。
-明亮粉彩，日光，梦幻、诡异。材质与环境起始色：阴影 #839BB8，亮部 #FFFAFA，强调色 #EDABC0，海水 #77CFCF，天空 #F7DEDA。成图明暗对照色：#D096AD、#90A9BB、#75D0D4、#AFD3D7、#F8EAE4。
+【First frame】
+View the clocktower island obliquely from the sea. A foreground boat and pier lead to stone steps. Center attention on the midground clocktower, with distant mountains behind its spire. Style: Realism and lighting. Emphasize White porcelain · Mint reflections. Use a directional key to define the spire and eaves. Bounce light off the water into shadow. Fade three mountain layers into haze with distance; drift a mist bank sideways at their feet.
+Bright pastels, Daylight, Dreamy, Eerie. Starting colors for materials and environment: shadow #839BB8, highlights #FFFAFA, accent #EDABC0, sea #77CFCF, sky #F7DEDA. Final value and color references: #D096AD, #90A9BB, #75D0D4, #AFD3D7, #F8EAE4.
 
-【先搭白模，锁定比例】
-Y 轴向上，海面 y=0。沿角度 t 取岛岸半径 r=5.3+0.23sin(3t+0.24)+0.153cos(6t)+0.106sin(11t)，岸线 (x,z)=(r cos t,0.823r sin t)。中央抬高，边缘做岩石断面。主塔轴心 (x,z)=(-0.94,-1.53)，钟面中心约 (-0.94,5.242,-0.179)，朝 +Z。分件建出石基、塔身、檐口、尖顶、钟盘和指针。沿 +Z 留出下行台阶，码头向前延至 z≈7，低房和树丛分列两侧，不挡钟面。
+【Blockout and proportions】
+Use Y up and sea level y=0. At angle t use island radius r=5.3+0.23sin(3t+0.24)+0.153cos(6t)+0.106sin(11t) and shoreline (x,z)=(r cos t,0.823r sin t). Raise the center and expose rocky cuts at the edge. Place the tower axis at (x,z)=(-0.94,-1.53), with the clock center near (-0.94,5.242,-0.179) facing +Z. Build the stone base, shaft, cornice, spire, dial and hands separately. Leave descending steps along +Z. Extend the pier forward to z≈7. Flank it with low houses and shrubs without blocking the clock.
 
-【竖屏相机起点】
-透视相机 near=0.08、far=240。令 q=视口宽/高，垂直视角为 2×atan(tan(17°)×max(1,0.75/q))，转为度数传入。目标 P=(0,4.16,1.62)，方位 a=0.255、仰角 b=0.317（弧度），距离 D=max(18.25,14.93/max(0.75,q))×1.225/0.612。机位 P+D×(sin(a)cos(b),sin(b),cos(a)cos(b))，看向 P。竖屏 setViewOffset(w,h,0,round(0.037h),w,h)。先保证塔尖与前景船完整，再微调距离。
+【Portrait camera】
+Perspective camera: near=0.08, far=240. Let q=viewport width/height. Set vertical FOV to 2×atan(tan(17°)×max(1,0.75/q)), converted to degrees before passing it to the camera. Target P=(0,4.16,1.62), azimuth a=0.255, elevation b=0.317 (radians), distance D=max(18.25,14.93/max(0.75,q))×1.225/0.612. Position the camera at P+D×(sin(a)cos(b),sin(b),cos(a)cos(b)), looking at P. In portrait use setViewOffset(w,h,0,round(0.037h),w,h). Keep the entire spire and foreground boat in frame before fine-tuning the distance.
 
-【着色与运动建议】
-用方向光确定亮暗面，半球光只补暗部。按相机深度分层混雾，保留近景屋檐的黑位；仅对亮部做柔光。用镜像相机把岸上景物画入半分辨率纹理，反射时排除水面自身。两层错速波纹横向扰动反射，船体随波轻微起伏。固定随机种子，动画使用秒计时。单指拖动环视、双指或滚轮缩放；调整窗口时重算投影。重复构件用实例化，限制像素比，画面无文字按钮。
+【Shading and motion】
+Use directional light for form and hemisphere light only for shadow fill. Layer fog by camera depth, retain blacks under nearby eaves and apply soft glow only to highlights. Use a mirrored camera to render shore objects to a half-resolution texture, excluding the water itself. Distort reflections laterally with two ripple layers at different speeds. Let the boat bob gently. Fix the random seed and time animation in seconds. Support one-finger orbit and pinch or wheel zoom. Recompute projection on resize. Instance repeated geometry, limit pixel ratio and keep text and buttons out of frame.
 
-【对照验收】
-薄荷色水光漫过白瓷池岸，远处粉云几乎没有阴影。熟悉的钟楼被放进不合常理的水池，尺度一下变得模糊。
-在 390×844 首帧核对上述特征，再旋转 90° 检查背面、遮挡和倒影。若不符，先改机位与轮廓，再调光色，最后加细节。输出完整代码，不省略着色器或交互逻辑。
+【Visual checks】
+Mint light spills over white pool tiles. Distant pink clouds have almost no shadow. The familiar tower in an implausible pool makes scale ambiguous.
+Check these features in the first frame at 390×844. Orbit 90° to inspect the back, occlusion and reflections. Correct camera and silhouettes first, then light and color, and details last. Output complete code including shaders and interaction logic.
 ```
 
 </details>
 
 <a name="lab-bodycam"></a>
 
-## Body Camera
+## Body Camera · `lab-bodycam`
 
 [![Body Camera](../images/lab-bodycam.jpg)](https://neta.art/app/3d-skill-book?lang=en&model=lab-bodycam)
 
-[View in 3D](https://neta.art/app/3d-skill-book?lang=en&model=lab-bodycam) · 压抑 / 诡异 / 低饱和 / 阴雨雾
+[View in 3D](https://neta.art/app/3d-skill-book?lang=en&model=lab-bodycam) · Moody / Eerie / Low saturation / Rain and mist
 
-Inspiration：《Unrecord》
+Inspiration: 《Unrecord》
 
 <details>
-<summary>Copy prompt (Chinese)</summary>
+<summary>Show English prompt · Copy from the code block</summary>
 
 ```text
-请交付一个可直接运行的 HTML，用 Three.js 实现可自由环视的「随身记录仪」。固定库版本，程序生成几何与材质，不依赖本地素材。若附参考图，只用它校对构图与光色，不能把图片当作岛屿或背景贴片。
+Deliver a single runnable HTML file implementing “Body Camera” as a freely orbitable Three.js scene. Pin library versions, generate geometry and materials procedurally and require no local assets. Use any reference image only to check composition, color and lighting, never as a flat island or backdrop.
 
-【首帧目标】
-从海上斜看钟楼小岛。前景小船和码头引向石阶，中景钟楼是视觉中心，远山衬出塔尖。写实与光影，突出扫描纹、边缘色散。用一束有方向的主光勾出塔尖和屋檐，水面反光补亮背光侧。远山分三层随距离融入薄雾，雾带从山脚缓慢横移。
-低饱和，阴雨雾，压抑、诡异。材质与环境起始色：阴影 #19232E，亮部 #E5EEE5，强调色 #976B58，海水 #466B79，天空 #A9B7C1。成图明暗对照色：#143136、#2E4F51、#6C6E56、#738F8F、#A6B6CE。
+【First frame】
+View the clocktower island obliquely from the sea. A foreground boat and pier lead to stone steps. Center attention on the midground clocktower, with distant mountains behind its spire. Style: Realism and lighting. Emphasize Scanlines · Color fringing. Use a directional key to define the spire and eaves. Bounce light off the water into shadow. Fade three mountain layers into haze with distance; drift a mist bank sideways at their feet.
+Low saturation, Rain and mist, Moody, Eerie. Starting colors for materials and environment: shadow #19232E, highlights #E5EEE5, accent #976B58, sea #466B79, sky #A9B7C1. Final value and color references: #143136, #2E4F51, #6C6E56, #738F8F, #A6B6CE.
 
-【先搭白模，锁定比例】
-Y 轴向上，海面 y=0。沿角度 t 取岛岸半径 r=5.3+0.23sin(3t+0.24)+0.153cos(6t)+0.106sin(11t)，岸线 (x,z)=(r cos t,0.823r sin t)。中央抬高，边缘做岩石断面。主塔轴心 (x,z)=(-0.94,-1.53)，钟面中心约 (-0.94,5.242,-0.179)，朝 +Z。分件建出石基、塔身、檐口、尖顶、钟盘和指针。沿 +Z 留出下行台阶，码头向前延至 z≈7，低房和树丛分列两侧，不挡钟面。
+【Blockout and proportions】
+Use Y up and sea level y=0. At angle t use island radius r=5.3+0.23sin(3t+0.24)+0.153cos(6t)+0.106sin(11t) and shoreline (x,z)=(r cos t,0.823r sin t). Raise the center and expose rocky cuts at the edge. Place the tower axis at (x,z)=(-0.94,-1.53), with the clock center near (-0.94,5.242,-0.179) facing +Z. Build the stone base, shaft, cornice, spire, dial and hands separately. Leave descending steps along +Z. Extend the pier forward to z≈7. Flank it with low houses and shrubs without blocking the clock.
 
-【竖屏相机起点】
-透视相机 near=0.08、far=240。令 q=视口宽/高，垂直视角为 2×atan(tan(17°)×max(1,0.75/q))，转为度数传入。目标 P=(0,4.16,1.62)，方位 a=0.255、仰角 b=0.428（弧度），距离 D=max(18.25,14.93/max(0.75,q))×1.225/0.612。机位 P+D×(sin(a)cos(b),sin(b),cos(a)cos(b))，看向 P。竖屏 setViewOffset(w,h,0,round(0.037h),w,h)。先保证塔尖与前景船完整，再微调距离。
+【Portrait camera】
+Perspective camera: near=0.08, far=240. Let q=viewport width/height. Set vertical FOV to 2×atan(tan(17°)×max(1,0.75/q)), converted to degrees before passing it to the camera. Target P=(0,4.16,1.62), azimuth a=0.255, elevation b=0.428 (radians), distance D=max(18.25,14.93/max(0.75,q))×1.225/0.612. Position the camera at P+D×(sin(a)cos(b),sin(b),cos(a)cos(b)), looking at P. In portrait use setViewOffset(w,h,0,round(0.037h),w,h). Keep the entire spire and foreground boat in frame before fine-tuning the distance.
 
-【着色与运动建议】
-用方向光确定亮暗面，半球光只补暗部。按相机深度分层混雾，保留近景屋檐的黑位；仅对亮部做柔光。用镜像相机把岸上景物画入半分辨率纹理，反射时排除水面自身。两层错速波纹横向扰动反射，船体随波轻微起伏。固定随机种子，动画使用秒计时。单指拖动环视、双指或滚轮缩放；调整窗口时重算投影。重复构件用实例化，限制像素比，画面无文字按钮。
+【Shading and motion】
+Use directional light for form and hemisphere light only for shadow fill. Layer fog by camera depth, retain blacks under nearby eaves and apply soft glow only to highlights. Use a mirrored camera to render shore objects to a half-resolution texture, excluding the water itself. Distort reflections laterally with two ripple layers at different speeds. Let the boat bob gently. Fix the random seed and time animation in seconds. Support one-finger orbit and pinch or wheel zoom. Recompute projection on resize. Instance repeated geometry, limit pixel ratio and keep text and buttons out of frame.
 
-【对照验收】
-画面中心仍能辨认屋瓦，四周逐渐发暗并出现微弱色散。扫描纹给静止的远山罩上了记录仪的质感。
-在 390×844 首帧核对上述特征，再旋转 90° 检查背面、遮挡和倒影。若不符，先改机位与轮廓，再调光色，最后加细节。输出完整代码，不省略着色器或交互逻辑。
+【Visual checks】
+Tiles remain legible centrally. The edges darken with subtle color fringing. Scanlines lend static peaks the texture of recorded footage.
+Check these features in the first frame at 390×844. Orbit 90° to inspect the back, occlusion and reflections. Correct camera and silhouettes first, then light and color, and details last. Output complete code including shaders and interaction logic.
 ```
 
 </details>
 
 <a name="night"></a>
 
-## Moonlit Night
+## Moonlit Night · `night`
 
 [![Moonlit Night](../images/night.jpg)](https://neta.art/app/3d-skill-book?lang=en&model=night)
 
-[View in 3D](https://neta.art/app/3d-skill-book?lang=en&model=night) · 宁静 / 神秘 / 暗调 / 夜景
+[View in 3D](https://neta.art/app/3d-skill-book?lang=en&model=night) · Calm / Mysterious / Low key / Night
 
-Inspiration：自制 · 星铃屿
+Inspiration: 自制 · 星铃屿
 
 <details>
-<summary>Copy prompt (Chinese)</summary>
+<summary>Show English prompt · Copy from the code block</summary>
 
 ```text
-请交付一个可直接运行的 HTML，用 Three.js 实现可自由环视的「月夜」。固定库版本，程序生成几何与材质，不依赖本地素材。若附参考图，只用它校对构图与光色，不能把图片当作岛屿或背景贴片。
+Deliver a single runnable HTML file implementing “Moonlit Night” as a freely orbitable Three.js scene. Pin library versions, generate geometry and materials procedurally and require no local assets. Use any reference image only to check composition, color and lighting, never as a flat island or backdrop.
 
-【首帧目标】
-从海上斜看钟楼小岛。前景小船和码头引向石阶，中景钟楼是视觉中心，远山衬出塔尖。写实与光影，突出靛蓝弯月、琥珀窗灯。用两个错位的圆切出弯月，锁在塔尖左后方的天球上。窗灯保留琥珀色，水面以群青分出深浅。
-暗调，夜景，宁静、神秘。成图明暗对照色：#162448、#243D83、#4656AB、#ECAD61、#FFF5DD。
+【First frame】
+View the clocktower island obliquely from the sea. A foreground boat and pier lead to stone steps. Center attention on the midground clocktower, with distant mountains behind its spire. Style: Realism and lighting. Emphasize Indigo crescent · Amber windows. Cut a crescent from two offset circles and fix it to the sky sphere behind and left of the spire. Keep windows amber and separate water values with ultramarine.
+Low key, Night, Calm, Mysterious. Final value and color references: #162448, #243D83, #4656AB, #ECAD61, #FFF5DD.
 
-【先搭白模，锁定比例】
-Y 轴向上，海面 y=0。沿角度 t 取岛岸半径 r=5.3+0.23sin(3t+0.24)+0.153cos(6t)+0.106sin(11t)，岸线 (x,z)=(r cos t,0.823r sin t)。中央抬高，边缘做岩石断面。主塔轴心 (x,z)=(-0.94,-1.53)，钟面中心约 (-0.94,5.242,-0.179)，朝 +Z。分件建出石基、塔身、檐口、尖顶、钟盘和指针。沿 +Z 留出下行台阶，码头向前延至 z≈7，低房和树丛分列两侧，不挡钟面。
+【Blockout and proportions】
+Use Y up and sea level y=0. At angle t use island radius r=5.3+0.23sin(3t+0.24)+0.153cos(6t)+0.106sin(11t) and shoreline (x,z)=(r cos t,0.823r sin t). Raise the center and expose rocky cuts at the edge. Place the tower axis at (x,z)=(-0.94,-1.53), with the clock center near (-0.94,5.242,-0.179) facing +Z. Build the stone base, shaft, cornice, spire, dial and hands separately. Leave descending steps along +Z. Extend the pier forward to z≈7. Flank it with low houses and shrubs without blocking the clock.
 
-【竖屏相机起点】
-透视相机 near=0.08、far=240。令 q=视口宽/高，垂直视角为 2×atan(tan(17°)×max(1,0.75/q))，转为度数传入。目标 P=(0,4.16,1.62)，方位 a=0.255、仰角 b=0.117（弧度），距离 D=max(18.25,14.93/max(0.75,q))×1.225/0.612。机位 P+D×(sin(a)cos(b),sin(b),cos(a)cos(b))，看向 P。竖屏 setViewOffset(w,h,0,round(0.037h),w,h)。先保证塔尖与前景船完整，再微调距离。
+【Portrait camera】
+Perspective camera: near=0.08, far=240. Let q=viewport width/height. Set vertical FOV to 2×atan(tan(17°)×max(1,0.75/q)), converted to degrees before passing it to the camera. Target P=(0,4.16,1.62), azimuth a=0.255, elevation b=0.117 (radians), distance D=max(18.25,14.93/max(0.75,q))×1.225/0.612. Position the camera at P+D×(sin(a)cos(b),sin(b),cos(a)cos(b)), looking at P. In portrait use setViewOffset(w,h,0,round(0.037h),w,h). Keep the entire spire and foreground boat in frame before fine-tuning the distance.
 
-【着色与运动建议】
-用方向光确定亮暗面，半球光只补暗部。按相机深度分层混雾，保留近景屋檐的黑位；仅对亮部做柔光。用镜像相机把岸上景物画入半分辨率纹理，反射时排除水面自身。两层错速波纹横向扰动反射，船体随波轻微起伏。固定随机种子，动画使用秒计时。单指拖动环视、双指或滚轮缩放；调整窗口时重算投影。重复构件用实例化，限制像素比，画面无文字按钮。
+【Shading and motion】
+Use directional light for form and hemisphere light only for shadow fill. Layer fog by camera depth, retain blacks under nearby eaves and apply soft glow only to highlights. Use a mirrored camera to render shore objects to a half-resolution texture, excluding the water itself. Distort reflections laterally with two ripple layers at different speeds. Let the boat bob gently. Fix the random seed and time animation in seconds. Support one-finger orbit and pinch or wheel zoom. Recompute projection on resize. Instance repeated geometry, limit pixel ratio and keep text and buttons out of frame.
 
-【对照验收】
-弯月挂在塔尖左侧，月光落到远山就淡了。窗里透出的琥珀色一路照到石阶，再碎成水里的小光点。
-在 390×844 首帧核对上述特征，再旋转 90° 检查背面、遮挡和倒影。若不符，先改机位与轮廓，再调光色，最后加细节。输出完整代码，不省略着色器或交互逻辑。
+【Visual checks】
+A crescent hangs left of the spire. Moonlight fades at the mountains. Amber window light reaches the steps and breaks into dots on the water.
+Check these features in the first frame at 390×844. Orbit 90° to inspect the back, occlusion and reflections. Correct camera and silhouettes first, then light and color, and details last. Output complete code including shaders and interaction logic.
 ```
 
 </details>
 
 <a name="cocoon"></a>
 
-## Alien Gloss
+## Alien Gloss · `cocoon`
 
 [![Alien Gloss](../images/cocoon.jpg)](https://neta.art/app/3d-skill-book?lang=en&model=cocoon)
 
-[View in 3D](https://neta.art/app/3d-skill-book?lang=en&model=cocoon) · 梦幻 / 神秘 / 高饱和 / 黄昏暖光
+[View in 3D](https://neta.art/app/3d-skill-book?lang=en&model=cocoon) · Dreamy / Mysterious / High saturation / Warm sunset light
 
-Inspiration：《Cocoon》
+Inspiration: 《Cocoon》
 
 <details>
-<summary>Copy prompt (Chinese)</summary>
+<summary>Show English prompt · Copy from the code block</summary>
 
 ```text
-请交付一个可直接运行的 HTML，用 Three.js 实现可自由环视的「异星生物光滑」。固定库版本，程序生成几何与材质，不依赖本地素材。若附参考图，只用它校对构图与光色，不能把图片当作岛屿或背景贴片。
+Deliver a single runnable HTML file implementing “Alien Gloss” as a freely orbitable Three.js scene. Pin library versions, generate geometry and materials procedurally and require no local assets. Use any reference image only to check composition, color and lighting, never as a flat island or backdrop.
 
-【首帧目标】
-从海上斜看钟楼小岛。前景小船和码头引向石阶，中景钟楼是视觉中心，远山衬出塔尖。写实与光影，突出螺旋蜡壳、悬垂花巢。用一束有方向的主光勾出塔尖和屋檐，水面反光补亮背光侧。远山分三层随距离融入薄雾，雾带从山脚缓慢横移。
-高饱和，黄昏暖光，梦幻、神秘。材质与环境起始色：外墙 #D4A085，屋顶 #8C4454，梁柱 #482437，树冠 #965362，地面 #92596C，灯光 #FFBE60，高空 #363963，雾 #EBB9AB，山 #54486A，水 #364768。成图明暗对照色：#324F67、#766675、#AE8C8E、#E8CBB0、#FEF9EA。
+【First frame】
+View the clocktower island obliquely from the sea. A foreground boat and pier lead to stone steps. Center attention on the midground clocktower, with distant mountains behind its spire. Style: Realism and lighting. Emphasize Spiral wax shells · Hanging blossoms. Use a directional key to define the spire and eaves. Bounce light off the water into shadow. Fade three mountain layers into haze with distance; drift a mist bank sideways at their feet.
+High saturation, Warm sunset light, Dreamy, Mysterious. Starting colors for materials and environment: exterior walls #D4A085, roof #8C4454, beams and columns #482437, canopy #965362, ground #92596C, lights #FFBE60, upper sky #363963, fog #EBB9AB, mountains #54486A, water #364768. Final value and color references: #324F67, #766675, #AE8C8E, #E8CBB0, #FEF9EA.
 
-【先搭白模，锁定比例】
-Y 轴向上，海面 y=0。沿角度 t 取岛岸半径 r=5.3+0.23sin(3t+0.24)+0.153cos(6t)+0.106sin(11t)，岸线 (x,z)=(r cos t,0.823r sin t)。中央抬高，边缘做岩石断面。主塔轴心 (x,z)=(-0.94,-1.53)，钟面中心约 (-0.94,5.242,-0.179)，朝 +Z。分件建出石基、塔身、檐口、尖顶、钟盘和指针。沿 +Z 留出下行台阶，码头向前延至 z≈7，低房和树丛分列两侧，不挡钟面。
+【Blockout and proportions】
+Use Y up and sea level y=0. At angle t use island radius r=5.3+0.23sin(3t+0.24)+0.153cos(6t)+0.106sin(11t) and shoreline (x,z)=(r cos t,0.823r sin t). Raise the center and expose rocky cuts at the edge. Place the tower axis at (x,z)=(-0.94,-1.53), with the clock center near (-0.94,5.242,-0.179) facing +Z. Build the stone base, shaft, cornice, spire, dial and hands separately. Leave descending steps along +Z. Extend the pier forward to z≈7. Flank it with low houses and shrubs without blocking the clock.
 
-【竖屏相机起点】
-透视相机 near=0.08、far=240。令 q=视口宽/高，垂直视角为 2×atan(tan(17°)×max(1,0.75/q))，转为度数传入。目标 P=(0,4.16,1.62)，方位 a=0.255、仰角 b=0.224（弧度），距离 D=max(18.25,14.93/max(0.75,q))×1.225/0.612。机位 P+D×(sin(a)cos(b),sin(b),cos(a)cos(b))，看向 P。竖屏 setViewOffset(w,h,0,round(0.037h),w,h)。先保证塔尖与前景船完整，再微调距离。
+【Portrait camera】
+Perspective camera: near=0.08, far=240. Let q=viewport width/height. Set vertical FOV to 2×atan(tan(17°)×max(1,0.75/q)), converted to degrees before passing it to the camera. Target P=(0,4.16,1.62), azimuth a=0.255, elevation b=0.224 (radians), distance D=max(18.25,14.93/max(0.75,q))×1.225/0.612. Position the camera at P+D×(sin(a)cos(b),sin(b),cos(a)cos(b)), looking at P. In portrait use setViewOffset(w,h,0,round(0.037h),w,h). Keep the entire spire and foreground boat in frame before fine-tuning the distance.
 
-【着色与运动建议】
-用方向光确定亮暗面，半球光只补暗部。按相机深度分层混雾，保留近景屋檐的黑位；仅对亮部做柔光。用镜像相机把岸上景物画入半分辨率纹理，反射时排除水面自身。两层错速波纹横向扰动反射，船体随波轻微起伏。固定随机种子，动画使用秒计时。单指拖动环视、双指或滚轮缩放；调整窗口时重算投影。重复构件用实例化，限制像素比，画面无文字按钮。
+【Shading and motion】
+Use directional light for form and hemisphere light only for shadow fill. Layer fog by camera depth, retain blacks under nearby eaves and apply soft glow only to highlights. Use a mirrored camera to render shore objects to a half-resolution texture, excluding the water itself. Distort reflections laterally with two ripple layers at different speeds. Let the boat bob gently. Fix the random seed and time animation in seconds. Support one-finger orbit and pinch or wheel zoom. Recompute projection on resize. Instance repeated geometry, limit pixel ratio and keep text and buttons out of frame.
 
-【对照验收】
-钟楼变成一枚向上旋转的蜡壳，表面的高光顺着螺纹滑动。垂下来的花巢让建筑有了生长的方向。
-在 390×844 首帧核对上述特征，再旋转 90° 检查背面、遮挡和倒影。若不符，先改机位与轮廓，再调光色，最后加细节。输出完整代码，不省略着色器或交互逻辑。
+【Visual checks】
+The tower becomes an upward-spiraling wax shell. Highlights slide along the threads. Hanging flower nests give the building a direction of growth.
+Check these features in the first frame at 390×844. Orbit 90° to inspect the back, occlusion and reflections. Correct camera and silhouettes first, then light and color, and details last. Output complete code including shaders and interaction logic.
 ```
 
 </details>
 
 <a name="house-pearl"></a>
 
-## Night Voyage
+## Night Voyage · `house-pearl`
 
 [![Night Voyage](../images/house-pearl.jpg)](https://neta.art/app/3d-skill-book?lang=en&model=house-pearl)
 
-[View in 3D](https://neta.art/app/3d-skill-book?lang=en&model=house-pearl) · 宁静 / 梦幻 / 暗调 / 夜景
+[View in 3D](https://neta.art/app/3d-skill-book?lang=en&model=house-pearl) · Calm / Dreamy / Low key / Night
 
-Inspiration：jiyuan《星铃屿》 · 浮鳞夜航
+Inspiration: jiyuan《星铃屿》 · 浮鳞夜航
 
 <details>
-<summary>Copy prompt (Chinese)</summary>
+<summary>Show English prompt · Copy from the code block</summary>
 
 ```text
-用 Three.js 交付可直接打开、可环视的三维场景「浮鳞夜航」。采用写实与光影，以星海浮鱼 · 珠光灯塔为辨识点。不把参考图贴成背景，也不把模型压成平面。
+Deliver “Night Voyage” as a directly runnable, orbitable 3D scene in Three.js. Style: Realism and lighting. Key features: Starry sea · Pearly lighthouse. Do not use the reference as a background or flatten the model into a plane.
 
-【首帧构图】
-半透明的银鱼从塔顶游过，粉紫色灯光穿过柱廊，在海上留下一片细碎倒影。主体位于画面中间略偏上，留出底部操作区。竖屏保留完整的塔尖与岸线，横屏向两侧扩展环境，不横向拉伸模型。
+【Composition】
+Translucent silver fish swim over the tower. Pink-violet lights pass through a colonnade, scattering reflections over the sea. Place the subject just above center and leave room for controls below. In portrait, keep the entire spire and shoreline in frame. In landscape, extend the environment on both sides without stretching the model.
 
-【造型与材质】
-搭建珍珠白镂空灯塔和发光柱廊，鱼群按不同半径巡游，尾鳍随速度摇动。夜空保持深紫，水面只映出亮部。近景、中景和远景独立建模。转动时应看得见构件的厚度、遮挡与视差，避免轮廓漂移。以#11122B、#565280、#BCA6D4、#F4BED9、#DDF6FF为主色，保持暗调，照明以夜景为准。
+【Forms and materials】
+Build an openwork pearl-white lighthouse and glowing colonnade. Fish circle at different radii, tails beating with speed. Keep the sky deep purple and reflect only highlights. Model foreground, middle distance and background separately. Rotation must reveal thickness, occlusion and parallax without drifting outlines. Main palette: #11122B, #565280, #BCA6D4, #F4BED9, #DDF6FF. Color treatment: Low key. Lighting: Night.
 
-【镜头和交互】
-单指水平拖动环视，垂直拖动调整俯角；滚轮或双指缩放，限制最近距离以免穿模。松手后平稳停住。调整画布时按主体包围盒校正取景，不裁掉主体。
+【Camera and interaction】
+Drag horizontally with one finger to orbit and vertically to adjust elevation. Zoom with a wheel or pinch, setting a minimum distance to prevent clipping through the model. Ease to a stop on release. On resize, reframe using the subject bounding box without cropping it.
 
-【性能】
-共享几何体与材质，重复物件实例化，合并静态网格。设定手机像素上限；离屏或隐藏时暂停，切换时释放不再使用的纹理和渲染目标。
+【Performance】
+Share geometry and materials, instance repeated objects and merge static meshes. Cap mobile pixel counts. Pause when offscreen or hidden. Dispose of unused textures and render targets on scene changes.
 ```
 
 </details>
 
 <a name="works-holo"></a>
 
-## Holographic Foil
+## Holographic Foil · `works-holo`
 
 [![Holographic Foil](../images/works-holo.jpg)](https://neta.art/app/3d-skill-book?lang=en&model=works-holo)
 
-[View in 3D](https://neta.art/app/3d-skill-book?lang=en&model=works-holo) · 热烈 / 梦幻 / 高饱和 / 日光
+[View in 3D](https://neta.art/app/3d-skill-book?lang=en&model=works-holo) · Vibrant / Dreamy / High saturation / Daylight
 
-Inspiration：《电锯人全息闪卡》
+Inspiration: 《电锯人全息闪卡》
 
 <details>
-<summary>Copy prompt (Chinese)</summary>
+<summary>Show English prompt · Copy from the code block</summary>
 
 ```text
-请交付一个可直接运行的 HTML，用 Three.js 实现可自由环视的「全息闪卡」。固定库版本，程序生成几何与材质，不依赖本地素材。若附参考图，只用它校对构图与光色，不能把图片当作岛屿或背景贴片。
+Deliver a single runnable HTML file implementing “Holographic Foil” as a freely orbitable Three.js scene. Pin library versions, generate geometry and materials procedurally and require no local assets. Use any reference image only to check composition, color and lighting, never as a flat island or backdrop.
 
-【首帧目标】
-从海上斜看钟楼小岛。前景小船和码头引向石阶，中景钟楼是视觉中心，远山衬出塔尖。写实与光影，突出随视角流动的镭射箔。用一束有方向的主光勾出塔尖和屋檐，水面反光补亮背光侧。远山分三层随距离融入薄雾，雾带从山脚缓慢横移。
-高饱和，日光，热烈、梦幻。材质与环境起始色：阴影 #193571，亮部 #F4F6FA，强调色 #4A86EC，海水 #2453B1，天空 #93C0EC。成图明暗对照色：#173B64、#346CAA、#7290B2、#EDA64A、#95C2DD。
+【First frame】
+View the clocktower island obliquely from the sea. A foreground boat and pier lead to stone steps. Center attention on the midground clocktower, with distant mountains behind its spire. Style: Realism and lighting. Emphasize Angle-dependent holographic foil. Use a directional key to define the spire and eaves. Bounce light off the water into shadow. Fade three mountain layers into haze with distance; drift a mist bank sideways at their feet.
+High saturation, Daylight, Vibrant, Dreamy. Starting colors for materials and environment: shadow #193571, highlights #F4F6FA, accent #4A86EC, sea #2453B1, sky #93C0EC. Final value and color references: #173B64, #346CAA, #7290B2, #EDA64A, #95C2DD.
 
-【先搭白模，锁定比例】
-Y 轴向上，海面 y=0。沿角度 t 取岛岸半径 r=5.3+0.23sin(3t+0.24)+0.153cos(6t)+0.106sin(11t)，岸线 (x,z)=(r cos t,0.823r sin t)。中央抬高，边缘做岩石断面。主塔轴心 (x,z)=(-0.94,-1.53)，钟面中心约 (-0.94,5.242,-0.179)，朝 +Z。分件建出石基、塔身、檐口、尖顶、钟盘和指针。沿 +Z 留出下行台阶，码头向前延至 z≈7，低房和树丛分列两侧，不挡钟面。
+【Blockout and proportions】
+Use Y up and sea level y=0. At angle t use island radius r=5.3+0.23sin(3t+0.24)+0.153cos(6t)+0.106sin(11t) and shoreline (x,z)=(r cos t,0.823r sin t). Raise the center and expose rocky cuts at the edge. Place the tower axis at (x,z)=(-0.94,-1.53), with the clock center near (-0.94,5.242,-0.179) facing +Z. Build the stone base, shaft, cornice, spire, dial and hands separately. Leave descending steps along +Z. Extend the pier forward to z≈7. Flank it with low houses and shrubs without blocking the clock.
 
-【竖屏相机起点】
-透视相机 near=0.08、far=240。令 q=视口宽/高，垂直视角为 2×atan(tan(17°)×max(1,0.75/q))，转为度数传入。目标 P=(0,4.16,1.62)，方位 a=0.255、仰角 b=0.428（弧度），距离 D=max(18.25,14.93/max(0.75,q))×1.225/0.612。机位 P+D×(sin(a)cos(b),sin(b),cos(a)cos(b))，看向 P。竖屏 setViewOffset(w,h,0,round(0.037h),w,h)。先保证塔尖与前景船完整，再微调距离。
+【Portrait camera】
+Perspective camera: near=0.08, far=240. Let q=viewport width/height. Set vertical FOV to 2×atan(tan(17°)×max(1,0.75/q)), converted to degrees before passing it to the camera. Target P=(0,4.16,1.62), azimuth a=0.255, elevation b=0.428 (radians), distance D=max(18.25,14.93/max(0.75,q))×1.225/0.612. Position the camera at P+D×(sin(a)cos(b),sin(b),cos(a)cos(b)), looking at P. In portrait use setViewOffset(w,h,0,round(0.037h),w,h). Keep the entire spire and foreground boat in frame before fine-tuning the distance.
 
-【着色与运动建议】
-用方向光确定亮暗面，半球光只补暗部。按相机深度分层混雾，保留近景屋檐的黑位；仅对亮部做柔光。用镜像相机把岸上景物画入半分辨率纹理，反射时排除水面自身。两层错速波纹横向扰动反射，船体随波轻微起伏。固定随机种子，动画使用秒计时。单指拖动环视、双指或滚轮缩放；调整窗口时重算投影。重复构件用实例化，限制像素比，画面无文字按钮。
+【Shading and motion】
+Use directional light for form and hemisphere light only for shadow fill. Layer fog by camera depth, retain blacks under nearby eaves and apply soft glow only to highlights. Use a mirrored camera to render shore objects to a half-resolution texture, excluding the water itself. Distort reflections laterally with two ripple layers at different speeds. Let the boat bob gently. Fix the random seed and time animation in seconds. Support one-finger orbit and pinch or wheel zoom. Recompute projection on resize. Instance repeated geometry, limit pixel ratio and keep text and buttons out of frame.
 
-【对照验收】
-冷蓝底色上掠过几片橙粉色反光，像把闪卡微微转了个角度。亮箔打断了屋面原本连续的阴影。
-在 390×844 首帧核对上述特征，再旋转 90° 检查背面、遮挡和倒影。若不符，先改机位与轮廓，再调光色，最后加细节。输出完整代码，不省略着色器或交互逻辑。
+【Visual checks】
+Orange-pink reflections sweep across cool blue as if a foil card turned slightly. Brilliant foil interrupts otherwise continuous roof shadows.
+Check these features in the first frame at 390×844. Orbit 90° to inspect the back, occlusion and reflections. Correct camera and silhouettes first, then light and color, and details last. Output complete code including shaders and interaction logic.
 ```
 
 </details>
 
 <a name="ghost"></a>
 
-## Wind in the Grass
+## Wind in the Grass · `ghost`
 
 [![Wind in the Grass](../images/ghost.jpg)](https://neta.art/app/3d-skill-book?lang=en&model=ghost)
 
-[View in 3D](https://neta.art/app/3d-skill-book?lang=en&model=ghost) · 庄重 / 热烈 / 高饱和 / 黄昏暖光
+[View in 3D](https://neta.art/app/3d-skill-book?lang=en&model=ghost) · Solemn / Vibrant / High saturation / Warm sunset light
 
-Inspiration：《对马岛之魂》
+Inspiration: 《对马岛之魂》
 
 <details>
-<summary>Copy prompt (Chinese)</summary>
+<summary>Show English prompt · Copy from the code block</summary>
 
 ```text
-请交付一个可直接运行的 HTML，用 Three.js 实现可自由环视的「风与草的写意写实」。固定库版本，程序生成几何与材质，不依赖本地素材。若附参考图，只用它校对构图与光色，不能把图片当作岛屿或背景贴片。
+Deliver a single runnable HTML file implementing “Wind in the Grass” as a freely orbitable Three.js scene. Pin library versions, generate geometry and materials procedurally and require no local assets. Use any reference image only to check composition, color and lighting, never as a flat island or backdrop.
 
-【首帧目标】
-从海上斜看钟楼小岛。前景小船和码头引向石阶，中景钟楼是视觉中心，远山衬出塔尖。写实与光影，突出红枫、芒草、暮风。用一束有方向的主光勾出塔尖和屋檐，水面反光补亮背光侧。远山分三层随距离融入薄雾，雾带从山脚缓慢横移。
-高饱和，黄昏暖光，庄重、热烈。材质与环境起始色：外墙 #DAB381，屋顶 #2C2930，梁柱 #482725，树冠 #C5301C，地面 #C48B47，灯光 #FF8831，高空 #803F61，雾 #FFC27A，山 #5E3849，水 #884338。成图明暗对照色：#55342C、#91532B、#B68736、#D09269、#FECD85。
+【First frame】
+View the clocktower island obliquely from the sea. A foreground boat and pier lead to stone steps. Center attention on the midground clocktower, with distant mountains behind its spire. Style: Realism and lighting. Emphasize Red maples · Silver grass · Dusk. Use a directional key to define the spire and eaves. Bounce light off the water into shadow. Fade three mountain layers into haze with distance; drift a mist bank sideways at their feet.
+High saturation, Warm sunset light, Solemn, Vibrant. Starting colors for materials and environment: exterior walls #DAB381, roof #2C2930, beams and columns #482725, canopy #C5301C, ground #C48B47, lights #FF8831, upper sky #803F61, fog #FFC27A, mountains #5E3849, water #884338. Final value and color references: #55342C, #91532B, #B68736, #D09269, #FECD85.
 
-【先搭白模，锁定比例】
-Y 轴向上，海面 y=0。沿角度 t 取岛岸半径 r=5.3+0.23sin(3t+0.24)+0.153cos(6t)+0.106sin(11t)，岸线 (x,z)=(r cos t,0.823r sin t)。中央抬高，边缘做岩石断面。主塔轴心 (x,z)=(-0.94,-1.53)，钟面中心约 (-0.94,5.242,-0.179)，朝 +Z。分件建出石基、塔身、檐口、尖顶、钟盘和指针。沿 +Z 留出下行台阶，码头向前延至 z≈7，低房和树丛分列两侧，不挡钟面。
+【Blockout and proportions】
+Use Y up and sea level y=0. At angle t use island radius r=5.3+0.23sin(3t+0.24)+0.153cos(6t)+0.106sin(11t) and shoreline (x,z)=(r cos t,0.823r sin t). Raise the center and expose rocky cuts at the edge. Place the tower axis at (x,z)=(-0.94,-1.53), with the clock center near (-0.94,5.242,-0.179) facing +Z. Build the stone base, shaft, cornice, spire, dial and hands separately. Leave descending steps along +Z. Extend the pier forward to z≈7. Flank it with low houses and shrubs without blocking the clock.
 
-【竖屏相机起点】
-透视相机 near=0.08、far=240。令 q=视口宽/高，垂直视角为 2×atan(tan(17°)×max(1,0.75/q))，转为度数传入。目标 P=(0,4.16,1.62)，方位 a=0.255、仰角 b=0.317（弧度），距离 D=max(18.25,14.93/max(0.75,q))×1.225/0.612。机位 P+D×(sin(a)cos(b),sin(b),cos(a)cos(b))，看向 P。竖屏 setViewOffset(w,h,0,round(0.037h),w,h)。先保证塔尖与前景船完整，再微调距离。
+【Portrait camera】
+Perspective camera: near=0.08, far=240. Let q=viewport width/height. Set vertical FOV to 2×atan(tan(17°)×max(1,0.75/q)), converted to degrees before passing it to the camera. Target P=(0,4.16,1.62), azimuth a=0.255, elevation b=0.317 (radians), distance D=max(18.25,14.93/max(0.75,q))×1.225/0.612. Position the camera at P+D×(sin(a)cos(b),sin(b),cos(a)cos(b)), looking at P. In portrait use setViewOffset(w,h,0,round(0.037h),w,h). Keep the entire spire and foreground boat in frame before fine-tuning the distance.
 
-【着色与运动建议】
-用方向光确定亮暗面，半球光只补暗部。按相机深度分层混雾，保留近景屋檐的黑位；仅对亮部做柔光。用镜像相机把岸上景物画入半分辨率纹理，反射时排除水面自身。两层错速波纹横向扰动反射，船体随波轻微起伏。固定随机种子，动画使用秒计时。单指拖动环视、双指或滚轮缩放；调整窗口时重算投影。重复构件用实例化，限制像素比，画面无文字按钮。
+【Shading and motion】
+Use directional light for form and hemisphere light only for shadow fill. Layer fog by camera depth, retain blacks under nearby eaves and apply soft glow only to highlights. Use a mirrored camera to render shore objects to a half-resolution texture, excluding the water itself. Distort reflections laterally with two ripple layers at different speeds. Let the boat bob gently. Fix the random seed and time animation in seconds. Support one-finger orbit and pinch or wheel zoom. Recompute projection on resize. Instance repeated geometry, limit pixel ratio and keep text and buttons out of frame.
 
-【对照验收】
-红枫在金色草海上聚成几簇，芒草的纹理顺着风向倾斜。远山几乎被落日吞没，只剩塔尖还压着深色。
-在 390×844 首帧核对上述特征，再旋转 90° 检查背面、遮挡和倒影。若不符，先改机位与轮廓，再调光色，最后加细节。输出完整代码，不省略着色器或交互逻辑。
+【Visual checks】
+Red maples cluster over golden grass. Silver grass leans with the wind. Sunset nearly swallows the mountains; only the spire retains a dark accent.
+Check these features in the first frame at 390×844. Orbit 90° to inspect the back, occlusion and reflections. Correct camera and silhouettes first, then light and color, and details last. Output complete code including shaders and interaction logic.
 ```
 
 </details>
 
 <a name="hauntii"></a>
 
-## Neon Souls
+## Neon Souls · `hauntii`
 
 [![Neon Souls](../images/hauntii.jpg)](https://neta.art/app/3d-skill-book?lang=en&model=hauntii)
 
-[View in 3D](https://neta.art/app/3d-skill-book?lang=en&model=hauntii) · 梦幻 / 神秘 / 单色 / 限色 / 夜景
+[View in 3D](https://neta.art/app/3d-skill-book?lang=en&model=hauntii) · Dreamy / Mysterious / Monochrome or limited palette / Night
 
-Inspiration：《Hauntii》
+Inspiration: 《Hauntii》
 
 <details>
-<summary>Copy prompt (Chinese)</summary>
+<summary>Show English prompt · Copy from the code block</summary>
 
 ```text
-请交付一个可直接运行的 HTML，用 Three.js 实现可自由环视的「单色霓虹灵魂」。固定库版本，程序生成几何与材质，不依赖本地素材。若附参考图，只用它校对构图与光色，不能把图片当作岛屿或背景贴片。
+Deliver a single runnable HTML file implementing “Neon Souls” as a freely orbitable Three.js scene. Pin library versions, generate geometry and materials procedurally and require no local assets. Use any reference image only to check composition, color and lighting, never as a flat island or backdrop.
 
-【首帧目标】
-从海上斜看钟楼小岛。前景小船和码头引向石阶，中景钟楼是视觉中心，远山衬出塔尖。写实与光影，突出炭笔、星座、幽灵。用一束有方向的主光勾出塔尖和屋檐，水面反光补亮背光侧。远山分三层随距离融入薄雾，雾带从山脚缓慢横移。
-单色 / 限色，夜景，梦幻、神秘。材质与环境起始色：外墙 #706F79，屋顶 #25232C，梁柱 #262332，树冠 #403D4A，地面 #59535C，灯光 #69F7FB，高空 #100E21，雾 #898294，山 #302A40，水 #373647。成图明暗对照色：#18171B、#4A484F、#706B72、#8E888E、#F2C0DA。
+【First frame】
+View the clocktower island obliquely from the sea. A foreground boat and pier lead to stone steps. Center attention on the midground clocktower, with distant mountains behind its spire. Style: Realism and lighting. Emphasize Charcoal · Constellations · Ghosts. Use a directional key to define the spire and eaves. Bounce light off the water into shadow. Fade three mountain layers into haze with distance; drift a mist bank sideways at their feet.
+Monochrome or limited palette, Night, Dreamy, Mysterious. Starting colors for materials and environment: exterior walls #706F79, roof #25232C, beams and columns #262332, canopy #403D4A, ground #59535C, lights #69F7FB, upper sky #100E21, fog #898294, mountains #302A40, water #373647. Final value and color references: #18171B, #4A484F, #706B72, #8E888E, #F2C0DA.
 
-【先搭白模，锁定比例】
-Y 轴向上，海面 y=0。沿角度 t 取岛岸半径 r=5.3+0.23sin(3t+0.24)+0.153cos(6t)+0.106sin(11t)，岸线 (x,z)=(r cos t,0.823r sin t)。中央抬高，边缘做岩石断面。主塔轴心 (x,z)=(-0.94,-1.53)，钟面中心约 (-0.94,5.242,-0.179)，朝 +Z。分件建出石基、塔身、檐口、尖顶、钟盘和指针。沿 +Z 留出下行台阶，码头向前延至 z≈7，低房和树丛分列两侧，不挡钟面。
+【Blockout and proportions】
+Use Y up and sea level y=0. At angle t use island radius r=5.3+0.23sin(3t+0.24)+0.153cos(6t)+0.106sin(11t) and shoreline (x,z)=(r cos t,0.823r sin t). Raise the center and expose rocky cuts at the edge. Place the tower axis at (x,z)=(-0.94,-1.53), with the clock center near (-0.94,5.242,-0.179) facing +Z. Build the stone base, shaft, cornice, spire, dial and hands separately. Leave descending steps along +Z. Extend the pier forward to z≈7. Flank it with low houses and shrubs without blocking the clock.
 
-【竖屏相机起点】
-透视相机 near=0.08、far=240。令 q=视口宽/高，垂直视角为 2×atan(tan(17°)×max(1,0.75/q))，转为度数传入。目标 P=(0,4.16,1.62)，方位 a=0.255、仰角 b=0.317（弧度），距离 D=max(18.25,14.93/max(0.75,q))×1.225/0.612。机位 P+D×(sin(a)cos(b),sin(b),cos(a)cos(b))，看向 P。竖屏 setViewOffset(w,h,0,round(0.037h),w,h)。先保证塔尖与前景船完整，再微调距离。
+【Portrait camera】
+Perspective camera: near=0.08, far=240. Let q=viewport width/height. Set vertical FOV to 2×atan(tan(17°)×max(1,0.75/q)), converted to degrees before passing it to the camera. Target P=(0,4.16,1.62), azimuth a=0.255, elevation b=0.317 (radians), distance D=max(18.25,14.93/max(0.75,q))×1.225/0.612. Position the camera at P+D×(sin(a)cos(b),sin(b),cos(a)cos(b)), looking at P. In portrait use setViewOffset(w,h,0,round(0.037h),w,h). Keep the entire spire and foreground boat in frame before fine-tuning the distance.
 
-【着色与运动建议】
-用方向光确定亮暗面，半球光只补暗部。按相机深度分层混雾，保留近景屋檐的黑位；仅对亮部做柔光。用镜像相机把岸上景物画入半分辨率纹理，反射时排除水面自身。两层错速波纹横向扰动反射，船体随波轻微起伏。固定随机种子，动画使用秒计时。单指拖动环视、双指或滚轮缩放；调整窗口时重算投影。重复构件用实例化，限制像素比，画面无文字按钮。
+【Shading and motion】
+Use directional light for form and hemisphere light only for shadow fill. Layer fog by camera depth, retain blacks under nearby eaves and apply soft glow only to highlights. Use a mirrored camera to render shore objects to a half-resolution texture, excluding the water itself. Distort reflections laterally with two ripple layers at different speeds. Let the boat bob gently. Fix the random seed and time animation in seconds. Support one-finger orbit and pinch or wheel zoom. Recompute projection on resize. Instance repeated geometry, limit pixel ratio and keep text and buttons out of frame.
 
-【对照验收】
-炭灰色的海与山连在一起，青色亮点在塔身周围断续浮现。粉色的小小光斑像藏在阴影里的路标。
-在 390×844 首帧核对上述特征，再旋转 90° 检查背面、遮挡和倒影。若不符，先改机位与轮廓，再调光色，最后加细节。输出完整代码，不省略着色器或交互逻辑。
+【Visual checks】
+Charcoal sea and mountains merge. Cyan lights appear intermittently around the tower. Tiny pink glints resemble signposts hidden in shadow.
+Check these features in the first frame at 390×844. Orbit 90° to inspect the back, occlusion and reflections. Correct camera and silhouettes first, then light and color, and details last. Output complete code including shaders and interaction logic.
 ```
 
 </details>
 
 <a name="autumn"></a>
 
-## Golden Autumn
+## Golden Autumn · `autumn`
 
 [![Golden Autumn](../images/autumn.jpg)](https://neta.art/app/3d-skill-book?lang=en&model=autumn)
 
-[View in 3D](https://neta.art/app/3d-skill-book?lang=en&model=autumn) · 温暖 / 怀旧 / 自然色 / 黄昏暖光
+[View in 3D](https://neta.art/app/3d-skill-book?lang=en&model=autumn) · Warm / Nostalgic / Natural colors / Warm sunset light
 
-Inspiration：自制 · 星铃屿
+Inspiration: 自制 · 星铃屿
 
 <details>
-<summary>Copy prompt (Chinese)</summary>
+<summary>Show English prompt · Copy from the code block</summary>
 
 ```text
-请交付一个可直接运行的 HTML，用 Three.js 实现可自由环视的「金秋」。固定库版本，程序生成几何与材质，不依赖本地素材。若附参考图，只用它校对构图与光色，不能把图片当作岛屿或背景贴片。
+Deliver a single runnable HTML file implementing “Golden Autumn” as a freely orbitable Three.js scene. Pin library versions, generate geometry and materials procedurally and require no local assets. Use any reference image only to check composition, color and lighting, never as a flat island or backdrop.
 
-【首帧目标】
-从海上斜看钟楼小岛。前景小船和码头引向石阶，中景钟楼是视觉中心，远山衬出塔尖。写实与光影，突出金色秋景。用一束有方向的主光勾出塔尖和屋檐，水面反光补亮背光侧。远山分三层随距离融入薄雾，雾带从山脚缓慢横移。
-自然色，黄昏暖光，温暖、怀旧。成图明暗对照色：#8D554B、#47757B、#6D908F、#B29272、#FDD6A5。
+【First frame】
+View the clocktower island obliquely from the sea. A foreground boat and pier lead to stone steps. Center attention on the midground clocktower, with distant mountains behind its spire. Style: Realism and lighting. Emphasize Golden autumn. Use a directional key to define the spire and eaves. Bounce light off the water into shadow. Fade three mountain layers into haze with distance; drift a mist bank sideways at their feet.
+Natural colors, Warm sunset light, Warm, Nostalgic. Final value and color references: #8D554B, #47757B, #6D908F, #B29272, #FDD6A5.
 
-【先搭白模，锁定比例】
-Y 轴向上，海面 y=0。沿角度 t 取岛岸半径 r=5.3+0.23sin(3t+0.24)+0.153cos(6t)+0.106sin(11t)，岸线 (x,z)=(r cos t,0.823r sin t)。中央抬高，边缘做岩石断面。主塔轴心 (x,z)=(-0.94,-1.53)，钟面中心约 (-0.94,5.242,-0.179)，朝 +Z。分件建出石基、塔身、檐口、尖顶、钟盘和指针。沿 +Z 留出下行台阶，码头向前延至 z≈7，低房和树丛分列两侧，不挡钟面。
+【Blockout and proportions】
+Use Y up and sea level y=0. At angle t use island radius r=5.3+0.23sin(3t+0.24)+0.153cos(6t)+0.106sin(11t) and shoreline (x,z)=(r cos t,0.823r sin t). Raise the center and expose rocky cuts at the edge. Place the tower axis at (x,z)=(-0.94,-1.53), with the clock center near (-0.94,5.242,-0.179) facing +Z. Build the stone base, shaft, cornice, spire, dial and hands separately. Leave descending steps along +Z. Extend the pier forward to z≈7. Flank it with low houses and shrubs without blocking the clock.
 
-【竖屏相机起点】
-透视相机 near=0.08、far=240。令 q=视口宽/高，垂直视角为 2×atan(tan(17°)×max(1,0.75/q))，转为度数传入。目标 P=(0,4.16,1.62)，方位 a=0.255、仰角 b=0.428（弧度），距离 D=max(18.25,14.93/max(0.75,q))×1.225/0.612。机位 P+D×(sin(a)cos(b),sin(b),cos(a)cos(b))，看向 P。竖屏 setViewOffset(w,h,0,round(0.037h),w,h)。先保证塔尖与前景船完整，再微调距离。
+【Portrait camera】
+Perspective camera: near=0.08, far=240. Let q=viewport width/height. Set vertical FOV to 2×atan(tan(17°)×max(1,0.75/q)), converted to degrees before passing it to the camera. Target P=(0,4.16,1.62), azimuth a=0.255, elevation b=0.428 (radians), distance D=max(18.25,14.93/max(0.75,q))×1.225/0.612. Position the camera at P+D×(sin(a)cos(b),sin(b),cos(a)cos(b)), looking at P. In portrait use setViewOffset(w,h,0,round(0.037h),w,h). Keep the entire spire and foreground boat in frame before fine-tuning the distance.
 
-【着色与运动建议】
-用方向光确定亮暗面，半球光只补暗部。按相机深度分层混雾，保留近景屋檐的黑位；仅对亮部做柔光。用镜像相机把岸上景物画入半分辨率纹理，反射时排除水面自身。两层错速波纹横向扰动反射，船体随波轻微起伏。固定随机种子，动画使用秒计时。单指拖动环视、双指或滚轮缩放；调整窗口时重算投影。重复构件用实例化，限制像素比，画面无文字按钮。
+【Shading and motion】
+Use directional light for form and hemisphere light only for shadow fill. Layer fog by camera depth, retain blacks under nearby eaves and apply soft glow only to highlights. Use a mirrored camera to render shore objects to a half-resolution texture, excluding the water itself. Distort reflections laterally with two ripple layers at different speeds. Let the boat bob gently. Fix the random seed and time animation in seconds. Support one-finger orbit and pinch or wheel zoom. Recompute projection on resize. Instance repeated geometry, limit pixel ratio and keep text and buttons out of frame.
 
-【对照验收】
-红叶从山脚一直烧到岛上，海水却留着一层低饱和的青。冷暖交界正好勾出弯曲的岸线。
-在 390×844 首帧核对上述特征，再旋转 90° 检查背面、遮挡和倒影。若不符，先改机位与轮廓，再调光色，最后加细节。输出完整代码，不省略着色器或交互逻辑。
+【Visual checks】
+Red leaves blaze from foothills to island, while the sea retains muted cyan. The warm-cool boundary traces the curved shore.
+Check these features in the first frame at 390×844. Orbit 90° to inspect the back, occlusion and reflections. Correct camera and silhouettes first, then light and color, and details last. Output complete code including shaders and interaction logic.
 ```
 
 </details>
 
 <a name="drama"></a>
 
-## Muted Drama
+## Muted Drama · `drama`
 
 [![Muted Drama](../images/drama.jpg)](https://neta.art/app/3d-skill-book?lang=en&model=drama)
 
-[View in 3D](https://neta.art/app/3d-skill-book?lang=en&model=drama) · 压抑 / 庄重 / 暗调 / 阴雨雾
+[View in 3D](https://neta.art/app/3d-skill-book?lang=en&model=drama) · Moody / Solemn / Low key / Rain and mist
 
-Inspiration：《INSIDE》《小小梦魇》
+Inspiration: 《INSIDE》《小小梦魇》
 
 <details>
-<summary>Copy prompt (Chinese)</summary>
+<summary>Show English prompt · Copy from the code block</summary>
 
 ```text
-请交付一个可直接运行的 HTML，用 Three.js 实现可自由环视的「低饱和戏剧光影」。固定库版本，程序生成几何与材质，不依赖本地素材。若附参考图，只用它校对构图与光色，不能把图片当作岛屿或背景贴片。
+Deliver a single runnable HTML file implementing “Muted Drama” as a freely orbitable Three.js scene. Pin library versions, generate geometry and materials procedurally and require no local assets. Use any reference image only to check composition, color and lighting, never as a flat island or backdrop.
 
-【首帧目标】
-从海上斜看钟楼小岛。前景小船和码头引向石阶，中景钟楼是视觉中心，远山衬出塔尖。写实与光影，突出青雾剪影、金色孤灯。用冷青色空气透视分开远山与岸线，塔楼压成深色剪影。用少量金灯照亮石阶和船帆，避免整片暗部发灰。
-暗调，阴雨雾，压抑、庄重。成图明暗对照色：#17212A、#334548、#81A5A6、#C2D1BE、#F1C362。
+【First frame】
+View the clocktower island obliquely from the sea. A foreground boat and pier lead to stone steps. Center attention on the midground clocktower, with distant mountains behind its spire. Style: Realism and lighting. Emphasize Misty silhouettes · A single gold light. Use cool cyan aerial perspective to separate distant mountains from the shore. Reduce the tower to a dark silhouette. Light the steps and sail with a few golden lamps without washing out the shadows.
+Low key, Rain and mist, Moody, Solemn. Final value and color references: #17212A, #334548, #81A5A6, #C2D1BE, #F1C362.
 
-【先搭白模，锁定比例】
-Y 轴向上，海面 y=0。沿角度 t 取岛岸半径 r=5.3+0.23sin(3t+0.24)+0.153cos(6t)+0.106sin(11t)，岸线 (x,z)=(r cos t,0.823r sin t)。中央抬高，边缘做岩石断面。主塔轴心 (x,z)=(-0.94,-1.53)，钟面中心约 (-0.94,5.242,-0.179)，朝 +Z。分件建出石基、塔身、檐口、尖顶、钟盘和指针。沿 +Z 留出下行台阶，码头向前延至 z≈7，低房和树丛分列两侧，不挡钟面。
+【Blockout and proportions】
+Use Y up and sea level y=0. At angle t use island radius r=5.3+0.23sin(3t+0.24)+0.153cos(6t)+0.106sin(11t) and shoreline (x,z)=(r cos t,0.823r sin t). Raise the center and expose rocky cuts at the edge. Place the tower axis at (x,z)=(-0.94,-1.53), with the clock center near (-0.94,5.242,-0.179) facing +Z. Build the stone base, shaft, cornice, spire, dial and hands separately. Leave descending steps along +Z. Extend the pier forward to z≈7. Flank it with low houses and shrubs without blocking the clock.
 
-【竖屏相机起点】
-透视相机 near=0.08、far=240。令 q=视口宽/高，垂直视角为 2×atan(tan(17°)×max(1,0.75/q))，转为度数传入。目标 P=(0,4.16,1.62)，方位 a=0.255、仰角 b=0.171（弧度），距离 D=max(18.25,14.93/max(0.75,q))×1.225/0.612。机位 P+D×(sin(a)cos(b),sin(b),cos(a)cos(b))，看向 P。竖屏 setViewOffset(w,h,0,round(0.037h),w,h)。先保证塔尖与前景船完整，再微调距离。
+【Portrait camera】
+Perspective camera: near=0.08, far=240. Let q=viewport width/height. Set vertical FOV to 2×atan(tan(17°)×max(1,0.75/q)), converted to degrees before passing it to the camera. Target P=(0,4.16,1.62), azimuth a=0.255, elevation b=0.171 (radians), distance D=max(18.25,14.93/max(0.75,q))×1.225/0.612. Position the camera at P+D×(sin(a)cos(b),sin(b),cos(a)cos(b)), looking at P. In portrait use setViewOffset(w,h,0,round(0.037h),w,h). Keep the entire spire and foreground boat in frame before fine-tuning the distance.
 
-【着色与运动建议】
-用方向光确定亮暗面，半球光只补暗部。按相机深度分层混雾，保留近景屋檐的黑位；仅对亮部做柔光。用镜像相机把岸上景物画入半分辨率纹理，反射时排除水面自身。两层错速波纹横向扰动反射，船体随波轻微起伏。固定随机种子，动画使用秒计时。单指拖动环视、双指或滚轮缩放；调整窗口时重算投影。重复构件用实例化，限制像素比，画面无文字按钮。
+【Shading and motion】
+Use directional light for form and hemisphere light only for shadow fill. Layer fog by camera depth, retain blacks under nearby eaves and apply soft glow only to highlights. Use a mirrored camera to render shore objects to a half-resolution texture, excluding the water itself. Distort reflections laterally with two ripple layers at different speeds. Let the boat bob gently. Fix the random seed and time animation in seconds. Support one-finger orbit and pinch or wheel zoom. Recompute projection on resize. Instance repeated geometry, limit pixel ratio and keep text and buttons out of frame.
 
-【对照验收】
-山脚的青雾把远处几座小岛连在一起。塔身在雾前收成一道剪影，岸边的灯和帆上的金光一前一后。
-在 390×844 首帧核对上述特征，再旋转 90° 检查背面、遮挡和倒影。若不符，先改机位与轮廓，再调光色，最后加细节。输出完整代码，不省略着色器或交互逻辑。
+【Visual checks】
+Cyan mist links small islands below the mountains. The tower becomes a silhouette in front of it. Shore lamps and gold on the sail sit at different depths.
+Check these features in the first frame at 390×844. Orbit 90° to inspect the back, occlusion and reflections. Correct camera and silhouettes first, then light and color, and details last. Output complete code including shaders and interaction logic.
 ```
 
 </details>
 
 <a name="works-bluehour"></a>
 
-## Blue City Nights
+## Blue City Nights · `works-bluehour`
 
 [![Blue City Nights](../images/works-bluehour.jpg)](https://neta.art/app/3d-skill-book?lang=en&model=works-bluehour)
 
-[View in 3D](https://neta.art/app/3d-skill-book?lang=en&model=works-bluehour) · 宁静 / 神秘 / 暗调 / 夜景
+[View in 3D](https://neta.art/app/3d-skill-book?lang=en&model=works-bluehour) · Calm / Mysterious / Low key / Night
 
-Inspiration：《月光下的夜城》
+Inspiration: 《月光下的夜城》
 
 <details>
-<summary>Copy prompt (Chinese)</summary>
+<summary>Show English prompt · Copy from the code block</summary>
 
 ```text
-请交付一个可直接运行的 HTML，用 Three.js 实现可自由环视的「蓝调夜城」。固定库版本，程序生成几何与材质，不依赖本地素材。若附参考图，只用它校对构图与光色，不能把图片当作岛屿或背景贴片。
+Deliver a single runnable HTML file implementing “Blue City Nights” as a freely orbitable Three.js scene. Pin library versions, generate geometry and materials procedurally and require no local assets. Use any reference image only to check composition, color and lighting, never as a flat island or backdrop.
 
-【首帧目标】
-从海上斜看钟楼小岛。前景小船和码头引向石阶，中景钟楼是视觉中心，远山衬出塔尖。写实与光影，突出琥珀窗灯、碎金倒影。用一束有方向的主光勾出塔尖和屋檐，水面反光补亮背光侧。远山分三层随距离融入薄雾，雾带从山脚缓慢横移。
-暗调，夜景，宁静、神秘。材质与环境起始色：阴影 #050A1E，亮部 #597AC0，强调色 #FFBD58，海水 #18285A，天空 #050A1E。成图明暗对照色：#0D1932、#15294E、#293969、#566695、#708DD1。
+【First frame】
+View the clocktower island obliquely from the sea. A foreground boat and pier lead to stone steps. Center attention on the midground clocktower, with distant mountains behind its spire. Style: Realism and lighting. Emphasize Amber windows · Flecks of gold. Use a directional key to define the spire and eaves. Bounce light off the water into shadow. Fade three mountain layers into haze with distance; drift a mist bank sideways at their feet.
+Low key, Night, Calm, Mysterious. Starting colors for materials and environment: shadow #050A1E, highlights #597AC0, accent #FFBD58, sea #18285A, sky #050A1E. Final value and color references: #0D1932, #15294E, #293969, #566695, #708DD1.
 
-【先搭白模，锁定比例】
-Y 轴向上，海面 y=0。沿角度 t 取岛岸半径 r=5.3+0.23sin(3t+0.24)+0.153cos(6t)+0.106sin(11t)，岸线 (x,z)=(r cos t,0.823r sin t)。中央抬高，边缘做岩石断面。主塔轴心 (x,z)=(-0.94,-1.53)，钟面中心约 (-0.94,5.242,-0.179)，朝 +Z。分件建出石基、塔身、檐口、尖顶、钟盘和指针。沿 +Z 留出下行台阶，码头向前延至 z≈7，低房和树丛分列两侧，不挡钟面。
+【Blockout and proportions】
+Use Y up and sea level y=0. At angle t use island radius r=5.3+0.23sin(3t+0.24)+0.153cos(6t)+0.106sin(11t) and shoreline (x,z)=(r cos t,0.823r sin t). Raise the center and expose rocky cuts at the edge. Place the tower axis at (x,z)=(-0.94,-1.53), with the clock center near (-0.94,5.242,-0.179) facing +Z. Build the stone base, shaft, cornice, spire, dial and hands separately. Leave descending steps along +Z. Extend the pier forward to z≈7. Flank it with low houses and shrubs without blocking the clock.
 
-【竖屏相机起点】
-透视相机 near=0.08、far=240。令 q=视口宽/高，垂直视角为 2×atan(tan(17°)×max(1,0.75/q))，转为度数传入。目标 P=(0,4.16,1.62)，方位 a=0.255、仰角 b=0.428（弧度），距离 D=max(18.25,14.93/max(0.75,q))×1.225/0.612。机位 P+D×(sin(a)cos(b),sin(b),cos(a)cos(b))，看向 P。竖屏 setViewOffset(w,h,0,round(0.037h),w,h)。先保证塔尖与前景船完整，再微调距离。
+【Portrait camera】
+Perspective camera: near=0.08, far=240. Let q=viewport width/height. Set vertical FOV to 2×atan(tan(17°)×max(1,0.75/q)), converted to degrees before passing it to the camera. Target P=(0,4.16,1.62), azimuth a=0.255, elevation b=0.428 (radians), distance D=max(18.25,14.93/max(0.75,q))×1.225/0.612. Position the camera at P+D×(sin(a)cos(b),sin(b),cos(a)cos(b)), looking at P. In portrait use setViewOffset(w,h,0,round(0.037h),w,h). Keep the entire spire and foreground boat in frame before fine-tuning the distance.
 
-【着色与运动建议】
-用方向光确定亮暗面，半球光只补暗部。按相机深度分层混雾，保留近景屋檐的黑位；仅对亮部做柔光。用镜像相机把岸上景物画入半分辨率纹理，反射时排除水面自身。两层错速波纹横向扰动反射，船体随波轻微起伏。固定随机种子，动画使用秒计时。单指拖动环视、双指或滚轮缩放；调整窗口时重算投影。重复构件用实例化，限制像素比，画面无文字按钮。
+【Shading and motion】
+Use directional light for form and hemisphere light only for shadow fill. Layer fog by camera depth, retain blacks under nearby eaves and apply soft glow only to highlights. Use a mirrored camera to render shore objects to a half-resolution texture, excluding the water itself. Distort reflections laterally with two ripple layers at different speeds. Let the boat bob gently. Fix the random seed and time animation in seconds. Support one-finger orbit and pinch or wheel zoom. Recompute projection on resize. Instance repeated geometry, limit pixel ratio and keep text and buttons out of frame.
 
-【对照验收】
-夜蓝覆盖了山和海，几扇琥珀色小窗刚刚亮起。把视线移到水面，光已经碎成许多短促的金色横线。
-在 390×844 首帧核对上述特征，再旋转 90° 检查背面、遮挡和倒影。若不符，先改机位与轮廓，再调光色，最后加细节。输出完整代码，不省略着色器或交互逻辑。
+【Visual checks】
+Night blue covers mountains and sea. A few amber windows have just lit up. Their light breaks into short horizontal gold strokes on the water.
+Check these features in the first frame at 390×844. Orbit 90° to inspect the back, occlusion and reflections. Correct camera and silhouettes first, then light and color, and details last. Output complete code including shaders and interaction logic.
 ```
 
 </details>
 
 <a name="ds2"></a>
 
-## Sci-Fi Wasteland
+## Sci-Fi Wasteland · `ds2`
 
 [![Sci-Fi Wasteland](../images/ds2.jpg)](https://neta.art/app/3d-skill-book?lang=en&model=ds2)
 
-[View in 3D](https://neta.art/app/3d-skill-book?lang=en&model=ds2) · 庄重 / 清冷 / 低饱和 / 阴雨雾
+[View in 3D](https://neta.art/app/3d-skill-book?lang=en&model=ds2) · Solemn / Cool / Low saturation / Rain and mist
 
-Inspiration：《死亡搁浅 2》
+Inspiration: 《死亡搁浅 2》
 
 <details>
-<summary>Copy prompt (Chinese)</summary>
+<summary>Show English prompt · Copy from the code block</summary>
 
 ```text
-请交付一个可直接运行的 HTML，用 Three.js 实现可自由环视的「科幻荒原写实」。固定库版本，程序生成几何与材质，不依赖本地素材。若附参考图，只用它校对构图与光色，不能把图片当作岛屿或背景贴片。
+Deliver a single runnable HTML file implementing “Sci-Fi Wasteland” as a freely orbitable Three.js scene. Pin library versions, generate geometry and materials procedurally and require no local assets. Use any reference image only to check composition, color and lighting, never as a flat island or backdrop.
 
-【首帧目标】
-从海上斜看钟楼小岛。前景小船和码头引向石阶，中景钟楼是视觉中心，远山衬出塔尖。写实与光影，突出雨蚀补给站。用一束有方向的主光勾出塔尖和屋檐，水面反光补亮背光侧。远山分三层随距离融入薄雾，雾带从山脚缓慢横移。
-低饱和，阴雨雾，庄重、清冷。材质与环境起始色：外墙 #9D9990，屋顶 #464C50，梁柱 #343A40，树冠 #555841，地面 #77735D，灯光 #FFA636，高空 #485565，雾 #C0C5C7，山 #404B53，水 #36434B。成图明暗对照色：#36474D、#6C584D、#6A7378、#899295、#EEB374。
+【First frame】
+View the clocktower island obliquely from the sea. A foreground boat and pier lead to stone steps. Center attention on the midground clocktower, with distant mountains behind its spire. Style: Realism and lighting. Emphasize Rain-worn outpost. Use a directional key to define the spire and eaves. Bounce light off the water into shadow. Fade three mountain layers into haze with distance; drift a mist bank sideways at their feet.
+Low saturation, Rain and mist, Solemn, Cool. Starting colors for materials and environment: exterior walls #9D9990, roof #464C50, beams and columns #343A40, canopy #555841, ground #77735D, lights #FFA636, upper sky #485565, fog #C0C5C7, mountains #404B53, water #36434B. Final value and color references: #36474D, #6C584D, #6A7378, #899295, #EEB374.
 
-【先搭白模，锁定比例】
-Y 轴向上，海面 y=0。沿角度 t 取岛岸半径 r=5.3+0.23sin(3t+0.24)+0.153cos(6t)+0.106sin(11t)，岸线 (x,z)=(r cos t,0.823r sin t)。中央抬高，边缘做岩石断面。主塔轴心 (x,z)=(-0.94,-1.53)，钟面中心约 (-0.94,5.242,-0.179)，朝 +Z。分件建出石基、塔身、檐口、尖顶、钟盘和指针。沿 +Z 留出下行台阶，码头向前延至 z≈7，低房和树丛分列两侧，不挡钟面。
+【Blockout and proportions】
+Use Y up and sea level y=0. At angle t use island radius r=5.3+0.23sin(3t+0.24)+0.153cos(6t)+0.106sin(11t) and shoreline (x,z)=(r cos t,0.823r sin t). Raise the center and expose rocky cuts at the edge. Place the tower axis at (x,z)=(-0.94,-1.53), with the clock center near (-0.94,5.242,-0.179) facing +Z. Build the stone base, shaft, cornice, spire, dial and hands separately. Leave descending steps along +Z. Extend the pier forward to z≈7. Flank it with low houses and shrubs without blocking the clock.
 
-【竖屏相机起点】
-透视相机 near=0.08、far=240。令 q=视口宽/高，垂直视角为 2×atan(tan(17°)×max(1,0.75/q))，转为度数传入。目标 P=(0,4.16,1.62)，方位 a=0.255、仰角 b=0.317（弧度），距离 D=max(18.25,14.93/max(0.75,q))×1.225/0.612。机位 P+D×(sin(a)cos(b),sin(b),cos(a)cos(b))，看向 P。竖屏 setViewOffset(w,h,0,round(0.037h),w,h)。先保证塔尖与前景船完整，再微调距离。
+【Portrait camera】
+Perspective camera: near=0.08, far=240. Let q=viewport width/height. Set vertical FOV to 2×atan(tan(17°)×max(1,0.75/q)), converted to degrees before passing it to the camera. Target P=(0,4.16,1.62), azimuth a=0.255, elevation b=0.317 (radians), distance D=max(18.25,14.93/max(0.75,q))×1.225/0.612. Position the camera at P+D×(sin(a)cos(b),sin(b),cos(a)cos(b)), looking at P. In portrait use setViewOffset(w,h,0,round(0.037h),w,h). Keep the entire spire and foreground boat in frame before fine-tuning the distance.
 
-【着色与运动建议】
-用方向光确定亮暗面，半球光只补暗部。按相机深度分层混雾，保留近景屋檐的黑位；仅对亮部做柔光。用镜像相机把岸上景物画入半分辨率纹理，反射时排除水面自身。两层错速波纹横向扰动反射，船体随波轻微起伏。固定随机种子，动画使用秒计时。单指拖动环视、双指或滚轮缩放；调整窗口时重算投影。重复构件用实例化，限制像素比，画面无文字按钮。
+【Shading and motion】
+Use directional light for form and hemisphere light only for shadow fill. Layer fog by camera depth, retain blacks under nearby eaves and apply soft glow only to highlights. Use a mirrored camera to render shore objects to a half-resolution texture, excluding the water itself. Distort reflections laterally with two ripple layers at different speeds. Let the boat bob gently. Fix the random seed and time animation in seconds. Support one-finger orbit and pinch or wheel zoom. Recompute projection on resize. Instance repeated geometry, limit pixel ratio and keep text and buttons out of frame.
 
-【对照验收】
-深灰墙面留下雨水向下冲刷的痕迹，补给站的灯只亮了几格。冷雾遮住远岸，近处的小艇显得格外孤单。
-在 390×844 首帧核对上述特征，再旋转 90° 检查背面、遮挡和倒影。若不符，先改机位与轮廓，再调光色，最后加细节。输出完整代码，不省略着色器或交互逻辑。
+【Visual checks】
+Rain has streaked the dark gray walls. Only a few panels glow at the outpost. Cold mist hides the far shore, isolating a little boat nearby.
+Check these features in the first frame at 390×844. Orbit 90° to inspect the back, occlusion and reflections. Correct camera and silhouettes first, then light and color, and details last. Output complete code including shaders and interaction logic.
 ```
 
 </details>
 
 <a name="works-railway"></a>
 
-## Seaside Hill at Dusk
+## Seaside Hill at Dusk · `works-railway`
 
 [![Seaside Hill at Dusk](../images/works-railway.jpg)](https://neta.art/app/3d-skill-book?lang=en&model=works-railway)
 
-[View in 3D](https://neta.art/app/3d-skill-book?lang=en&model=works-railway) · 怀旧 / 宁静 / 低饱和 / 黄昏暖光
+[View in 3D](https://neta.art/app/3d-skill-book?lang=en&model=works-railway) · Nostalgic / Calm / Low saturation / Warm sunset light
 
-Inspiration：《海风丘》
+Inspiration: 《海风丘》
 
 <details>
-<summary>Copy prompt (Chinese)</summary>
+<summary>Show English prompt · Copy from the code block</summary>
 
 ```text
-请交付一个可直接运行的 HTML，用 Three.js 实现可自由环视的「海风丘暮色」。固定库版本，程序生成几何与材质，不依赖本地素材。若附参考图，只用它校对构图与光色，不能把图片当作岛屿或背景贴片。
+Deliver a single runnable HTML file implementing “Seaside Hill at Dusk” as a freely orbitable Three.js scene. Pin library versions, generate geometry and materials procedurally and require no local assets. Use any reference image only to check composition, color and lighting, never as a flat island or backdrop.
 
-【首帧目标】
-从海上斜看钟楼小岛。前景小船和码头引向石阶，中景钟楼是视觉中心，远山衬出塔尖。写实与光影，突出逆光、晚霞云带。用一束有方向的主光勾出塔尖和屋檐，水面反光补亮背光侧。远山分三层随距离融入薄雾，雾带从山脚缓慢横移。
-低饱和，黄昏暖光，怀旧、宁静。材质与环境起始色：阴影 #302853，亮部 #FFB48A，强调色 #E96646，海水 #5A6696，天空 #524399。成图明暗对照色：#3C364B、#6C5377、#875B77、#8F718A、#B68790。
+【First frame】
+View the clocktower island obliquely from the sea. A foreground boat and pier lead to stone steps. Center attention on the midground clocktower, with distant mountains behind its spire. Style: Realism and lighting. Emphasize Backlit sunset clouds. Use a directional key to define the spire and eaves. Bounce light off the water into shadow. Fade three mountain layers into haze with distance; drift a mist bank sideways at their feet.
+Low saturation, Warm sunset light, Nostalgic, Calm. Starting colors for materials and environment: shadow #302853, highlights #FFB48A, accent #E96646, sea #5A6696, sky #524399. Final value and color references: #3C364B, #6C5377, #875B77, #8F718A, #B68790.
 
-【先搭白模，锁定比例】
-Y 轴向上，海面 y=0。沿角度 t 取岛岸半径 r=5.3+0.23sin(3t+0.24)+0.153cos(6t)+0.106sin(11t)，岸线 (x,z)=(r cos t,0.823r sin t)。中央抬高，边缘做岩石断面。主塔轴心 (x,z)=(-0.94,-1.53)，钟面中心约 (-0.94,5.242,-0.179)，朝 +Z。分件建出石基、塔身、檐口、尖顶、钟盘和指针。沿 +Z 留出下行台阶，码头向前延至 z≈7，低房和树丛分列两侧，不挡钟面。
+【Blockout and proportions】
+Use Y up and sea level y=0. At angle t use island radius r=5.3+0.23sin(3t+0.24)+0.153cos(6t)+0.106sin(11t) and shoreline (x,z)=(r cos t,0.823r sin t). Raise the center and expose rocky cuts at the edge. Place the tower axis at (x,z)=(-0.94,-1.53), with the clock center near (-0.94,5.242,-0.179) facing +Z. Build the stone base, shaft, cornice, spire, dial and hands separately. Leave descending steps along +Z. Extend the pier forward to z≈7. Flank it with low houses and shrubs without blocking the clock.
 
-【竖屏相机起点】
-透视相机 near=0.08、far=240。令 q=视口宽/高，垂直视角为 2×atan(tan(17°)×max(1,0.75/q))，转为度数传入。目标 P=(0,4.16,1.62)，方位 a=0.255、仰角 b=0.428（弧度），距离 D=max(18.25,14.93/max(0.75,q))×1.225/0.612。机位 P+D×(sin(a)cos(b),sin(b),cos(a)cos(b))，看向 P。竖屏 setViewOffset(w,h,0,round(0.037h),w,h)。先保证塔尖与前景船完整，再微调距离。
+【Portrait camera】
+Perspective camera: near=0.08, far=240. Let q=viewport width/height. Set vertical FOV to 2×atan(tan(17°)×max(1,0.75/q)), converted to degrees before passing it to the camera. Target P=(0,4.16,1.62), azimuth a=0.255, elevation b=0.428 (radians), distance D=max(18.25,14.93/max(0.75,q))×1.225/0.612. Position the camera at P+D×(sin(a)cos(b),sin(b),cos(a)cos(b)), looking at P. In portrait use setViewOffset(w,h,0,round(0.037h),w,h). Keep the entire spire and foreground boat in frame before fine-tuning the distance.
 
-【着色与运动建议】
-用方向光确定亮暗面，半球光只补暗部。按相机深度分层混雾，保留近景屋檐的黑位；仅对亮部做柔光。用镜像相机把岸上景物画入半分辨率纹理，反射时排除水面自身。两层错速波纹横向扰动反射，船体随波轻微起伏。固定随机种子，动画使用秒计时。单指拖动环视、双指或滚轮缩放；调整窗口时重算投影。重复构件用实例化，限制像素比，画面无文字按钮。
+【Shading and motion】
+Use directional light for form and hemisphere light only for shadow fill. Layer fog by camera depth, retain blacks under nearby eaves and apply soft glow only to highlights. Use a mirrored camera to render shore objects to a half-resolution texture, excluding the water itself. Distort reflections laterally with two ripple layers at different speeds. Let the boat bob gently. Fix the random seed and time animation in seconds. Support one-finger orbit and pinch or wheel zoom. Recompute projection on resize. Instance repeated geometry, limit pixel ratio and keep text and buttons out of frame.
 
-【对照验收】
-紫红色云带横贯天际，落日的倒影把海面切成一条光路。塔楼背着光，只在轮廓上留下一圈薄亮边。
-在 390×844 首帧核对上述特征，再旋转 90° 检查背面、遮挡和倒影。若不符，先改机位与轮廓，再调光色，最后加细节。输出完整代码，不省略着色器或交互逻辑。
+【Visual checks】
+Purple-red clouds span the horizon. Sunset cuts a path of light across water. Only a thin bright rim outlines the backlit tower.
+Check these features in the first frame at 390×844. Orbit 90° to inspect the back, occlusion and reflections. Correct camera and silhouettes first, then light and color, and details last. Output complete code including shaders and interaction logic.
 ```
 
 </details>
 
 <a name="concretegenie"></a>
 
-## Glow Graffiti
+## Glow Graffiti · `concretegenie`
 
 [![Glow Graffiti](../images/concretegenie.jpg)](https://neta.art/app/3d-skill-book?lang=en&model=concretegenie)
 
-[View in 3D](https://neta.art/app/3d-skill-book?lang=en&model=concretegenie) · 梦幻 / 治愈 / 暗调 / 夜景
+[View in 3D](https://neta.art/app/3d-skill-book?lang=en&model=concretegenie) · Dreamy / Soothing / Low key / Night
 
-Inspiration：《Concrete Genie》
+Inspiration: 《Concrete Genie》
 
 <details>
-<summary>Copy prompt (Chinese)</summary>
+<summary>Show English prompt · Copy from the code block</summary>
 
 ```text
-请交付一个可直接运行的 HTML，用 Three.js 实现可自由环视的「夜光涂鸦精灵」。固定库版本，程序生成几何与材质，不依赖本地素材。若附参考图，只用它校对构图与光色，不能把图片当作岛屿或背景贴片。
+Deliver a single runnable HTML file implementing “Glow Graffiti” as a freely orbitable Three.js scene. Pin library versions, generate geometry and materials procedurally and require no local assets. Use any reference image only to check composition, color and lighting, never as a flat island or backdrop.
 
-【首帧目标】
-从海上斜看钟楼小岛。前景小船和码头引向石阶，中景钟楼是视觉中心，远山衬出塔尖。写实与光影，突出发光花藤、雨幕。用一束有方向的主光勾出塔尖和屋檐，水面反光补亮背光侧。远山分三层随距离融入薄雾，雾带从山脚缓慢横移。
-暗调，夜景，梦幻、治愈。材质与环境起始色：外墙 #585462，屋顶 #263149，梁柱 #322A42，树冠 #324039，地面 #434644，灯光 #FFB144，高空 #191B39，雾 #68667A，山 #292E41，水 #20263B。成图明暗对照色：#26313B、#464B57、#348384、#8A9374、#B8A9D2。
+【First frame】
+View the clocktower island obliquely from the sea. A foreground boat and pier lead to stone steps. Center attention on the midground clocktower, with distant mountains behind its spire. Style: Realism and lighting. Emphasize Glowing vines · Veils of rain. Use a directional key to define the spire and eaves. Bounce light off the water into shadow. Fade three mountain layers into haze with distance; drift a mist bank sideways at their feet.
+Low key, Night, Dreamy, Soothing. Starting colors for materials and environment: exterior walls #585462, roof #263149, beams and columns #322A42, canopy #324039, ground #434644, lights #FFB144, upper sky #191B39, fog #68667A, mountains #292E41, water #20263B. Final value and color references: #26313B, #464B57, #348384, #8A9374, #B8A9D2.
 
-【先搭白模，锁定比例】
-Y 轴向上，海面 y=0。沿角度 t 取岛岸半径 r=5.3+0.23sin(3t+0.24)+0.153cos(6t)+0.106sin(11t)，岸线 (x,z)=(r cos t,0.823r sin t)。中央抬高，边缘做岩石断面。主塔轴心 (x,z)=(-0.94,-1.53)，钟面中心约 (-0.94,5.242,-0.179)，朝 +Z。分件建出石基、塔身、檐口、尖顶、钟盘和指针。沿 +Z 留出下行台阶，码头向前延至 z≈7，低房和树丛分列两侧，不挡钟面。
+【Blockout and proportions】
+Use Y up and sea level y=0. At angle t use island radius r=5.3+0.23sin(3t+0.24)+0.153cos(6t)+0.106sin(11t) and shoreline (x,z)=(r cos t,0.823r sin t). Raise the center and expose rocky cuts at the edge. Place the tower axis at (x,z)=(-0.94,-1.53), with the clock center near (-0.94,5.242,-0.179) facing +Z. Build the stone base, shaft, cornice, spire, dial and hands separately. Leave descending steps along +Z. Extend the pier forward to z≈7. Flank it with low houses and shrubs without blocking the clock.
 
-【竖屏相机起点】
-透视相机 near=0.08、far=240。令 q=视口宽/高，垂直视角为 2×atan(tan(17°)×max(1,0.75/q))，转为度数传入。目标 P=(0,4.16,1.62)，方位 a=0.255、仰角 b=0.317（弧度），距离 D=max(18.25,14.93/max(0.75,q))×1.225/0.612。机位 P+D×(sin(a)cos(b),sin(b),cos(a)cos(b))，看向 P。竖屏 setViewOffset(w,h,0,round(0.037h),w,h)。先保证塔尖与前景船完整，再微调距离。
+【Portrait camera】
+Perspective camera: near=0.08, far=240. Let q=viewport width/height. Set vertical FOV to 2×atan(tan(17°)×max(1,0.75/q)), converted to degrees before passing it to the camera. Target P=(0,4.16,1.62), azimuth a=0.255, elevation b=0.317 (radians), distance D=max(18.25,14.93/max(0.75,q))×1.225/0.612. Position the camera at P+D×(sin(a)cos(b),sin(b),cos(a)cos(b)), looking at P. In portrait use setViewOffset(w,h,0,round(0.037h),w,h). Keep the entire spire and foreground boat in frame before fine-tuning the distance.
 
-【着色与运动建议】
-用方向光确定亮暗面，半球光只补暗部。按相机深度分层混雾，保留近景屋檐的黑位；仅对亮部做柔光。用镜像相机把岸上景物画入半分辨率纹理，反射时排除水面自身。两层错速波纹横向扰动反射，船体随波轻微起伏。固定随机种子，动画使用秒计时。单指拖动环视、双指或滚轮缩放；调整窗口时重算投影。重复构件用实例化，限制像素比，画面无文字按钮。
+【Shading and motion】
+Use directional light for form and hemisphere light only for shadow fill. Layer fog by camera depth, retain blacks under nearby eaves and apply soft glow only to highlights. Use a mirrored camera to render shore objects to a half-resolution texture, excluding the water itself. Distort reflections laterally with two ripple layers at different speeds. Let the boat bob gently. Fix the random seed and time animation in seconds. Support one-finger orbit and pinch or wheel zoom. Recompute projection on resize. Instance repeated geometry, limit pixel ratio and keep text and buttons out of frame.
 
-【对照验收】
-荧光花藤沿着暗墙向上攀，雨幕把亮色拉成短线。几簇粉红与青绿倒映在脚下，像颜料还没有干。
-在 390×844 首帧核对上述特征，再旋转 90° 检查背面、遮挡和倒影。若不符，先改机位与轮廓，再调光色，最后加细节。输出完整代码，不省略着色器或交互逻辑。
+【Visual checks】
+Glowing flower vines climb dark walls. Rain stretches bright colors into dashes. Patches of pink and teal reflect below like still-wet paint.
+Check these features in the first frame at 390×844. Orbit 90° to inspect the back, occlusion and reflections. Correct camera and silhouettes first, then light and color, and details last. Output complete code including shaders and interaction logic.
 ```
 
 </details>
 
 <a name="award-kentucky"></a>
 
-## Magical Realism
+## Magical Realism · `award-kentucky`
 
 [![Magical Realism](../images/award-kentucky.jpg)](https://neta.art/app/3d-skill-book?lang=en&model=award-kentucky)
 
-[View in 3D](https://neta.art/app/3d-skill-book?lang=en&model=award-kentucky) · 神秘 / 怀旧 / 暗调 / 夜景
+[View in 3D](https://neta.art/app/3d-skill-book?lang=en&model=award-kentucky) · Mysterious / Nostalgic / Low key / Night
 
-Inspiration：《Kentucky Route Zero》
+Inspiration: 《Kentucky Route Zero》
 
 <details>
-<summary>Copy prompt (Chinese)</summary>
+<summary>Show English prompt · Copy from the code block</summary>
 
 ```text
-请交付一个可直接运行的 HTML，用 Three.js 实现可自由环视的「魔幻现实舞台」。固定库版本，程序生成几何与材质，不依赖本地素材。若附参考图，只用它校对构图与光色，不能把图片当作岛屿或背景贴片。
+Deliver a single runnable HTML file implementing “Magical Realism” as a freely orbitable Three.js scene. Pin library versions, generate geometry and materials procedurally and require no local assets. Use any reference image only to check composition, color and lighting, never as a flat island or backdrop.
 
-【首帧目标】
-从海上斜看钟楼小岛。前景小船和码头引向石阶，中景钟楼是视觉中心，远山衬出塔尖。写实与光影，突出入口聚光、暗幕。用一束有方向的主光勾出塔尖和屋檐，水面反光补亮背光侧。远山分三层随距离融入薄雾，雾带从山脚缓慢横移。
-暗调，夜景，神秘、怀旧。材质与环境起始色：阴影 #110F20，亮部 #EBC997，强调色 #EB6638，海水 #2E3041，天空 #0E0D18。成图明暗对照色：#091829、#122E49、#534F4A、#A98A55、#FCC173。
+【First frame】
+View the clocktower island obliquely from the sea. A foreground boat and pier lead to stone steps. Center attention on the midground clocktower, with distant mountains behind its spire. Style: Realism and lighting. Emphasize Spotlit entrance · Dark backdrop. Use a directional key to define the spire and eaves. Bounce light off the water into shadow. Fade three mountain layers into haze with distance; drift a mist bank sideways at their feet.
+Low key, Night, Mysterious, Nostalgic. Starting colors for materials and environment: shadow #110F20, highlights #EBC997, accent #EB6638, sea #2E3041, sky #0E0D18. Final value and color references: #091829, #122E49, #534F4A, #A98A55, #FCC173.
 
-【先搭白模，锁定比例】
-Y 轴向上，海面 y=0。沿角度 t 取岛岸半径 r=5.3+0.23sin(3t+0.24)+0.153cos(6t)+0.106sin(11t)，岸线 (x,z)=(r cos t,0.823r sin t)。中央抬高，边缘做岩石断面。主塔轴心 (x,z)=(-0.94,-1.53)，钟面中心约 (-0.94,5.242,-0.179)，朝 +Z。分件建出石基、塔身、檐口、尖顶、钟盘和指针。沿 +Z 留出下行台阶，码头向前延至 z≈7，低房和树丛分列两侧，不挡钟面。
+【Blockout and proportions】
+Use Y up and sea level y=0. At angle t use island radius r=5.3+0.23sin(3t+0.24)+0.153cos(6t)+0.106sin(11t) and shoreline (x,z)=(r cos t,0.823r sin t). Raise the center and expose rocky cuts at the edge. Place the tower axis at (x,z)=(-0.94,-1.53), with the clock center near (-0.94,5.242,-0.179) facing +Z. Build the stone base, shaft, cornice, spire, dial and hands separately. Leave descending steps along +Z. Extend the pier forward to z≈7. Flank it with low houses and shrubs without blocking the clock.
 
-【竖屏相机起点】
-透视相机 near=0.08、far=240。令 q=视口宽/高，垂直视角为 2×atan(tan(17°)×max(1,0.75/q))，转为度数传入。目标 P=(0,4.16,1.62)，方位 a=0.255、仰角 b=0.317（弧度），距离 D=max(18.25,14.93/max(0.75,q))×1.225/0.612。机位 P+D×(sin(a)cos(b),sin(b),cos(a)cos(b))，看向 P。竖屏 setViewOffset(w,h,0,round(0.037h),w,h)。先保证塔尖与前景船完整，再微调距离。
+【Portrait camera】
+Perspective camera: near=0.08, far=240. Let q=viewport width/height. Set vertical FOV to 2×atan(tan(17°)×max(1,0.75/q)), converted to degrees before passing it to the camera. Target P=(0,4.16,1.62), azimuth a=0.255, elevation b=0.317 (radians), distance D=max(18.25,14.93/max(0.75,q))×1.225/0.612. Position the camera at P+D×(sin(a)cos(b),sin(b),cos(a)cos(b)), looking at P. In portrait use setViewOffset(w,h,0,round(0.037h),w,h). Keep the entire spire and foreground boat in frame before fine-tuning the distance.
 
-【着色与运动建议】
-用方向光确定亮暗面，半球光只补暗部。按相机深度分层混雾，保留近景屋檐的黑位；仅对亮部做柔光。用镜像相机把岸上景物画入半分辨率纹理，反射时排除水面自身。两层错速波纹横向扰动反射，船体随波轻微起伏。固定随机种子，动画使用秒计时。单指拖动环视、双指或滚轮缩放；调整窗口时重算投影。重复构件用实例化，限制像素比，画面无文字按钮。
+【Shading and motion】
+Use directional light for form and hemisphere light only for shadow fill. Layer fog by camera depth, retain blacks under nearby eaves and apply soft glow only to highlights. Use a mirrored camera to render shore objects to a half-resolution texture, excluding the water itself. Distort reflections laterally with two ripple layers at different speeds. Let the boat bob gently. Fix the random seed and time animation in seconds. Support one-finger orbit and pinch or wheel zoom. Recompute projection on resize. Instance repeated geometry, limit pixel ratio and keep text and buttons out of frame.
 
-【对照验收】
-四周暗得像幕布，入口的一束暖光只照到几级台阶。塔楼站在光圈边缘，视线自然跟着台阶走进门里。
-在 390×844 首帧核对上述特征，再旋转 90° 检查背面、遮挡和倒影。若不符，先改机位与轮廓，再调光色，最后加细节。输出完整代码，不省略着色器或交互逻辑。
+【Visual checks】
+Darkness hangs like curtains. A warm beam at the entrance reaches only a few steps. The tower stands at the edge of the pool of light and the steps lead the eye indoors.
+Check these features in the first frame at 390×844. Orbit 90° to inspect the back, occlusion and reflections. Correct camera and silhouettes first, then light and color, and details last. Output complete code including shaders and interaction logic.
+```
+
+</details>
+
+<a name="starbell-08"></a>
+
+## Firefly Court · `starbell-08`
+
+[![Firefly Court](../images/starbell-08.webp)](https://neta.art/app/3d-skill-book?lang=en&model=starbell-08)
+
+[View in 3D](https://neta.art/app/3d-skill-book?lang=en&model=starbell-08) · Themed islands / Live 3D / Low key / Night
+
+Inspiration: jiyuan · 星铃屿 08 · 主题小岛
+
+<details>
+<summary>Show English prompt · Copy from the code block</summary>
+
+```text
+Design an orbitable Three.js clocktower scene based on “Firefly Court” from Starbell Island. This prompt describes the finished scene, not the original generation instructions.
+
+【Composition】
+Deep green crowns blend with night fog. Fireflies circle the courtyard; a central ring of green light illuminates the ground.
+
+【Color and light】
+Style: Realism and lighting. Main lighting: Night. Colors sampled from the reference: #0A1D1C, #3F4B39, #486C55, #46956B, #9DDB82. Reserve the clearest shapes for the subject and simplify distant layers.
+
+【Space and interaction】
+Model the foreground, clocktower and background separately so they occlude each other correctly as the camera orbits. Support drag to orbit and pinch or scroll to zoom. Preserve the main silhouette when the viewport changes. Share geometry and materials across static parts. Pause rendering offscreen.
+```
+
+</details>
+
+<a name="starbell-09"></a>
+
+## Fog Valley Lanterns · `starbell-09`
+
+[![Fog Valley Lanterns](../images/starbell-09.webp)](https://neta.art/app/3d-skill-book?lang=en&model=starbell-09)
+
+[View in 3D](https://neta.art/app/3d-skill-book?lang=en&model=starbell-09) · Themed islands / Live 3D / Low key / Night
+
+Inspiration: jiyuan · 星铃屿 09 · 主题小岛
+
+<details>
+<summary>Show English prompt · Copy from the code block</summary>
+
+```text
+Design an orbitable Three.js clocktower scene based on “Fog Valley Lanterns” from Starbell Island. This prompt describes the finished scene, not the original generation instructions.
+
+【Composition】
+Gray-green mountain mist wraps a stone terrace. A tree of vivid pink blooms reaches upward; a small lamp beneath lights the steps.
+
+【Color and light】
+Style: Realism and lighting. Main lighting: Night. Colors sampled from the reference: #263239, #546063, #6B9896, #BA7B81, #DBACAD. Reserve the clearest shapes for the subject and simplify distant layers.
+
+【Space and interaction】
+Model the foreground, clocktower and background separately so they occlude each other correctly as the camera orbits. Support drag to orbit and pinch or scroll to zoom. Preserve the main silhouette when the viewport changes. Share geometry and materials across static parts. Pause rendering offscreen.
+```
+
+</details>
+
+<a name="starbell-11"></a>
+
+## Railway in the Mist · `starbell-11`
+
+[![Railway in the Mist](../images/starbell-11.webp)](https://neta.art/app/3d-skill-book?lang=en&model=starbell-11)
+
+[View in 3D](https://neta.art/app/3d-skill-book?lang=en&model=starbell-11) · Themed islands / Live 3D / Monochrome or limited palette / Rain and mist
+
+Inspiration: jiyuan · 星铃屿 11 · 主题小岛
+
+<details>
+<summary>Show English prompt · Copy from the code block</summary>
+
+```text
+Design an orbitable Three.js clocktower scene based on “Railway in the Mist” from Starbell Island. This prompt describes the finished scene, not the original generation instructions.
+
+【Composition】
+A high stone bridge crosses the misty valley behind the tower. Slender piers divide the sky. Dark brown rubble anchors the foreground.
+
+【Color and light】
+Style: Realism and lighting. Main lighting: Rain and mist. Colors sampled from the reference: #2E261E, #544639, #887561, #9C8973, #F8E7C8. Reserve the clearest shapes for the subject and simplify distant layers.
+
+【Space and interaction】
+Model the foreground, clocktower and background separately so they occlude each other correctly as the camera orbits. Support drag to orbit and pinch or scroll to zoom. Preserve the main silhouette when the viewport changes. Share geometry and materials across static parts. Pause rendering offscreen.
+```
+
+</details>
+
+<a name="starbell-14"></a>
+
+## Abyssal Gold · `starbell-14`
+
+[![Abyssal Gold](../images/starbell-14.webp)](https://neta.art/app/3d-skill-book?lang=en&model=starbell-14)
+
+[View in 3D](https://neta.art/app/3d-skill-book?lang=en&model=starbell-14) · Architecture / Live 3D / Low key / Night
+
+Inspiration: jiyuan · 星铃屿 14 · 建筑重构 · V2
+
+<details>
+<summary>Show English prompt · Copy from the code block</summary>
+
+```text
+Design an orbitable Three.js clocktower scene based on “Abyssal Gold” from Starbell Island. This prompt describes the finished scene, not the original generation instructions.
+
+【Composition】
+Black rock walls enclose a deep shaft. A golden pool below the tower supplies the main light. A beam from above hits its center.
+
+【Color and light】
+Style: Realism and lighting. Main lighting: Night. Colors sampled from the reference: #151511, #674E26, #896C2D, #957244, #BBA132. Reserve the clearest shapes for the subject and simplify distant layers.
+
+【Space and interaction】
+Model the foreground, clocktower and background separately so they occlude each other correctly as the camera orbits. Support drag to orbit and pinch or scroll to zoom. Preserve the main silhouette when the viewport changes. Share geometry and materials across static parts. Pause rendering offscreen.
+```
+
+</details>
+
+<a name="starbell-18"></a>
+
+## Stained Glass Chapel · `starbell-18`
+
+[![Stained Glass Chapel](../images/starbell-18.webp)](https://neta.art/app/3d-skill-book?lang=en&model=starbell-18)
+
+[View in 3D](https://neta.art/app/3d-skill-book?lang=en&model=starbell-18) · Architecture / Live 3D / Low key / Night
+
+Inspiration: jiyuan · 星铃屿 18 · 建筑重构 · V2
+
+<details>
+<summary>Show English prompt · Copy from the code block</summary>
+
+```text
+Design an orbitable Three.js clocktower scene based on “Stained Glass Chapel” from Starbell Island. This prompt describes the finished scene, not the original generation instructions.
+
+【Composition】
+A glowing rose window fills a soaring church facade. Cyan and magenta glass shine against dark stone.
+
+【Color and light】
+Style: Realism and lighting. Main lighting: Night. Colors sampled from the reference: #25292C, #325B60, #6D7976, #599397, #B6C6B7. Reserve the clearest shapes for the subject and simplify distant layers.
+
+【Space and interaction】
+Model the foreground, clocktower and background separately so they occlude each other correctly as the camera orbits. Support drag to orbit and pinch or scroll to zoom. Preserve the main silhouette when the viewport changes. Share geometry and materials across static parts. Pause rendering offscreen.
+```
+
+</details>
+
+<a name="starbell-21"></a>
+
+## Iron Gate Lanterns · `starbell-21`
+
+[![Iron Gate Lanterns](../images/starbell-21.webp)](https://neta.art/app/3d-skill-book?lang=en&model=starbell-21)
+
+[View in 3D](https://neta.art/app/3d-skill-book?lang=en&model=starbell-21) · Architecture / Live 3D / Low key / Night
+
+Inspiration: jiyuan · 星铃屿 21 · 建筑重构 · V2
+
+<details>
+<summary>Show English prompt · Copy from the code block</summary>
+
+```text
+Design an orbitable Three.js clocktower scene based on “Iron Gate Lanterns” from Starbell Island. This prompt describes the finished scene, not the original generation instructions.
+
+【Composition】
+Look down into an enclosed stone courtyard. Iron bars and masonry cast hard shadows. A sliver of red light escapes the entrance.
+
+【Color and light】
+Style: Realism and lighting. Main lighting: Night. Colors sampled from the reference: #1A2A30, #304548, #645952, #986D63, #BB9E9F. Reserve the clearest shapes for the subject and simplify distant layers.
+
+【Space and interaction】
+Model the foreground, clocktower and background separately so they occlude each other correctly as the camera orbits. Support drag to orbit and pinch or scroll to zoom. Preserve the main silhouette when the viewport changes. Share geometry and materials across static parts. Pause rendering offscreen.
+```
+
+</details>
+
+<a name="starbell-22"></a>
+
+## Misty River · `starbell-22`
+
+[![Misty River](../images/starbell-22.webp)](https://neta.art/app/3d-skill-book?lang=en&model=starbell-22)
+
+[View in 3D](https://neta.art/app/3d-skill-book?lang=en&model=starbell-22) · Architecture / Live 3D / Monochrome or limited palette / Rain and mist
+
+Inspiration: jiyuan · 星铃屿 22 · 建筑重构 · V2
+
+<details>
+<summary>Show English prompt · Copy from the code block</summary>
+
+```text
+Design an orbitable Three.js clocktower scene based on “Misty River” from Starbell Island. This prompt describes the finished scene, not the original generation instructions.
+
+【Composition】
+Only layered pavilion silhouettes remain on a misty cyan river. Water reflects cool light from distant peaks. Keep a low bank in front.
+
+【Color and light】
+Style: Realism and lighting. Main lighting: Rain and mist. Colors sampled from the reference: #05080D, #285160, #4F646C, #517B83, #A9D2D3. Reserve the clearest shapes for the subject and simplify distant layers.
+
+【Space and interaction】
+Model the foreground, clocktower and background separately so they occlude each other correctly as the camera orbits. Support drag to orbit and pinch or scroll to zoom. Preserve the main silhouette when the viewport changes. Share geometry and materials across static parts. Pause rendering offscreen.
+```
+
+</details>
+
+<a name="starbell-23"></a>
+
+## Backlit City · `starbell-23`
+
+[![Backlit City](../images/starbell-23.webp)](https://neta.art/app/3d-skill-book?lang=en&model=starbell-23)
+
+[View in 3D](https://neta.art/app/3d-skill-book?lang=en&model=starbell-23) · Scene study / Live 3D / Natural colors / Daylight
+
+Inspiration: jiyuan · 星铃屿 23 · 场景实验
+
+<details>
+<summary>Show English prompt · Copy from the code block</summary>
+
+```text
+Design an orbitable Three.js clocktower scene based on “Backlit City” from Starbell Island. This prompt describes the finished scene, not the original generation instructions.
+
+【Composition】
+Buildings lean inward on both sides of a narrow alley. Wires cross overhead. White daylight at the far end outlines the eaves.
+
+【Color and light】
+Style: Realism and lighting. Main lighting: Daylight. Colors sampled from the reference: #1A1B23, #5D5656, #758390, #B3976F, #E8EAE6. Reserve the clearest shapes for the subject and simplify distant layers.
+
+【Space and interaction】
+Model the foreground, clocktower and background separately so they occlude each other correctly as the camera orbits. Support drag to orbit and pinch or scroll to zoom. Preserve the main silhouette when the viewport changes. Share geometry and materials across static parts. Pause rendering offscreen.
+```
+
+</details>
+
+<a name="starbell-24"></a>
+
+## Sunset Steps · `starbell-24`
+
+[![Sunset Steps](../images/starbell-24.webp)](https://neta.art/app/3d-skill-book?lang=en&model=starbell-24)
+
+[View in 3D](https://neta.art/app/3d-skill-book?lang=en&model=starbell-24) · Scene study / Live 3D / Low key / Warm sunset light
+
+Inspiration: jiyuan · 星铃屿 24 · 场景实验
+
+<details>
+<summary>Show English prompt · Copy from the code block</summary>
+
+```text
+Design an orbitable Three.js clocktower scene based on “Sunset Steps” from Starbell Island. This prompt describes the finished scene, not the original generation instructions.
+
+【Composition】
+Between dark houses a shaft of late sunlight descends the stone steps. Warm window light breaks into patches around a corner.
+
+【Color and light】
+Style: Realism and lighting. Main lighting: Warm sunset light. Colors sampled from the reference: #181D1F, #525146, #A15B33, #946F4D, #F0D38A. Reserve the clearest shapes for the subject and simplify distant layers.
+
+【Space and interaction】
+Model the foreground, clocktower and background separately so they occlude each other correctly as the camera orbits. Support drag to orbit and pinch or scroll to zoom. Preserve the main silhouette when the viewport changes. Share geometry and materials across static parts. Pause rendering offscreen.
+```
+
+</details>
+
+<a name="starbell-27"></a>
+
+## Silent Shore · `starbell-27`
+
+[![Silent Shore](../images/starbell-27.webp)](https://neta.art/app/3d-skill-book?lang=en&model=starbell-27)
+
+[View in 3D](https://neta.art/app/3d-skill-book?lang=en&model=starbell-27) · Scene study / Live 3D / Monochrome or limited palette / Rain and mist
+
+Inspiration: jiyuan · 星铃屿 27 · 场景实验
+
+<details>
+<summary>Show English prompt · Copy from the code block</summary>
+
+```text
+Design an orbitable Three.js clocktower scene based on “Silent Shore” from Starbell Island. This prompt describes the finished scene, not the original generation instructions.
+
+【Composition】
+Only a clocktower and tree silhouettes remain on a monochrome coast. Mist erases the distance above the water; black foreground rocks stay sharp.
+
+【Color and light】
+Style: Realism and lighting. Main lighting: Rain and mist. Colors sampled from the reference: #262828, #3E4041, #7F807E, #7D8182, #C0C4C5. Reserve the clearest shapes for the subject and simplify distant layers.
+
+【Space and interaction】
+Model the foreground, clocktower and background separately so they occlude each other correctly as the camera orbits. Support drag to orbit and pinch or scroll to zoom. Preserve the main silhouette when the viewport changes. Share geometry and materials across static parts. Pause rendering offscreen.
+```
+
+</details>
+
+<a name="starbell-28"></a>
+
+## Rock Watch · `starbell-28`
+
+[![Rock Watch](../images/starbell-28.webp)](https://neta.art/app/3d-skill-book?lang=en&model=starbell-28)
+
+[View in 3D](https://neta.art/app/3d-skill-book?lang=en&model=starbell-28) · Scene study / Live 3D / Natural colors / Daylight
+
+Inspiration: jiyuan · 星铃屿 28 · 场景实验
+
+<details>
+<summary>Show English prompt · Copy from the code block</summary>
+
+```text
+Design an orbitable Three.js clocktower scene based on “Rock Watch” from Starbell Island. This prompt describes the finished scene, not the original generation instructions.
+
+【Composition】
+Dark crystals emerge from a fractured lakeshore. A pointed tower rises between rocks. A line of purple reflects on the water.
+
+【Color and light】
+Style: Realism and lighting. Main lighting: Daylight. Colors sampled from the reference: #19262F, #414A4C, #1597D0, #99755E, #9DD5E2. Reserve the clearest shapes for the subject and simplify distant layers.
+
+【Space and interaction】
+Model the foreground, clocktower and background separately so they occlude each other correctly as the camera orbits. Support drag to orbit and pinch or scroll to zoom. Preserve the main silhouette when the viewport changes. Share geometry and materials across static parts. Pause rendering offscreen.
+```
+
+</details>
+
+<a name="starbell-31"></a>
+
+## Stone Gate · `starbell-31`
+
+[![Stone Gate](../images/starbell-31.webp)](https://neta.art/app/3d-skill-book?lang=en&model=starbell-31)
+
+[View in 3D](https://neta.art/app/3d-skill-book?lang=en&model=starbell-31) · Scene study / Live 3D / Low key / Night
+
+Inspiration: jiyuan · 星铃屿 31 · 场景实验
+
+<details>
+<summary>Show English prompt · Copy from the code block</summary>
+
+```text
+Design an orbitable Three.js clocktower scene based on “Stone Gate” from Starbell Island. This prompt describes the finished scene, not the original generation instructions.
+
+【Composition】
+Huge upright stones hover on both sides of a dusk-blue canyon. Leave a warmly lit doorway at the end of the steps to a small tower.
+
+【Color and light】
+Style: Realism and lighting. Main lighting: Night. Colors sampled from the reference: #1A213D, #394669, #58688E, #97757D, #A7B0CD. Reserve the clearest shapes for the subject and simplify distant layers.
+
+【Space and interaction】
+Model the foreground, clocktower and background separately so they occlude each other correctly as the camera orbits. Support drag to orbit and pinch or scroll to zoom. Preserve the main silhouette when the viewport changes. Share geometry and materials across static parts. Pause rendering offscreen.
+```
+
+</details>
+
+<a name="starbell-36"></a>
+
+## Forest Lanterns · `starbell-36`
+
+[![Forest Lanterns](../images/starbell-36.webp)](https://neta.art/app/3d-skill-book?lang=en&model=starbell-36)
+
+[View in 3D](https://neta.art/app/3d-skill-book?lang=en&model=starbell-36) · Scene study / Live 3D / Low key / Night
+
+Inspiration: jiyuan · 星铃屿 36 · 场景实验
+
+<details>
+<summary>Show English prompt · Copy from the code block</summary>
+
+```text
+Design an orbitable Three.js clocktower scene based on “Forest Lanterns” from Starbell Island. This prompt describes the finished scene, not the original generation instructions.
+
+【Composition】
+Deep purple branches bend toward the water. Pink-violet lanterns beneath them reflect as bright patches in cyan mist.
+
+【Color and light】
+Style: Realism and lighting. Main lighting: Night. Colors sampled from the reference: #0F1530, #324E72, #436693, #576A9F, #A38CD3. Reserve the clearest shapes for the subject and simplify distant layers.
+
+【Space and interaction】
+Model the foreground, clocktower and background separately so they occlude each other correctly as the camera orbits. Support drag to orbit and pinch or scroll to zoom. Preserve the main silhouette when the viewport changes. Share geometry and materials across static parts. Pause rendering offscreen.
+```
+
+</details>
+
+<a name="starbell-37"></a>
+
+## Ancient Blue Tree · `starbell-37`
+
+[![Ancient Blue Tree](../images/starbell-37.webp)](https://neta.art/app/3d-skill-book?lang=en&model=starbell-37)
+
+[View in 3D](https://neta.art/app/3d-skill-book?lang=en&model=starbell-37) · Parallel worlds / Live 3D / Low key / Night
+
+Inspiration: jiyuan · 星铃屿 37 · 平行世界 · V3
+
+<details>
+<summary>Show English prompt · Copy from the code block</summary>
+
+```text
+Design an orbitable Three.js clocktower scene based on “Ancient Blue Tree” from Starbell Island. This prompt describes the finished scene, not the original generation instructions.
+
+【Composition】
+A massive trunk rises behind a cottage. Blue twilight surrounds the woods. Yellow windows and moss glow in the foreground.
+
+【Color and light】
+Style: Realism and lighting. Main lighting: Night. Colors sampled from the reference: #0A2E46, #1B5162, #216C95, #2D89B5, #928F5F. Reserve the clearest shapes for the subject and simplify distant layers.
+
+【Space and interaction】
+Model the foreground, clocktower and background separately so they occlude each other correctly as the camera orbits. Support drag to orbit and pinch or scroll to zoom. Preserve the main silhouette when the viewport changes. Share geometry and materials across static parts. Pause rendering offscreen.
+```
+
+</details>
+
+<a name="starbell-41"></a>
+
+## Emerald Grotto · `starbell-41`
+
+[![Emerald Grotto](../images/starbell-41.webp)](https://neta.art/app/3d-skill-book?lang=en&model=starbell-41)
+
+[View in 3D](https://neta.art/app/3d-skill-book?lang=en&model=starbell-41) · Parallel worlds / Live 3D / Low key / Daylight
+
+Inspiration: jiyuan · 星铃屿 41 · 平行世界 · V3
+
+<details>
+<summary>Show English prompt · Copy from the code block</summary>
+
+```text
+Design an orbitable Three.js clocktower scene based on “Emerald Grotto” from Starbell Island. This prompt describes the finished scene, not the original generation instructions.
+
+【Composition】
+Emerald cavern walls enclose mossy steps. Green light falls through cracks. A small patch of gold lights the tower door.
+
+【Color and light】
+Style: Realism and lighting. Main lighting: Daylight. Colors sampled from the reference: #14312A, #1E5E53, #57925E, #989959, #97D49E. Reserve the clearest shapes for the subject and simplify distant layers.
+
+【Space and interaction】
+Model the foreground, clocktower and background separately so they occlude each other correctly as the camera orbits. Support drag to orbit and pinch or scroll to zoom. Preserve the main silhouette when the viewport changes. Share geometry and materials across static parts. Pause rendering offscreen.
+```
+
+</details>
+
+<a name="starbell-46"></a>
+
+## Golden Passage · `starbell-46`
+
+[![Golden Passage](../images/starbell-46.webp)](https://neta.art/app/3d-skill-book?lang=en&model=starbell-46)
+
+[View in 3D](https://neta.art/app/3d-skill-book?lang=en&model=starbell-46) · Parallel worlds / Live 3D / Natural colors / Warm sunset light
+
+Inspiration: jiyuan · 星铃屿 46 · 平行世界 · V3
+
+<details>
+<summary>Show English prompt · Copy from the code block</summary>
+
+```text
+Design an orbitable Three.js clocktower scene based on “Golden Passage” from Starbell Island. This prompt describes the finished scene, not the original generation instructions.
+
+【Composition】
+Golden backlight silhouettes the corridor and gateposts in orange-brown. The sun’s rim picks out bright lines on stone and steps.
+
+【Color and light】
+Style: Realism and lighting. Main lighting: Warm sunset light. Colors sampled from the reference: #703314, #AC5927, #E19F5A, #F8C66F, #FEFDD5. Reserve the clearest shapes for the subject and simplify distant layers.
+
+【Space and interaction】
+Model the foreground, clocktower and background separately so they occlude each other correctly as the camera orbits. Support drag to orbit and pinch or scroll to zoom. Preserve the main silhouette when the viewport changes. Share geometry and materials across static parts. Pause rendering offscreen.
+```
+
+</details>
+
+<a name="starbell-47"></a>
+
+## Deep Blue Silence · `starbell-47`
+
+[![Deep Blue Silence](../images/starbell-47.webp)](https://neta.art/app/3d-skill-book?lang=en&model=starbell-47)
+
+[View in 3D](https://neta.art/app/3d-skill-book?lang=en&model=starbell-47) · Parallel worlds / Live 3D / Low key / Night
+
+Inspiration: jiyuan · 星铃屿 47 · 平行世界 · V3
+
+<details>
+<summary>Show English prompt · Copy from the code block</summary>
+
+```text
+Design an orbitable Three.js clocktower scene based on “Deep Blue Silence” from Starbell Island. This prompt describes the finished scene, not the original generation instructions.
+
+【Composition】
+A single beam falls from the upper right into deep blue water. Rubble and buildings reveal cool edges in the gloom.
+
+【Color and light】
+Style: Realism and lighting. Main lighting: Night. Colors sampled from the reference: #0B1A28, #294C64, #396786, #47728F, #88C9E6. Reserve the clearest shapes for the subject and simplify distant layers.
+
+【Space and interaction】
+Model the foreground, clocktower and background separately so they occlude each other correctly as the camera orbits. Support drag to orbit and pinch or scroll to zoom. Preserve the main silhouette when the viewport changes. Share geometry and materials across static parts. Pause rendering offscreen.
+```
+
+</details>
+
+<a name="starbell-49"></a>
+
+## Foggy Shore · `starbell-49`
+
+[![Foggy Shore](../images/starbell-49.webp)](https://neta.art/app/3d-skill-book?lang=en&model=starbell-49)
+
+[View in 3D](https://neta.art/app/3d-skill-book?lang=en&model=starbell-49) · Parallel worlds / Live 3D / Monochrome or limited palette / Rain and mist
+
+Inspiration: jiyuan · 星铃屿 49 · 平行世界 · V3
+
+<details>
+<summary>Show English prompt · Copy from the code block</summary>
+
+```text
+Design an orbitable Three.js clocktower scene based on “Foggy Shore” from Starbell Island. This prompt describes the finished scene, not the original generation instructions.
+
+【Composition】
+Black pitched roofs and towers reflect in pale gray water. Fog swallows the shore, leaving only a few narrow windows.
+
+【Color and light】
+Style: Realism and lighting. Main lighting: Rain and mist. Colors sampled from the reference: #1A1A1A, #5E5E5E, #969696, #C7C7C7, #D5D5D5. Reserve the clearest shapes for the subject and simplify distant layers.
+
+【Space and interaction】
+Model the foreground, clocktower and background separately so they occlude each other correctly as the camera orbits. Support drag to orbit and pinch or scroll to zoom. Preserve the main silhouette when the viewport changes. Share geometry and materials across static parts. Pause rendering offscreen.
+```
+
+</details>
+
+<a name="starbell-50"></a>
+
+## Night Ferry · `starbell-50`
+
+[![Night Ferry](../images/starbell-50.webp)](https://neta.art/app/3d-skill-book?lang=en&model=starbell-50)
+
+[View in 3D](https://neta.art/app/3d-skill-book?lang=en&model=starbell-50) · Parallel worlds / Live 3D / Low key / Night
+
+Inspiration: jiyuan · 星铃屿 50 · 平行世界 · V3
+
+<details>
+<summary>Show English prompt · Copy from the code block</summary>
+
+```text
+Design an orbitable Three.js clocktower scene based on “Night Ferry” from Starbell Island. This prompt describes the finished scene, not the original generation instructions.
+
+【Composition】
+Night darkens the pier and foliage. A warm lamp outside the house lights the steps. A boat passes beneath its reflection.
+
+【Color and light】
+Style: Realism and lighting. Main lighting: Night. Colors sampled from the reference: #1A2227, #4D3327, #344549, #594736, #A4836A. Reserve the clearest shapes for the subject and simplify distant layers.
+
+【Space and interaction】
+Model the foreground, clocktower and background separately so they occlude each other correctly as the camera orbits. Support drag to orbit and pinch or scroll to zoom. Preserve the main silhouette when the viewport changes. Share geometry and materials across static parts. Pause rendering offscreen.
+```
+
+</details>
+
+<a name="starbell-53"></a>
+
+## Firefly Forest · `starbell-53`
+
+[![Firefly Forest](../images/starbell-53.webp)](https://neta.art/app/3d-skill-book?lang=en&model=starbell-53)
+
+[View in 3D](https://neta.art/app/3d-skill-book?lang=en&model=starbell-53) · Series 03 / Live 3D / Low key / Night
+
+Inspiration: jiyuan · 星铃屿 53 · 03 号系列 · C03
+
+<details>
+<summary>Show English prompt · Copy from the code block</summary>
+
+```text
+Deliver “Firefly Forest” as a directly runnable, orbitable 3D scene in Three.js. Style: Realism and lighting. Key features: Fireflies · Midnight reflections. Do not use the reference as a background or flatten the model into a plane.
+
+【Composition】
+Drooping branches frame a woodland lighthouse. A small golden window reflects on the water; fireflies blink among tree shadows. Place the subject just above center and leave room for controls below. In portrait, keep the entire spire and shoreline in frame. In landscape, extend the environment on both sides without stretching the model.
+
+【Forms and materials】
+Instance leaves and fireflies separately. Frame the tower with deep blue silhouettes. Keep window light constant, pulse groups of tiny lights and use low-resolution water reflections. Model foreground, middle distance and background separately. Rotation must reveal thickness, occlusion and parallax without drifting outlines. Main palette: #09192C, #193967, #32628B, #74AECC, #FFD988. Color treatment: Low key. Lighting: Night.
+
+【Camera and interaction】
+Drag horizontally with one finger to orbit and vertically to adjust elevation. Zoom with a wheel or pinch, setting a minimum distance to prevent clipping through the model. Ease to a stop on release. On resize, reframe using the subject bounding box without cropping it.
+
+【Performance】
+Share geometry and materials, instance repeated objects and merge static meshes. Cap mobile pixel counts. Pause when offscreen or hidden. Dispose of unused textures and render targets on scene changes.
+```
+
+</details>
+
+<a name="starbell-56"></a>
+
+## Gate of Lights · `starbell-56`
+
+[![Gate of Lights](../images/starbell-56.webp)](https://neta.art/app/3d-skill-book?lang=en&model=starbell-56)
+
+[View in 3D](https://neta.art/app/3d-skill-book?lang=en&model=starbell-56) · Series 03 / Live 3D / Low saturation / Rain and mist
+
+Inspiration: jiyuan · 星铃屿 56 · 03 号系列 · F03
+
+<details>
+<summary>Show English prompt · Copy from the code block</summary>
+
+```text
+Deliver “Gate of Lights” as a directly runnable, orbitable 3D scene in Three.js. Style: Realism and lighting. Key features: Snowy stone gate · Cool backlight. Do not use the reference as a background or flatten the model into a plane.
+
+【Composition】
+A circular gate pierces a massive stone wall, framing the misty tower tip at its center. Lamps beside the steps are the only warm elements. Place the subject just above center and leave room for controls below. In portrait, keep the entire spire and shoreline in frame. In landscape, extend the environment on both sides without stretching the model.
+
+【Forms and materials】
+Frame the distant tower with a masonry ring, then extend snowy steps and rails toward the viewer. Give the ring enough depth to reveal its inner wall on rotation. Separate planes with cold mist. Model foreground, middle distance and background separately. Rotation must reveal thickness, occlusion and parallax without drifting outlines. Main palette: #172731, #3C505C, #748694, #ABC1CE, #E7F2F6. Color treatment: Low saturation. Lighting: Rain and mist.
+
+【Camera and interaction】
+Drag horizontally with one finger to orbit and vertically to adjust elevation. Zoom with a wheel or pinch, setting a minimum distance to prevent clipping through the model. Ease to a stop on release. On resize, reframe using the subject bounding box without cropping it.
+
+【Performance】
+Share geometry and materials, instance repeated objects and merge static meshes. Cap mobile pixel counts. Pause when offscreen or hidden. Dispose of unused textures and render targets on scene changes.
+```
+
+</details>
+
+<a name="starbell-62"></a>
+
+## Night Voyage · `starbell-62`
+
+[![Night Voyage](../images/starbell-62.webp)](https://neta.art/app/3d-skill-book?lang=en&model=starbell-62)
+
+[View in 3D](https://neta.art/app/3d-skill-book?lang=en&model=starbell-62) · 72 islands / Live 3D / Low key / Night
+
+Inspiration: jiyuan · 星铃屿 62 · 72 岛精选 · Q03
+
+<details>
+<summary>Show English prompt · Copy from the code block</summary>
+
+```text
+Deliver “Night Voyage” as a directly runnable, orbitable 3D scene in Three.js. Style: Realism and lighting. Key features: Starry sea · Pearly lighthouse. Do not use the reference as a background or flatten the model into a plane.
+
+【Composition】
+Translucent silver fish swim over the tower. Pink-violet lights pass through a colonnade, scattering reflections over the sea. Place the subject just above center and leave room for controls below. In portrait, keep the entire spire and shoreline in frame. In landscape, extend the environment on both sides without stretching the model.
+
+【Forms and materials】
+Build an openwork pearl-white lighthouse and glowing colonnade. Fish circle at different radii, tails beating with speed. Keep the sky deep purple and reflect only highlights. Model foreground, middle distance and background separately. Rotation must reveal thickness, occlusion and parallax without drifting outlines. Main palette: #11122B, #565280, #BCA6D4, #F4BED9, #DDF6FF. Color treatment: Low key. Lighting: Night.
+
+【Camera and interaction】
+Drag horizontally with one finger to orbit and vertically to adjust elevation. Zoom with a wheel or pinch, setting a minimum distance to prevent clipping through the model. Ease to a stop on release. On resize, reframe using the subject bounding box without cropping it.
+
+【Performance】
+Share geometry and materials, instance repeated objects and merge static meshes. Cap mobile pixel counts. Pause when offscreen or hidden. Dispose of unused textures and render targets on scene changes.
 ```
 
 </details>

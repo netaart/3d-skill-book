@@ -1,12 +1,12 @@
 [← 首页](../README.zh-CN.md)
 
-# 几何与图形 (9)
+# 几何与图形 (15)
 
-[粗野主义](#award-control) · [黑白金线爵士](#genesisnoir) · [矢量光绘](#vector) · [体素世界](#voxel) · [迷幻宇宙摇滚](#award-artful) · [螺夜航标](#works-laststar) · [迷幻图案](#nine-pattern) · [青柠频率](#lowpoly) · [平涂剪影夕照](#firewatch)
+[粗野主义](#award-control) · [黑白金线爵士](#genesisnoir) · [矢量光绘](#vector) · [体素世界](#voxel) · [迷幻宇宙摇滚](#award-artful) · [螺夜航标 · works-laststar](#works-laststar) · [迷幻图案](#nine-pattern) · [青柠频率 · lowpoly](#lowpoly) · [平涂剪影夕照](#firewatch) · [碎面立体主义](#starbell-04) · [彩形剧场](#starbell-05) · [脉冲机芯](#starbell-25) · [潮汐地形册](#starbell-34) · [螺夜航标 · starbell-52](#starbell-52) · [青柠频率 · starbell-65](#starbell-65)
 
 <a name="award-control"></a>
 
-## 粗野主义
+## 粗野主义 · `award-control`
 
 [![粗野主义](../images/award-control.jpg)](https://neta.art/app/3d-skill-book?lang=zh-CN&model=award-control)
 
@@ -42,7 +42,7 @@ Y 轴向上，海面 y=0。沿角度 t 取岛岸半径 r=5.3+0.23sin(3t+0.24)+0.
 
 <a name="genesisnoir"></a>
 
-## 黑白金线爵士
+## 黑白金线爵士 · `genesisnoir`
 
 [![黑白金线爵士](../images/genesisnoir.jpg)](https://neta.art/app/3d-skill-book?lang=zh-CN&model=genesisnoir)
 
@@ -78,7 +78,7 @@ Y 轴向上，海面 y=0。沿角度 t 取岛岸半径 r=5.3+0.23sin(3t+0.24)+0.
 
 <a name="vector"></a>
 
-## 矢量光绘
+## 矢量光绘 · `vector`
 
 [![矢量光绘](../images/vector.jpg)](https://neta.art/app/3d-skill-book?lang=zh-CN&model=vector)
 
@@ -114,7 +114,7 @@ Y 轴向上，海面 y=0。沿角度 t 取岛岸半径 r=5.3+0.23sin(3t+0.24)+0.
 
 <a name="voxel"></a>
 
-## 体素世界
+## 体素世界 · `voxel`
 
 [![体素世界](../images/voxel.jpg)](https://neta.art/app/3d-skill-book?lang=zh-CN&model=voxel)
 
@@ -150,7 +150,7 @@ Y 轴向上，海面 y=0。沿角度 t 取岛岸半径 r=5.3+0.23sin(3t+0.24)+0.
 
 <a name="award-artful"></a>
 
-## 迷幻宇宙摇滚
+## 迷幻宇宙摇滚 · `award-artful`
 
 [![迷幻宇宙摇滚](../images/award-artful.jpg)](https://neta.art/app/3d-skill-book?lang=zh-CN&model=award-artful)
 
@@ -186,7 +186,7 @@ Y 轴向上，海面 y=0。沿角度 t 取岛岸半径 r=5.3+0.23sin(3t+0.24)+0.
 
 <a name="works-laststar"></a>
 
-## 螺夜航标
+## 螺夜航标 · `works-laststar`
 
 [![螺夜航标](../images/works-laststar.jpg)](https://neta.art/app/3d-skill-book?lang=zh-CN&model=works-laststar)
 
@@ -217,7 +217,7 @@ Y 轴向上，海面 y=0。沿角度 t 取岛岸半径 r=5.3+0.23sin(3t+0.24)+0.
 
 <a name="nine-pattern"></a>
 
-## 迷幻图案
+## 迷幻图案 · `nine-pattern`
 
 [![迷幻图案](../images/nine-pattern.jpg)](https://neta.art/app/3d-skill-book?lang=zh-CN&model=nine-pattern)
 
@@ -253,7 +253,7 @@ Y 轴向上，海面 y=0。沿角度 t 取岛岸半径 r=5.3+0.23sin(3t+0.24)+0.
 
 <a name="lowpoly"></a>
 
-## 青柠频率
+## 青柠频率 · `lowpoly`
 
 [![青柠频率](../images/lowpoly.jpg)](https://neta.art/app/3d-skill-book?lang=zh-CN&model=lowpoly)
 
@@ -284,7 +284,7 @@ Y 轴向上，海面 y=0。沿角度 t 取岛岸半径 r=5.3+0.23sin(3t+0.24)+0.
 
 <a name="firewatch"></a>
 
-## 平涂剪影夕照
+## 平涂剪影夕照 · `firewatch`
 
 [![平涂剪影夕照](../images/firewatch.jpg)](https://neta.art/app/3d-skill-book?lang=zh-CN&model=firewatch)
 
@@ -314,6 +314,180 @@ Y 轴向上，海面 y=0。沿角度 t 取岛岸半径 r=5.3+0.23sin(3t+0.24)+0.
 【对照验收】
 山影像剪纸一样逐层叠起，落日把水面染成橘色。塔尖竖在几道横向色带中间，打破了水平的节奏。
 在 390×844 首帧核对上述特征，再旋转 90° 检查背面、遮挡和倒影。若不符，先改机位与轮廓，再调光色，最后加细节。输出完整代码，不省略着色器或交互逻辑。
+```
+
+</details>
+
+<a name="starbell-04"></a>
+
+## 碎面立体主义 · `starbell-04`
+
+[![碎面立体主义](../images/starbell-04.webp)](https://neta.art/app/3d-skill-book?lang=zh-CN&model=starbell-04)
+
+[旋转查看](https://neta.art/app/3d-skill-book?lang=zh-CN&model=starbell-04) · 渲染与几何 / 实时 3D / 自然色 / 日光
+
+灵感来源：jiyuan · 星铃屿 04 · 渲染与几何
+
+<details>
+<summary>展开后点击代码块右上角复制</summary>
+
+```text
+参照《星铃屿》的实时场景「碎面立体主义」，设计一个可环视的 Three.js 钟楼场景。以下提示词根据成片整理，并非原始指令。
+
+【首帧构图】
+橙色日轮被斜切的蓝黄块面围住，塔楼、船只与水面拆成密集的三角折面。
+
+【色彩与光照】
+采用几何与图形，光照以日光为主。参考图取色：#4A4F48、#46799A、#4E8EB4、#AF9158、#EBD49D。把最清晰的形状留在主体，远景简化层次。
+
+【空间与交互】
+前景、钟楼和背景分开建模，保留转动时的遮挡关系。支持拖动环视、双指或滚轮缩放；视口变化时保留主要轮廓。静态零件共用几何和材质，离屏暂停渲染。
+```
+
+</details>
+
+<a name="starbell-05"></a>
+
+## 彩形剧场 · `starbell-05`
+
+[![彩形剧场](../images/starbell-05.webp)](https://neta.art/app/3d-skill-book?lang=zh-CN&model=starbell-05)
+
+[旋转查看](https://neta.art/app/3d-skill-book?lang=zh-CN&model=starbell-05) · 渲染与几何 / 实时 3D / 自然色 / 日光
+
+灵感来源：jiyuan · 星铃屿 05 · 渲染与几何
+
+<details>
+<summary>展开后点击代码块右上角复制</summary>
+
+```text
+参照《星铃屿》的实时场景「彩形剧场」，设计一个可环视的 Three.js 钟楼场景。以下提示词根据成片整理，并非原始指令。
+
+【首帧构图】
+钟楼像舞台中央的彩色积木，圆形日轮、几何山峦与花瓣状装饰分层排开。
+
+【色彩与光照】
+采用几何与图形，光照以日光为主。参考图取色：#474B59、#AA4745、#67A6B7、#E8B746、#C9BDB9。把最清晰的形状留在主体，远景简化层次。
+
+【空间与交互】
+前景、钟楼和背景分开建模，保留转动时的遮挡关系。支持拖动环视、双指或滚轮缩放；视口变化时保留主要轮廓。静态零件共用几何和材质，离屏暂停渲染。
+```
+
+</details>
+
+<a name="starbell-25"></a>
+
+## 脉冲机芯 · `starbell-25`
+
+[![脉冲机芯](../images/starbell-25.webp)](https://neta.art/app/3d-skill-book?lang=zh-CN&model=starbell-25)
+
+[旋转查看](https://neta.art/app/3d-skill-book?lang=zh-CN&model=starbell-25) · 场景实验 / 实时 3D / 暗调 / 夜景
+
+灵感来源：jiyuan · 星铃屿 25 · 场景实验
+
+<details>
+<summary>展开后点击代码块右上角复制</summary>
+
+```text
+参照《星铃屿》的实时场景「脉冲机芯」，设计一个可环视的 Three.js 钟楼场景。以下提示词根据成片整理，并非原始指令。
+
+【首帧构图】
+机械钟盘与黑色导线嵌在荧绿色背景上，方格脉冲沿着平台与管道延伸。
+
+【色彩与光照】
+采用几何与图形，光照以夜景为主。参考图取色：#0A2B22、#326045、#46974F、#21D530、#B5C6AA。把最清晰的形状留在主体，远景简化层次。
+
+【空间与交互】
+前景、钟楼和背景分开建模，保留转动时的遮挡关系。支持拖动环视、双指或滚轮缩放；视口变化时保留主要轮廓。静态零件共用几何和材质，离屏暂停渲染。
+```
+
+</details>
+
+<a name="starbell-34"></a>
+
+## 潮汐地形册 · `starbell-34`
+
+[![潮汐地形册](../images/starbell-34.webp)](https://neta.art/app/3d-skill-book?lang=zh-CN&model=starbell-34)
+
+[旋转查看](https://neta.art/app/3d-skill-book?lang=zh-CN&model=starbell-34) · 场景实验 / 实时 3D / 自然色 / 日光
+
+灵感来源：jiyuan · 星铃屿 34 · 场景实验
+
+<details>
+<summary>展开后点击代码块右上角复制</summary>
+
+```text
+参照《星铃屿》的实时场景「潮汐地形册」，设计一个可环视的 Three.js 钟楼场景。以下提示词根据成片整理，并非原始指令。
+
+【首帧构图】
+层层绿色等高线从蓝色海水里升起，每层地形边缘有清楚的暗色切面。
+
+【色彩与光照】
+采用几何与图形，光照以日光为主。参考图取色：#405C4C、#1B91A9、#39CCC7、#A0AD79、#55D7CA。把最清晰的形状留在主体，远景简化层次。
+
+【空间与交互】
+前景、钟楼和背景分开建模，保留转动时的遮挡关系。支持拖动环视、双指或滚轮缩放；视口变化时保留主要轮廓。静态零件共用几何和材质，离屏暂停渲染。
+```
+
+</details>
+
+<a name="starbell-52"></a>
+
+## 螺夜航标 · `starbell-52`
+
+[![螺夜航标](../images/starbell-52.webp)](https://neta.art/app/3d-skill-book?lang=zh-CN&model=starbell-52)
+
+[旋转查看](https://neta.art/app/3d-skill-book?lang=zh-CN&model=starbell-52) · 03 号系列 / 实时 3D / 暗调 / 夜景
+
+灵感来源：jiyuan · 星铃屿 52 · 03 号系列 · B03
+
+<details>
+<summary>展开后点击代码块右上角复制</summary>
+
+```text
+用 Three.js 交付可直接打开、可环视的三维场景「螺夜航标」。采用几何与图形，以螺旋潮纹 · 银色航灯为辨识点。不把参考图贴成背景，也不把模型压成平面。
+
+【首帧构图】
+塔脚的海浪一层一层卷起来，银白浪尖和夜空里的星带接在一起。主体位于画面中间略偏上，留出底部操作区。竖屏保留完整的塔尖与岸线，横屏向两侧扩展环境，不横向拉伸模型。
+
+【造型与材质】
+用螺旋带构建浪花与塔身的回廊，沿切面点缀珠光短线。固定海浪的根部，只沿脊线移动亮点，灯笼保留淡黄色。近景、中景和远景独立建模。转动时应看得见构件的厚度、遮挡与视差，避免轮廓漂移。以#10132C、#2B3554、#657794、#B3BED7、#FFF4CC为主色，保持暗调，照明以夜景为准。
+
+【镜头和交互】
+单指水平拖动环视，垂直拖动调整俯角；滚轮或双指缩放，限制最近距离以免穿模。松手后平稳停住。调整画布时按主体包围盒校正取景，不裁掉主体。
+
+【性能】
+共享几何体与材质，重复物件实例化，合并静态网格。设定手机像素上限；离屏或隐藏时暂停，切换时释放不再使用的纹理和渲染目标。
+```
+
+</details>
+
+<a name="starbell-65"></a>
+
+## 青柠频率 · `starbell-65`
+
+[![青柠频率](../images/starbell-65.webp)](https://neta.art/app/3d-skill-book?lang=zh-CN&model=starbell-65)
+
+[旋转查看](https://neta.art/app/3d-skill-book?lang=zh-CN&model=starbell-65) · 72 岛精选 / 实时 3D / 自然色 / 日光
+
+灵感来源：jiyuan · 星铃屿 65 · 72 岛精选 · T04
+
+<details>
+<summary>展开后点击代码块右上角复制</summary>
+
+```text
+用 Three.js 交付可直接打开、可环视的三维场景「青柠频率」。采用几何与图形，以青柠草坡 · 复古天线为辨识点。不把参考图贴成背景，也不把模型压成平面。
+
+【首帧构图】
+青柠色草团簇拥着一座橄榄绿信号塔，塔身的圆孔与一圈圈露台遥相呼应。主体位于画面中间略偏上，留出底部操作区。竖屏保留完整的塔尖与岸线，横屏向两侧扩展环境，不横向拉伸模型。
+
+【造型与材质】
+用切面清楚的草丘围住圆柱塔，深绿遮阳顶和黄绿色栏杆分层，天线细而直。固定主光，强化草丘与塔脚的接触阴影。近景、中景和远景独立建模。转动时应看得见构件的厚度、遮挡与视差，避免轮廓漂移。以#20352A、#636E34、#B8D441、#EFCC91、#92B5AF为主色，保持自然色，照明以日光为准。
+
+【镜头和交互】
+单指水平拖动环视，垂直拖动调整俯角；滚轮或双指缩放，限制最近距离以免穿模。松手后平稳停住。调整画布时按主体包围盒校正取景，不裁掉主体。
+
+【性能】
+共享几何体与材质，重复物件实例化，合并静态网格。设定手机像素上限；离屏或隐藏时暂停，切换时释放不再使用的纹理和渲染目标。
 ```
 
 </details>

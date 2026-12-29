@@ -1,288 +1,375 @@
 [← Home](../README.md)
 
-# Linework (8)
+# Linework (11)
 
-[Copperplate Engraving](#etch) · [Black-Figure Pottery](#pottery) · [Lake District Travel Print](#travel) · [Blue Ink Comics](#lab-blueink) · [Gothic Line Art](#gothic) · [Golden Fields](#field) · [Lantern Pup](#pencil) · [Medieval Manuscript](#manuscript)
+[Copperplate Engraving](#etch) · [Black-Figure Pottery](#pottery) · [Lake District Travel Print](#travel) · [Blue Ink Comics](#lab-blueink) · [Gothic Line Art](#gothic) · [Golden Fields](#field) · [Lantern Pup · pencil](#pencil) · [Medieval Manuscript](#manuscript) · [Crescent Lane](#starbell-12) · [White City Negative](#starbell-33) · [Lantern Pup · starbell-59](#starbell-59)
 
 <a name="etch"></a>
 
-## Copperplate Engraving
+## Copperplate Engraving · `etch`
 
 [![Copperplate Engraving](../images/etch.jpg)](https://neta.art/app/3d-skill-book?lang=en&model=etch)
 
-[View in 3D](https://neta.art/app/3d-skill-book?lang=en&model=etch) · 怀旧 / 庄重 / 单色 / 限色 / 日光
+[View in 3D](https://neta.art/app/3d-skill-book?lang=en&model=etch) · Nostalgic / Solemn / Monochrome or limited palette / Daylight
 
-Inspiration：自制 · 3D 风格库
+Inspiration: 自制 · 3D 风格库
 
 <details>
-<summary>Copy prompt (Chinese)</summary>
+<summary>Show English prompt · Copy from the code block</summary>
 
 ```text
-请交付一个可直接运行的 HTML，用 Three.js 实现可自由环视的「铜版画」。固定库版本，程序生成几何与材质，不依赖本地素材。若附参考图，只用它校对构图与光色，不能把图片当作岛屿或背景贴片。
+Deliver a single runnable HTML file implementing “Copperplate Engraving” as a freely orbitable Three.js scene. Pin library versions, generate geometry and materials procedurally and require no local assets. Use any reference image only to check composition, color and lighting, never as a flat island or backdrop.
 
-【首帧目标】
-从海上斜看钟楼小岛。前景小船和码头引向石阶，中景钟楼是视觉中心，远山衬出塔尖。线稿与版画，突出石墙排线、湖面断刻。轮廓粗、内线细，线条沿石墙和屋檐的转折排列。用线距而非平滑渐变表现明暗，远景减少笔画，纹理锁定在物体表面。
-单色 / 限色，日光，怀旧、庄重。成图明暗对照色：#6D5A47、#988772、#B8A892、#D4C5AE、#F7E9CE。
+【First frame】
+View the clocktower island obliquely from the sea. A foreground boat and pier lead to stone steps. Center attention on the midground clocktower, with distant mountains behind its spire. Style: Linework and prints. Emphasize Hatched stone · Broken reflections. Use heavy contours and fine interior lines that follow the turns of stone walls and eaves. Model tone with line spacing rather than gradients. Reduce distant strokes and lock textures to surfaces.
+Monochrome or limited palette, Daylight, Nostalgic, Solemn. Final value and color references: #6D5A47, #988772, #B8A892, #D4C5AE, #F7E9CE.
 
-【先搭白模，锁定比例】
-Y 轴向上，海面 y=0。沿角度 t 取岛岸半径 r=5.3+0.23sin(3t+0.24)+0.153cos(6t)+0.106sin(11t)，岸线 (x,z)=(r cos t,0.823r sin t)。中央抬高，边缘做岩石断面。主塔轴心 (x,z)=(-0.94,-1.53)，钟面中心约 (-0.94,5.242,-0.179)，朝 +Z。分件建出石基、塔身、檐口、尖顶、钟盘和指针。沿 +Z 留出下行台阶，码头向前延至 z≈7，低房和树丛分列两侧，不挡钟面。
+【Blockout and proportions】
+Use Y up and sea level y=0. At angle t use island radius r=5.3+0.23sin(3t+0.24)+0.153cos(6t)+0.106sin(11t) and shoreline (x,z)=(r cos t,0.823r sin t). Raise the center and expose rocky cuts at the edge. Place the tower axis at (x,z)=(-0.94,-1.53), with the clock center near (-0.94,5.242,-0.179) facing +Z. Build the stone base, shaft, cornice, spire, dial and hands separately. Leave descending steps along +Z. Extend the pier forward to z≈7. Flank it with low houses and shrubs without blocking the clock.
 
-【竖屏相机起点】
-透视相机 near=0.08、far=240。令 q=视口宽/高，垂直视角为 2×atan(tan(17°)×max(1,0.75/q))，转为度数传入。目标 P=(0,4.16,1.62)，方位 a=0.255、仰角 b=0.317（弧度），距离 D=max(18.25,14.93/max(0.75,q))×1.225/0.612。机位 P+D×(sin(a)cos(b),sin(b),cos(a)cos(b))，看向 P。竖屏 setViewOffset(w,h,0,round(0.037h),w,h)。先保证塔尖与前景船完整，再微调距离。
+【Portrait camera】
+Perspective camera: near=0.08, far=240. Let q=viewport width/height. Set vertical FOV to 2×atan(tan(17°)×max(1,0.75/q)), converted to degrees before passing it to the camera. Target P=(0,4.16,1.62), azimuth a=0.255, elevation b=0.317 (radians), distance D=max(18.25,14.93/max(0.75,q))×1.225/0.612. Position the camera at P+D×(sin(a)cos(b),sin(b),cos(a)cos(b)), looking at P. In portrait use setViewOffset(w,h,0,round(0.037h),w,h). Keep the entire spire and foreground boat in frame before fine-tuning the distance.
 
-【着色与运动建议】
-用相邻像素的深度差找大轮廓、法线差找折线；排线按物体坐标采样，在阴影中加密，远处逐级淡出。用镜像相机把岸上景物画入半分辨率纹理，反射时排除水面自身。两层错速波纹横向扰动反射，船体随波轻微起伏。固定随机种子，动画使用秒计时。单指拖动环视、双指或滚轮缩放；调整窗口时重算投影。重复构件用实例化，限制像素比，画面无文字按钮。
+【Shading and motion】
+Detect silhouettes from neighboring depth differences and creases from normal differences. Sample hatching in object space, tightening in shadow and fading with distance. Use a mirrored camera to render shore objects to a half-resolution texture, excluding the water itself. Distort reflections laterally with two ripple layers at different speeds. Let the boat bob gently. Fix the random seed and time animation in seconds. Support one-finger orbit and pinch or wheel zoom. Recompute projection on resize. Instance repeated geometry, limit pixel ratio and keep text and buttons out of frame.
 
-【对照验收】
-山与海都留着纸的底色。近岸密集的排线压出石块的重量，远处几根断线就能勾出山腰。
-在 390×844 首帧核对上述特征，再旋转 90° 检查背面、遮挡和倒影。若不符，先改机位与轮廓，再调光色，最后加细节。输出完整代码，不省略着色器或交互逻辑。
+【Visual checks】
+Mountain and sea both reveal bare paper. Dense hatching gives nearshore rocks weight; a few broken lines describe distant slopes.
+Check these features in the first frame at 390×844. Orbit 90° to inspect the back, occlusion and reflections. Correct camera and silhouettes first, then light and color, and details last. Output complete code including shaders and interaction logic.
 ```
 
 </details>
 
 <a name="pottery"></a>
 
-## Black-Figure Pottery
+## Black-Figure Pottery · `pottery`
 
 [![Black-Figure Pottery](../images/pottery.jpg)](https://neta.art/app/3d-skill-book?lang=en&model=pottery)
 
-[View in 3D](https://neta.art/app/3d-skill-book?lang=en&model=pottery) · 庄重 / 怀旧 / 单色 / 限色 / 黄昏暖光
+[View in 3D](https://neta.art/app/3d-skill-book?lang=en&model=pottery) · Solemn / Nostalgic / Monochrome or limited palette / Warm sunset light
 
-Inspiration：《Apotheon》
+Inspiration: 《Apotheon》
 
 <details>
-<summary>Copy prompt (Chinese)</summary>
+<summary>Show English prompt · Copy from the code block</summary>
 
 ```text
-请交付一个可直接运行的 HTML，用 Three.js 实现可自由环视的「黑绘陶器」。固定库版本，程序生成几何与材质，不依赖本地素材。若附参考图，只用它校对构图与光色，不能把图片当作岛屿或背景贴片。
+Deliver a single runnable HTML file implementing “Black-Figure Pottery” as a freely orbitable Three.js scene. Pin library versions, generate geometry and materials procedurally and require no local assets. Use any reference image only to check composition, color and lighting, never as a flat island or backdrop.
 
-【首帧目标】
-从海上斜看钟楼小岛。前景小船和码头引向石阶，中景钟楼是视觉中心，远山衬出塔尖。线稿与版画，突出赤陶、黑釉、碧海。轮廓粗、内线细，线条沿石墙和屋檐的转折排列。用线距而非平滑渐变表现明暗，远景减少笔画，纹理锁定在物体表面。
-单色 / 限色，黄昏暖光，庄重、怀旧。材质与环境起始色：阴影 #201717，亮部 #DC763D，强调色 #F8BC68，海水 #21525A，天空 #D68C5F。成图明暗对照色：#2A1B19、#285658、#914F2E、#6A7864、#EFA567。
+【First frame】
+View the clocktower island obliquely from the sea. A foreground boat and pier lead to stone steps. Center attention on the midground clocktower, with distant mountains behind its spire. Style: Linework and prints. Emphasize Terracotta · Black glaze · Blue sea. Use heavy contours and fine interior lines that follow the turns of stone walls and eaves. Model tone with line spacing rather than gradients. Reduce distant strokes and lock textures to surfaces.
+Monochrome or limited palette, Warm sunset light, Solemn, Nostalgic. Starting colors for materials and environment: shadow #201717, highlights #DC763D, accent #F8BC68, sea #21525A, sky #D68C5F. Final value and color references: #2A1B19, #285658, #914F2E, #6A7864, #EFA567.
 
-【先搭白模，锁定比例】
-Y 轴向上，海面 y=0。沿角度 t 取岛岸半径 r=5.3+0.23sin(3t+0.24)+0.153cos(6t)+0.106sin(11t)，岸线 (x,z)=(r cos t,0.823r sin t)。中央抬高，边缘做岩石断面。主塔轴心 (x,z)=(-0.94,-1.53)，钟面中心约 (-0.94,5.242,-0.179)，朝 +Z。分件建出石基、塔身、檐口、尖顶、钟盘和指针。沿 +Z 留出下行台阶，码头向前延至 z≈7，低房和树丛分列两侧，不挡钟面。
+【Blockout and proportions】
+Use Y up and sea level y=0. At angle t use island radius r=5.3+0.23sin(3t+0.24)+0.153cos(6t)+0.106sin(11t) and shoreline (x,z)=(r cos t,0.823r sin t). Raise the center and expose rocky cuts at the edge. Place the tower axis at (x,z)=(-0.94,-1.53), with the clock center near (-0.94,5.242,-0.179) facing +Z. Build the stone base, shaft, cornice, spire, dial and hands separately. Leave descending steps along +Z. Extend the pier forward to z≈7. Flank it with low houses and shrubs without blocking the clock.
 
-【竖屏相机起点】
-透视相机 near=0.08、far=240。令 q=视口宽/高，垂直视角为 2×atan(tan(17°)×max(1,0.75/q))，转为度数传入。目标 P=(0,4.16,1.62)，方位 a=0.255、仰角 b=0.317（弧度），距离 D=max(18.25,14.93/max(0.75,q))×1.225/0.612。机位 P+D×(sin(a)cos(b),sin(b),cos(a)cos(b))，看向 P。竖屏 setViewOffset(w,h,0,round(0.037h),w,h)。先保证塔尖与前景船完整，再微调距离。
+【Portrait camera】
+Perspective camera: near=0.08, far=240. Let q=viewport width/height. Set vertical FOV to 2×atan(tan(17°)×max(1,0.75/q)), converted to degrees before passing it to the camera. Target P=(0,4.16,1.62), azimuth a=0.255, elevation b=0.317 (radians), distance D=max(18.25,14.93/max(0.75,q))×1.225/0.612. Position the camera at P+D×(sin(a)cos(b),sin(b),cos(a)cos(b)), looking at P. In portrait use setViewOffset(w,h,0,round(0.037h),w,h). Keep the entire spire and foreground boat in frame before fine-tuning the distance.
 
-【着色与运动建议】
-用相邻像素的深度差找大轮廓、法线差找折线；排线按物体坐标采样，在阴影中加密，远处逐级淡出。用镜像相机把岸上景物画入半分辨率纹理，反射时排除水面自身。两层错速波纹横向扰动反射，船体随波轻微起伏。固定随机种子，动画使用秒计时。单指拖动环视、双指或滚轮缩放；调整窗口时重算投影。重复构件用实例化，限制像素比，画面无文字按钮。
+【Shading and motion】
+Detect silhouettes from neighboring depth differences and creases from normal differences. Sample hatching in object space, tightening in shadow and fading with distance. Use a mirrored camera to render shore objects to a half-resolution texture, excluding the water itself. Distort reflections laterally with two ripple layers at different speeds. Let the boat bob gently. Fix the random seed and time animation in seconds. Support one-finger orbit and pinch or wheel zoom. Recompute projection on resize. Instance repeated geometry, limit pixel ratio and keep text and buttons out of frame.
 
-【对照验收】
-赤陶色把屋瓦与石墙连成整块，黑釉沿着转角压出暗边。远处的日光把陶土的暖色又映回海面。
-在 390×844 首帧核对上述特征，再旋转 90° 检查背面、遮挡和倒影。若不符，先改机位与轮廓，再调光色，最后加细节。输出完整代码，不省略着色器或交互逻辑。
+【Visual checks】
+Terracotta joins roof tiles and walls into one mass. Black glaze darkens the corners. Distant sunlight reflects the warmth of clay onto the sea.
+Check these features in the first frame at 390×844. Orbit 90° to inspect the back, occlusion and reflections. Correct camera and silhouettes first, then light and color, and details last. Output complete code including shaders and interaction logic.
 ```
 
 </details>
 
 <a name="travel"></a>
 
-## Lake District Travel Print
+## Lake District Travel Print · `travel`
 
 [![Lake District Travel Print](../images/travel.jpg)](https://neta.art/app/3d-skill-book?lang=en&model=travel)
 
-[View in 3D](https://neta.art/app/3d-skill-book?lang=en&model=travel) · 宁静 / 怀旧 / 自然色 / 日光
+[View in 3D](https://neta.art/app/3d-skill-book?lang=en&model=travel) · Calm / Nostalgic / Natural colors / Daylight
 
-Inspiration：插画转 3D · 九种画法
+Inspiration: 插画转 3D · 九种画法
 
 <details>
-<summary>Copy prompt (Chinese)</summary>
+<summary>Show English prompt · Copy from the code block</summary>
 
 ```text
-请交付一个可直接运行的 HTML，用 Three.js 实现可自由环视的「湖区旅行版画」。固定库版本，程序生成几何与材质，不依赖本地素材。若附参考图，只用它校对构图与光色，不能把图片当作岛屿或背景贴片。
+Deliver a single runnable HTML file implementing “Lake District Travel Print” as a freely orbitable Three.js scene. Pin library versions, generate geometry and materials procedurally and require no local assets. Use any reference image only to check composition, color and lighting, never as a flat island or backdrop.
 
-【首帧目标】
-从海上斜看钟楼小岛。前景小船和码头引向石阶，中景钟楼是视觉中心，远山衬出塔尖。线稿与版画，突出朱砂套色、装饰云带。轮廓粗、内线细，线条沿石墙和屋檐的转折排列。用线距而非平滑渐变表现明暗，远景减少笔画，纹理锁定在物体表面。
-自然色，日光，宁静、怀旧。成图明暗对照色：#336F53、#B14E31、#6AB0C5、#ADC6B8、#F7DBA6。
+【First frame】
+View the clocktower island obliquely from the sea. A foreground boat and pier lead to stone steps. Center attention on the midground clocktower, with distant mountains behind its spire. Style: Linework and prints. Emphasize Vermilion print · Ribbon clouds. Use heavy contours and fine interior lines that follow the turns of stone walls and eaves. Model tone with line spacing rather than gradients. Reduce distant strokes and lock textures to surfaces.
+Natural colors, Daylight, Calm, Nostalgic. Final value and color references: #336F53, #B14E31, #6AB0C5, #ADC6B8, #F7DBA6.
 
-【先搭白模，锁定比例】
-Y 轴向上，海面 y=0。沿角度 t 取岛岸半径 r=5.3+0.23sin(3t+0.24)+0.153cos(6t)+0.106sin(11t)，岸线 (x,z)=(r cos t,0.823r sin t)。中央抬高，边缘做岩石断面。主塔轴心 (x,z)=(-0.94,-1.53)，钟面中心约 (-0.94,5.242,-0.179)，朝 +Z。分件建出石基、塔身、檐口、尖顶、钟盘和指针。沿 +Z 留出下行台阶，码头向前延至 z≈7，低房和树丛分列两侧，不挡钟面。
+【Blockout and proportions】
+Use Y up and sea level y=0. At angle t use island radius r=5.3+0.23sin(3t+0.24)+0.153cos(6t)+0.106sin(11t) and shoreline (x,z)=(r cos t,0.823r sin t). Raise the center and expose rocky cuts at the edge. Place the tower axis at (x,z)=(-0.94,-1.53), with the clock center near (-0.94,5.242,-0.179) facing +Z. Build the stone base, shaft, cornice, spire, dial and hands separately. Leave descending steps along +Z. Extend the pier forward to z≈7. Flank it with low houses and shrubs without blocking the clock.
 
-【竖屏相机起点】
-透视相机 near=0.08、far=240。令 q=视口宽/高，垂直视角为 2×atan(tan(17°)×max(1,0.75/q))，转为度数传入。目标 P=(0,4.16,1.62)，方位 a=0.255、仰角 b=0.317（弧度），距离 D=max(18.25,14.93/max(0.75,q))×1.225/0.612。机位 P+D×(sin(a)cos(b),sin(b),cos(a)cos(b))，看向 P。竖屏 setViewOffset(w,h,0,round(0.037h),w,h)。先保证塔尖与前景船完整，再微调距离。
+【Portrait camera】
+Perspective camera: near=0.08, far=240. Let q=viewport width/height. Set vertical FOV to 2×atan(tan(17°)×max(1,0.75/q)), converted to degrees before passing it to the camera. Target P=(0,4.16,1.62), azimuth a=0.255, elevation b=0.317 (radians), distance D=max(18.25,14.93/max(0.75,q))×1.225/0.612. Position the camera at P+D×(sin(a)cos(b),sin(b),cos(a)cos(b)), looking at P. In portrait use setViewOffset(w,h,0,round(0.037h),w,h). Keep the entire spire and foreground boat in frame before fine-tuning the distance.
 
-【着色与运动建议】
-用相邻像素的深度差找大轮廓、法线差找折线；排线按物体坐标采样，在阴影中加密，远处逐级淡出。用镜像相机把岸上景物画入半分辨率纹理，反射时排除水面自身。两层错速波纹横向扰动反射，船体随波轻微起伏。固定随机种子，动画使用秒计时。单指拖动环视、双指或滚轮缩放；调整窗口时重算投影。重复构件用实例化，限制像素比，画面无文字按钮。
+【Shading and motion】
+Detect silhouettes from neighboring depth differences and creases from normal differences. Sample hatching in object space, tightening in shadow and fading with distance. Use a mirrored camera to render shore objects to a half-resolution texture, excluding the water itself. Distort reflections laterally with two ripple layers at different speeds. Let the boat bob gently. Fix the random seed and time animation in seconds. Support one-finger orbit and pinch or wheel zoom. Recompute projection on resize. Instance repeated geometry, limit pixel ratio and keep text and buttons out of frame.
 
-【对照验收】
-红日、尖顶和白帆被简化成清楚的几何形。海水留出大片平整的蓝，像旅行海报里专门留给标题的位置。
-在 390×844 首帧核对上述特征，再旋转 90° 检查背面、遮挡和倒影。若不符，先改机位与轮廓，再调光色，最后加细节。输出完整代码，不省略着色器或交互逻辑。
+【Visual checks】
+Red sun, spire and white sail become clean geometric shapes. Broad flat blue water leaves room as if for a travel poster title.
+Check these features in the first frame at 390×844. Orbit 90° to inspect the back, occlusion and reflections. Correct camera and silhouettes first, then light and color, and details last. Output complete code including shaders and interaction logic.
 ```
 
 </details>
 
 <a name="lab-blueink"></a>
 
-## Blue Ink Comics
+## Blue Ink Comics · `lab-blueink`
 
 [![Blue Ink Comics](../images/lab-blueink.jpg)](https://neta.art/app/3d-skill-book?lang=en&model=lab-blueink)
 
-[View in 3D](https://neta.art/app/3d-skill-book?lang=en&model=lab-blueink) · 宁静 / 俏皮 / 单色 / 限色 / 日光
+[View in 3D](https://neta.art/app/3d-skill-book?lang=en&model=lab-blueink) · Calm / Playful / Monochrome or limited palette / Daylight
 
-Inspiration：Sira《峡谷城》 · Sira
+Inspiration: Sira《峡谷城》 · Sira
 
 <details>
-<summary>Copy prompt (Chinese)</summary>
+<summary>Show English prompt · Copy from the code block</summary>
 
 ```text
-请交付一个可直接运行的 HTML，用 Three.js 实现可自由环视的「蓝白线描漫画」。固定库版本，程序生成几何与材质，不依赖本地素材。若附参考图，只用它校对构图与光色，不能把图片当作岛屿或背景贴片。
+Deliver a single runnable HTML file implementing “Blue Ink Comics” as a freely orbitable Three.js scene. Pin library versions, generate geometry and materials procedurally and require no local assets. Use any reference image only to check composition, color and lighting, never as a flat island or backdrop.
 
-【首帧目标】
-从海上斜看钟楼小岛。前景小船和码头引向石阶，中景钟楼是视觉中心，远山衬出塔尖。线稿与版画，突出钴蓝墨线、朱砂钟面。轮廓粗、内线细，线条沿石墙和屋檐的转折排列。用线距而非平滑渐变表现明暗，远景减少笔画，纹理锁定在物体表面。
-单色 / 限色，日光，宁静、俏皮。材质与环境起始色：阴影 #123F87，亮部 #FFFEF5，强调色 #E03930，海水 #80BCEC，天空 #E8FAFF。成图明暗对照色：#AE1512、#758AAB、#96A6BC、#BAC6D5、#E8EAE6。
+【First frame】
+View the clocktower island obliquely from the sea. A foreground boat and pier lead to stone steps. Center attention on the midground clocktower, with distant mountains behind its spire. Style: Linework and prints. Emphasize Cobalt ink · Red clock face. Use heavy contours and fine interior lines that follow the turns of stone walls and eaves. Model tone with line spacing rather than gradients. Reduce distant strokes and lock textures to surfaces.
+Monochrome or limited palette, Daylight, Calm, Playful. Starting colors for materials and environment: shadow #123F87, highlights #FFFEF5, accent #E03930, sea #80BCEC, sky #E8FAFF. Final value and color references: #AE1512, #758AAB, #96A6BC, #BAC6D5, #E8EAE6.
 
-【先搭白模，锁定比例】
-Y 轴向上，海面 y=0。沿角度 t 取岛岸半径 r=5.3+0.23sin(3t+0.24)+0.153cos(6t)+0.106sin(11t)，岸线 (x,z)=(r cos t,0.823r sin t)。中央抬高，边缘做岩石断面。主塔轴心 (x,z)=(-0.94,-1.53)，钟面中心约 (-0.94,5.242,-0.179)，朝 +Z。分件建出石基、塔身、檐口、尖顶、钟盘和指针。沿 +Z 留出下行台阶，码头向前延至 z≈7，低房和树丛分列两侧，不挡钟面。
+【Blockout and proportions】
+Use Y up and sea level y=0. At angle t use island radius r=5.3+0.23sin(3t+0.24)+0.153cos(6t)+0.106sin(11t) and shoreline (x,z)=(r cos t,0.823r sin t). Raise the center and expose rocky cuts at the edge. Place the tower axis at (x,z)=(-0.94,-1.53), with the clock center near (-0.94,5.242,-0.179) facing +Z. Build the stone base, shaft, cornice, spire, dial and hands separately. Leave descending steps along +Z. Extend the pier forward to z≈7. Flank it with low houses and shrubs without blocking the clock.
 
-【竖屏相机起点】
-透视相机 near=0.08、far=240。令 q=视口宽/高，垂直视角为 2×atan(tan(17°)×max(1,0.75/q))，转为度数传入。目标 P=(0,4.16,1.62)，方位 a=0.255、仰角 b=0.428（弧度），距离 D=max(18.25,14.93/max(0.75,q))×1.225/0.612。机位 P+D×(sin(a)cos(b),sin(b),cos(a)cos(b))，看向 P。竖屏 setViewOffset(w,h,0,round(0.037h),w,h)。先保证塔尖与前景船完整，再微调距离。
+【Portrait camera】
+Perspective camera: near=0.08, far=240. Let q=viewport width/height. Set vertical FOV to 2×atan(tan(17°)×max(1,0.75/q)), converted to degrees before passing it to the camera. Target P=(0,4.16,1.62), azimuth a=0.255, elevation b=0.428 (radians), distance D=max(18.25,14.93/max(0.75,q))×1.225/0.612. Position the camera at P+D×(sin(a)cos(b),sin(b),cos(a)cos(b)), looking at P. In portrait use setViewOffset(w,h,0,round(0.037h),w,h). Keep the entire spire and foreground boat in frame before fine-tuning the distance.
 
-【着色与运动建议】
-用相邻像素的深度差找大轮廓、法线差找折线；排线按物体坐标采样，在阴影中加密，远处逐级淡出。用镜像相机把岸上景物画入半分辨率纹理，反射时排除水面自身。两层错速波纹横向扰动反射，船体随波轻微起伏。固定随机种子，动画使用秒计时。单指拖动环视、双指或滚轮缩放；调整窗口时重算投影。重复构件用实例化，限制像素比，画面无文字按钮。
+【Shading and motion】
+Detect silhouettes from neighboring depth differences and creases from normal differences. Sample hatching in object space, tightening in shadow and fading with distance. Use a mirrored camera to render shore objects to a half-resolution texture, excluding the water itself. Distort reflections laterally with two ripple layers at different speeds. Let the boat bob gently. Fix the random seed and time animation in seconds. Support one-finger orbit and pinch or wheel zoom. Recompute projection on resize. Instance repeated geometry, limit pixel ratio and keep text and buttons out of frame.
 
-【对照验收】
-细蓝线把白墙切成许多小面，水面上的留白比线条更多。钟面的一点朱砂，是整张画最先被看见的地方。
-在 390×844 首帧核对上述特征，再旋转 90° 检查背面、遮挡和倒影。若不符，先改机位与轮廓，再调光色，最后加细节。输出完整代码，不省略着色器或交互逻辑。
+【Visual checks】
+Fine blue lines divide white walls into small planes. Water has more blank paper than strokes. A spot of cinnabar on the clock catches the eye first.
+Check these features in the first frame at 390×844. Orbit 90° to inspect the back, occlusion and reflections. Correct camera and silhouettes first, then light and color, and details last. Output complete code including shaders and interaction logic.
 ```
 
 </details>
 
 <a name="gothic"></a>
 
-## Gothic Line Art
+## Gothic Line Art · `gothic`
 
 [![Gothic Line Art](../images/gothic.jpg)](https://neta.art/app/3d-skill-book?lang=en&model=gothic)
 
-[View in 3D](https://neta.art/app/3d-skill-book?lang=en&model=gothic) · 神秘 / 压抑 / 暗调 / 夜景
+[View in 3D](https://neta.art/app/3d-skill-book?lang=en&model=gothic) · Mysterious / Moody / Low key / Night
 
-Inspiration：《空洞骑士》《空洞骑士：丝之歌》
+Inspiration: 《空洞骑士》《空洞骑士：丝之歌》
 
 <details>
-<summary>Copy prompt (Chinese)</summary>
+<summary>Show English prompt · Copy from the code block</summary>
 
 ```text
-请交付一个可直接运行的 HTML，用 Three.js 实现可自由环视的「哥特装饰线稿」。固定库版本，程序生成几何与材质，不依赖本地素材。若附参考图，只用它校对构图与光色，不能把图片当作岛屿或背景贴片。
+Deliver a single runnable HTML file implementing “Gothic Line Art” as a freely orbitable Three.js scene. Pin library versions, generate geometry and materials procedurally and require no local assets. Use any reference image only to check composition, color and lighting, never as a flat island or backdrop.
 
-【首帧目标】
-从海上斜看钟楼小岛。前景小船和码头引向石阶，中景钟楼是视觉中心，远山衬出塔尖。线稿与版画，突出雨夜冷雾、银线尖塔。轮廓粗、内线细，线条沿石墙和屋檐的转折排列。用线距而非平滑渐变表现明暗，远景减少笔画，纹理锁定在物体表面。
-暗调，夜景，神秘、压抑。成图明暗对照色：#0D1631、#192C52、#355187、#4C6EAA、#CED5E6。
+【First frame】
+View the clocktower island obliquely from the sea. A foreground boat and pier lead to stone steps. Center attention on the midground clocktower, with distant mountains behind its spire. Style: Linework and prints. Emphasize Cold rain mist · Silver spire. Use heavy contours and fine interior lines that follow the turns of stone walls and eaves. Model tone with line spacing rather than gradients. Reduce distant strokes and lock textures to surfaces.
+Low key, Night, Mysterious, Moody. Final value and color references: #0D1631, #192C52, #355187, #4C6EAA, #CED5E6.
 
-【先搭白模，锁定比例】
-Y 轴向上，海面 y=0。沿角度 t 取岛岸半径 r=5.3+0.23sin(3t+0.24)+0.153cos(6t)+0.106sin(11t)，岸线 (x,z)=(r cos t,0.823r sin t)。中央抬高，边缘做岩石断面。主塔轴心 (x,z)=(-0.94,-1.53)，钟面中心约 (-0.94,5.242,-0.179)，朝 +Z。分件建出石基、塔身、檐口、尖顶、钟盘和指针。沿 +Z 留出下行台阶，码头向前延至 z≈7，低房和树丛分列两侧，不挡钟面。
+【Blockout and proportions】
+Use Y up and sea level y=0. At angle t use island radius r=5.3+0.23sin(3t+0.24)+0.153cos(6t)+0.106sin(11t) and shoreline (x,z)=(r cos t,0.823r sin t). Raise the center and expose rocky cuts at the edge. Place the tower axis at (x,z)=(-0.94,-1.53), with the clock center near (-0.94,5.242,-0.179) facing +Z. Build the stone base, shaft, cornice, spire, dial and hands separately. Leave descending steps along +Z. Extend the pier forward to z≈7. Flank it with low houses and shrubs without blocking the clock.
 
-【竖屏相机起点】
-透视相机 near=0.08、far=240。令 q=视口宽/高，垂直视角为 2×atan(tan(17°)×max(1,0.75/q))，转为度数传入。目标 P=(0,4.16,1.62)，方位 a=0.255、仰角 b=0.317（弧度），距离 D=max(18.25,14.93/max(0.75,q))×1.225/0.612。机位 P+D×(sin(a)cos(b),sin(b),cos(a)cos(b))，看向 P。竖屏 setViewOffset(w,h,0,round(0.037h),w,h)。先保证塔尖与前景船完整，再微调距离。
+【Portrait camera】
+Perspective camera: near=0.08, far=240. Let q=viewport width/height. Set vertical FOV to 2×atan(tan(17°)×max(1,0.75/q)), converted to degrees before passing it to the camera. Target P=(0,4.16,1.62), azimuth a=0.255, elevation b=0.317 (radians), distance D=max(18.25,14.93/max(0.75,q))×1.225/0.612. Position the camera at P+D×(sin(a)cos(b),sin(b),cos(a)cos(b)), looking at P. In portrait use setViewOffset(w,h,0,round(0.037h),w,h). Keep the entire spire and foreground boat in frame before fine-tuning the distance.
 
-【着色与运动建议】
-用相邻像素的深度差找大轮廓、法线差找折线；排线按物体坐标采样，在阴影中加密，远处逐级淡出。用镜像相机把岸上景物画入半分辨率纹理，反射时排除水面自身。两层错速波纹横向扰动反射，船体随波轻微起伏。固定随机种子，动画使用秒计时。单指拖动环视、双指或滚轮缩放；调整窗口时重算投影。重复构件用实例化，限制像素比，画面无文字按钮。
+【Shading and motion】
+Detect silhouettes from neighboring depth differences and creases from normal differences. Sample hatching in object space, tightening in shadow and fading with distance. Use a mirrored camera to render shore objects to a half-resolution texture, excluding the water itself. Distort reflections laterally with two ripple layers at different speeds. Let the boat bob gently. Fix the random seed and time animation in seconds. Support one-finger orbit and pinch or wheel zoom. Recompute projection on resize. Instance repeated geometry, limit pixel ratio and keep text and buttons out of frame.
 
-【对照验收】
-银线只划过尖塔的边缘，细长的竖线一直向上收紧。下方弯曲的波纹和它形成了方向上的对照。
-在 390×844 首帧核对上述特征，再旋转 90° 检查背面、遮挡和倒影。若不符，先改机位与轮廓，再调光色，最后加细节。输出完整代码，不省略着色器或交互逻辑。
+【Visual checks】
+Silver lines skim the spire edges. Slender verticals tighten toward the top, contrasting with curved ripples below.
+Check these features in the first frame at 390×844. Orbit 90° to inspect the back, occlusion and reflections. Correct camera and silhouettes first, then light and color, and details last. Output complete code including shaders and interaction logic.
 ```
 
 </details>
 
 <a name="field"></a>
 
-## Golden Fields
+## Golden Fields · `field`
 
 [![Golden Fields](../images/field.jpg)](https://neta.art/app/3d-skill-book?lang=en&model=field)
 
-[View in 3D](https://neta.art/app/3d-skill-book?lang=en&model=field) · 温暖 / 宁静 / 自然色 / 日光
+[View in 3D](https://neta.art/app/3d-skill-book?lang=en&model=field) · Warm / Calm / Natural colors / Daylight
 
-Inspiration：插画转 3D · 九种画法
+Inspiration: 插画转 3D · 九种画法
 
 <details>
-<summary>Copy prompt (Chinese)</summary>
+<summary>Show English prompt · Copy from the code block</summary>
 
 ```text
-请交付一个可直接运行的 HTML，用 Three.js 实现可自由环视的「金色田野线描」。固定库版本，程序生成几何与材质，不依赖本地素材。若附参考图，只用它校对构图与光色，不能把图片当作岛屿或背景贴片。
+Deliver a single runnable HTML file implementing “Golden Fields” as a freely orbitable Three.js scene. Pin library versions, generate geometry and materials procedurally and require no local assets. Use any reference image only to check composition, color and lighting, never as a flat island or backdrop.
 
-【首帧目标】
-从海上斜看钟楼小岛。前景小船和码头引向石阶，中景钟楼是视觉中心，远山衬出塔尖。线稿与版画，突出赭色笔触、青绿山影。轮廓粗、内线细，线条沿石墙和屋檐的转折排列。用线距而非平滑渐变表现明暗，远景减少笔画，纹理锁定在物体表面。
-自然色，日光，温暖、宁静。成图明暗对照色：#8B6B4F、#9ACCC3、#EFC452、#CECC8D、#F0F1D9。
+【First frame】
+View the clocktower island obliquely from the sea. A foreground boat and pier lead to stone steps. Center attention on the midground clocktower, with distant mountains behind its spire. Style: Linework and prints. Emphasize Ochre strokes · Blue-green hills. Use heavy contours and fine interior lines that follow the turns of stone walls and eaves. Model tone with line spacing rather than gradients. Reduce distant strokes and lock textures to surfaces.
+Natural colors, Daylight, Warm, Calm. Final value and color references: #8B6B4F, #9ACCC3, #EFC452, #CECC8D, #F0F1D9.
 
-【先搭白模，锁定比例】
-Y 轴向上，海面 y=0。沿角度 t 取岛岸半径 r=5.3+0.23sin(3t+0.24)+0.153cos(6t)+0.106sin(11t)，岸线 (x,z)=(r cos t,0.823r sin t)。中央抬高，边缘做岩石断面。主塔轴心 (x,z)=(-0.94,-1.53)，钟面中心约 (-0.94,5.242,-0.179)，朝 +Z。分件建出石基、塔身、檐口、尖顶、钟盘和指针。沿 +Z 留出下行台阶，码头向前延至 z≈7，低房和树丛分列两侧，不挡钟面。
+【Blockout and proportions】
+Use Y up and sea level y=0. At angle t use island radius r=5.3+0.23sin(3t+0.24)+0.153cos(6t)+0.106sin(11t) and shoreline (x,z)=(r cos t,0.823r sin t). Raise the center and expose rocky cuts at the edge. Place the tower axis at (x,z)=(-0.94,-1.53), with the clock center near (-0.94,5.242,-0.179) facing +Z. Build the stone base, shaft, cornice, spire, dial and hands separately. Leave descending steps along +Z. Extend the pier forward to z≈7. Flank it with low houses and shrubs without blocking the clock.
 
-【竖屏相机起点】
-透视相机 near=0.08、far=240。令 q=视口宽/高，垂直视角为 2×atan(tan(17°)×max(1,0.75/q))，转为度数传入。目标 P=(0,4.16,1.62)，方位 a=0.255、仰角 b=0.317（弧度），距离 D=max(18.25,14.93/max(0.75,q))×1.225/0.612。机位 P+D×(sin(a)cos(b),sin(b),cos(a)cos(b))，看向 P。竖屏 setViewOffset(w,h,0,round(0.037h),w,h)。先保证塔尖与前景船完整，再微调距离。
+【Portrait camera】
+Perspective camera: near=0.08, far=240. Let q=viewport width/height. Set vertical FOV to 2×atan(tan(17°)×max(1,0.75/q)), converted to degrees before passing it to the camera. Target P=(0,4.16,1.62), azimuth a=0.255, elevation b=0.317 (radians), distance D=max(18.25,14.93/max(0.75,q))×1.225/0.612. Position the camera at P+D×(sin(a)cos(b),sin(b),cos(a)cos(b)), looking at P. In portrait use setViewOffset(w,h,0,round(0.037h),w,h). Keep the entire spire and foreground boat in frame before fine-tuning the distance.
 
-【着色与运动建议】
-用相邻像素的深度差找大轮廓、法线差找折线；排线按物体坐标采样，在阴影中加密，远处逐级淡出。用镜像相机把岸上景物画入半分辨率纹理，反射时排除水面自身。两层错速波纹横向扰动反射，船体随波轻微起伏。固定随机种子，动画使用秒计时。单指拖动环视、双指或滚轮缩放；调整窗口时重算投影。重复构件用实例化，限制像素比，画面无文字按钮。
+【Shading and motion】
+Detect silhouettes from neighboring depth differences and creases from normal differences. Sample hatching in object space, tightening in shadow and fading with distance. Use a mirrored camera to render shore objects to a half-resolution texture, excluding the water itself. Distort reflections laterally with two ripple layers at different speeds. Let the boat bob gently. Fix the random seed and time animation in seconds. Support one-finger orbit and pinch or wheel zoom. Recompute projection on resize. Instance repeated geometry, limit pixel ratio and keep text and buttons out of frame.
 
-【对照验收】
-赭色线条织成小岛的轮廓，青绿色山影则淡得像一层底稿。金黄的前景把视线轻轻推向红屋顶。
-在 390×844 首帧核对上述特征，再旋转 90° 检查背面、遮挡和倒影。若不符，先改机位与轮廓，再调光色，最后加细节。输出完整代码，不省略着色器或交互逻辑。
+【Visual checks】
+Ochre lines weave the island outline. Blue-green mountain shadows are as faint as an underdrawing. A golden foreground leads gently to the red roof.
+Check these features in the first frame at 390×844. Orbit 90° to inspect the back, occlusion and reflections. Correct camera and silhouettes first, then light and color, and details last. Output complete code including shaders and interaction logic.
 ```
 
 </details>
 
 <a name="pencil"></a>
 
-## Lantern Pup
+## Lantern Pup · `pencil`
 
 [![Lantern Pup](../images/pencil.jpg)](https://neta.art/app/3d-skill-book?lang=en&model=pencil)
 
-[View in 3D](https://neta.art/app/3d-skill-book?lang=en&model=pencil) · 怀旧 / 宁静 / 低饱和 / 日光
+[View in 3D](https://neta.art/app/3d-skill-book?lang=en&model=pencil) · Nostalgic / Calm / Low saturation / Daylight
 
-Inspiration：jiyuan《星铃屿》 · 彩灯小犬
+Inspiration: jiyuan《星铃屿》 · 彩灯小犬
 
 <details>
-<summary>Copy prompt (Chinese)</summary>
+<summary>Show English prompt · Copy from the code block</summary>
 
 ```text
-用 Three.js 交付可直接打开、可环视的三维场景「彩灯小犬」。采用线稿与版画，以铅笔瓦檐 · 犬形灯饰为辨识点。不把参考图贴成背景，也不把模型压成平面。
+Deliver “Lantern Pup” as a directly runnable, orbitable 3D scene in Three.js. Style: Linework and prints. Key features: Pencil rooftops · Puppy lanterns. Do not use the reference as a background or flatten the model into a plane.
 
-【首帧构图】
-纸白一直延伸到码头。褐色塔檐和粉色树梢由细碎铅笔线组成，转过一角就能看见岸边的小船。主体位于画面中间略偏上，留出底部操作区。竖屏保留完整的塔尖与岸线，横屏向两侧扩展环境，不横向拉伸模型。
+【Composition】
+Bare paper extends to the pier. Fine pencil marks form brown eaves and pink treetops. A turn reveals a small boat by the shore. Place the subject just above center and leave room for controls below. In portrait, keep the entire spire and shoreline in frame. In landscape, extend the environment on both sides without stretching the model.
 
-【造型与材质】
-用深棕细线交代木屋、塔楼、岸边小犬灯饰和船桅，暗部交叉排线；纸面留白，稀疏点染粉灰色树冠。近景、中景和远景独立建模。转动时应看得见构件的厚度、遮挡与视差，避免轮廓漂移。以#342920、#7F6450、#AE957C、#E6C3B2、#FDFBF5为主色，保持低饱和，照明以日光为准。
+【Forms and materials】
+Describe the wooden house, tower, puppy lanterns and mast with fine dark brown lines. Crosshatch shadows, reserve paper white and sparsely tint the gray-pink treetops. Model foreground, middle distance and background separately. Rotation must reveal thickness, occlusion and parallax without drifting outlines. Main palette: #342920, #7F6450, #AE957C, #E6C3B2, #FDFBF5. Color treatment: Low saturation. Lighting: Daylight.
 
-【镜头和交互】
-单指水平拖动环视，垂直拖动调整俯角；滚轮或双指缩放，限制最近距离以免穿模。松手后平稳停住。调整画布时按主体包围盒校正取景，不裁掉主体。
+【Camera and interaction】
+Drag horizontally with one finger to orbit and vertically to adjust elevation. Zoom with a wheel or pinch, setting a minimum distance to prevent clipping through the model. Ease to a stop on release. On resize, reframe using the subject bounding box without cropping it.
 
-【性能】
-共享几何体与材质，重复物件实例化，合并静态网格。设定手机像素上限；离屏或隐藏时暂停，切换时释放不再使用的纹理和渲染目标。
+【Performance】
+Share geometry and materials, instance repeated objects and merge static meshes. Cap mobile pixel counts. Pause when offscreen or hidden. Dispose of unused textures and render targets on scene changes.
 ```
 
 </details>
 
 <a name="manuscript"></a>
 
-## Medieval Manuscript
+## Medieval Manuscript · `manuscript`
 
 [![Medieval Manuscript](../images/manuscript.jpg)](https://neta.art/app/3d-skill-book?lang=en&model=manuscript)
 
-[View in 3D](https://neta.art/app/3d-skill-book?lang=en&model=manuscript) · 庄重 / 神秘 / 自然色 / 日光
+[View in 3D](https://neta.art/app/3d-skill-book?lang=en&model=manuscript) · Solemn / Mysterious / Natural colors / Daylight
 
-Inspiration：《Pentiment》《Inkulinati》
+Inspiration: 《Pentiment》《Inkulinati》
 
 <details>
-<summary>Copy prompt (Chinese)</summary>
+<summary>Show English prompt · Copy from the code block</summary>
 
 ```text
-请交付一个可直接运行的 HTML，用 Three.js 实现可自由环视的「中世纪手抄本」。固定库版本，程序生成几何与材质，不依赖本地素材。若附参考图，只用它校对构图与光色，不能把图片当作岛屿或背景贴片。
+Deliver a single runnable HTML file implementing “Medieval Manuscript” as a freely orbitable Three.js scene. Pin library versions, generate geometry and materials procedurally and require no local assets. Use any reference image only to check composition, color and lighting, never as a flat island or backdrop.
 
-【首帧目标】
-从海上斜看钟楼小岛。前景小船和码头引向石阶，中景钟楼是视觉中心，远山衬出塔尖。线稿与版画，突出金箔、群青朱砂。轮廓粗、内线细，线条沿石墙和屋檐的转折排列。用线距而非平滑渐变表现明暗，远景减少笔画，纹理锁定在物体表面。
-自然色，日光，庄重、神秘。材质与环境起始色：阴影 #392440，亮部 #F9E4AF，强调色 #B62D24，海水 #215788，天空 #DCB260。成图明暗对照色：#1B3176、#50714E、#918F6D、#B2B296、#EBD9B2。
+【First frame】
+View the clocktower island obliquely from the sea. A foreground boat and pier lead to stone steps. Center attention on the midground clocktower, with distant mountains behind its spire. Style: Linework and prints. Emphasize Gold leaf · Ultramarine · Cinnabar. Use heavy contours and fine interior lines that follow the turns of stone walls and eaves. Model tone with line spacing rather than gradients. Reduce distant strokes and lock textures to surfaces.
+Natural colors, Daylight, Solemn, Mysterious. Starting colors for materials and environment: shadow #392440, highlights #F9E4AF, accent #B62D24, sea #215788, sky #DCB260. Final value and color references: #1B3176, #50714E, #918F6D, #B2B296, #EBD9B2.
 
-【先搭白模，锁定比例】
-Y 轴向上，海面 y=0。沿角度 t 取岛岸半径 r=5.3+0.23sin(3t+0.24)+0.153cos(6t)+0.106sin(11t)，岸线 (x,z)=(r cos t,0.823r sin t)。中央抬高，边缘做岩石断面。主塔轴心 (x,z)=(-0.94,-1.53)，钟面中心约 (-0.94,5.242,-0.179)，朝 +Z。分件建出石基、塔身、檐口、尖顶、钟盘和指针。沿 +Z 留出下行台阶，码头向前延至 z≈7，低房和树丛分列两侧，不挡钟面。
+【Blockout and proportions】
+Use Y up and sea level y=0. At angle t use island radius r=5.3+0.23sin(3t+0.24)+0.153cos(6t)+0.106sin(11t) and shoreline (x,z)=(r cos t,0.823r sin t). Raise the center and expose rocky cuts at the edge. Place the tower axis at (x,z)=(-0.94,-1.53), with the clock center near (-0.94,5.242,-0.179) facing +Z. Build the stone base, shaft, cornice, spire, dial and hands separately. Leave descending steps along +Z. Extend the pier forward to z≈7. Flank it with low houses and shrubs without blocking the clock.
 
-【竖屏相机起点】
-透视相机 near=0.08、far=240。令 q=视口宽/高，垂直视角为 2×atan(tan(17°)×max(1,0.75/q))，转为度数传入。目标 P=(0,4.16,1.62)，方位 a=0.255、仰角 b=0.317（弧度），距离 D=max(18.25,14.93/max(0.75,q))×1.225/0.612。机位 P+D×(sin(a)cos(b),sin(b),cos(a)cos(b))，看向 P。竖屏 setViewOffset(w,h,0,round(0.037h),w,h)。先保证塔尖与前景船完整，再微调距离。
+【Portrait camera】
+Perspective camera: near=0.08, far=240. Let q=viewport width/height. Set vertical FOV to 2×atan(tan(17°)×max(1,0.75/q)), converted to degrees before passing it to the camera. Target P=(0,4.16,1.62), azimuth a=0.255, elevation b=0.317 (radians), distance D=max(18.25,14.93/max(0.75,q))×1.225/0.612. Position the camera at P+D×(sin(a)cos(b),sin(b),cos(a)cos(b)), looking at P. In portrait use setViewOffset(w,h,0,round(0.037h),w,h). Keep the entire spire and foreground boat in frame before fine-tuning the distance.
 
-【着色与运动建议】
-用相邻像素的深度差找大轮廓、法线差找折线；排线按物体坐标采样，在阴影中加密，远处逐级淡出。用镜像相机把岸上景物画入半分辨率纹理，反射时排除水面自身。两层错速波纹横向扰动反射，船体随波轻微起伏。固定随机种子，动画使用秒计时。单指拖动环视、双指或滚轮缩放；调整窗口时重算投影。重复构件用实例化，限制像素比，画面无文字按钮。
+【Shading and motion】
+Detect silhouettes from neighboring depth differences and creases from normal differences. Sample hatching in object space, tightening in shadow and fading with distance. Use a mirrored camera to render shore objects to a half-resolution texture, excluding the water itself. Distort reflections laterally with two ripple layers at different speeds. Let the boat bob gently. Fix the random seed and time animation in seconds. Support one-finger orbit and pinch or wheel zoom. Recompute projection on resize. Instance repeated geometry, limit pixel ratio and keep text and buttons out of frame.
 
-【对照验收】
-群青色海面衬着金箔般的屋瓦，朱砂只落在少数转角。小岛像一枚绘在手抄本页边的装饰首字母。
-在 390×844 首帧核对上述特征，再旋转 90° 检查背面、遮挡和倒影。若不符，先改机位与轮廓，再调光色，最后加细节。输出完整代码，不省略着色器或交互逻辑。
+【Visual checks】
+Ultramarine water sets off gold-leaf tiles. Cinnabar touches only a few corners. The island resembles an illuminated initial in a manuscript margin.
+Check these features in the first frame at 390×844. Orbit 90° to inspect the back, occlusion and reflections. Correct camera and silhouettes first, then light and color, and details last. Output complete code including shaders and interaction logic.
+```
+
+</details>
+
+<a name="starbell-12"></a>
+
+## Crescent Lane · `starbell-12`
+
+[![Crescent Lane](../images/starbell-12.webp)](https://neta.art/app/3d-skill-book?lang=en&model=starbell-12)
+
+[View in 3D](https://neta.art/app/3d-skill-book?lang=en&model=starbell-12) · Themed islands / Live 3D / Low key / Night
+
+Inspiration: jiyuan · 星铃屿 12 · 主题小岛
+
+<details>
+<summary>Show English prompt · Copy from the code block</summary>
+
+```text
+Design an orbitable Three.js clocktower scene based on “Crescent Lane” from Starbell Island. This prompt describes the finished scene, not the original generation instructions.
+
+【Composition】
+A crescent lights leaning timber houses and spires. Black-and-white window grids contrast sharply with the snow.
+
+【Color and light】
+Style: Linework and prints. Main lighting: Night. Colors sampled from the reference: #181A21, #3C424D, #525760, #777F88, #D1D6DC. Reserve the clearest shapes for the subject and simplify distant layers.
+
+【Space and interaction】
+Model the foreground, clocktower and background separately so they occlude each other correctly as the camera orbits. Support drag to orbit and pinch or scroll to zoom. Preserve the main silhouette when the viewport changes. Share geometry and materials across static parts. Pause rendering offscreen.
+```
+
+</details>
+
+<a name="starbell-33"></a>
+
+## White City Negative · `starbell-33`
+
+[![White City Negative](../images/starbell-33.webp)](https://neta.art/app/3d-skill-book?lang=en&model=starbell-33)
+
+[View in 3D](https://neta.art/app/3d-skill-book?lang=en&model=starbell-33) · Scene study / Live 3D / Monochrome or limited palette / Daylight
+
+Inspiration: jiyuan · 星铃屿 33 · 场景实验
+
+<details>
+<summary>Show English prompt · Copy from the code block</summary>
+
+```text
+Design an orbitable Three.js clocktower scene based on “White City Negative” from Starbell Island. This prompt describes the finished scene, not the original generation instructions.
+
+【Composition】
+White walls stand out against black negative space. Reduce arches and towers to thin lines and interrupted outlines.
+
+【Color and light】
+Style: Linework and prints. Main lighting: Daylight. Colors sampled from the reference: #020202, #5F5F5F, #ABABAB, #ECECEC, #F4F4F4. Reserve the clearest shapes for the subject and simplify distant layers.
+
+【Space and interaction】
+Model the foreground, clocktower and background separately so they occlude each other correctly as the camera orbits. Support drag to orbit and pinch or scroll to zoom. Preserve the main silhouette when the viewport changes. Share geometry and materials across static parts. Pause rendering offscreen.
+```
+
+</details>
+
+<a name="starbell-59"></a>
+
+## Lantern Pup · `starbell-59`
+
+[![Lantern Pup](../images/starbell-59.webp)](https://neta.art/app/3d-skill-book?lang=en&model=starbell-59)
+
+[View in 3D](https://neta.art/app/3d-skill-book?lang=en&model=starbell-59) · 72 islands / Live 3D / Low saturation / Daylight
+
+Inspiration: jiyuan · 星铃屿 59 · 72 岛精选 · K01
+
+<details>
+<summary>Show English prompt · Copy from the code block</summary>
+
+```text
+Deliver “Lantern Pup” as a directly runnable, orbitable 3D scene in Three.js. Style: Linework and prints. Key features: Pencil rooftops · Puppy lanterns. Do not use the reference as a background or flatten the model into a plane.
+
+【Composition】
+Bare paper extends to the pier. Fine pencil marks form brown eaves and pink treetops. A turn reveals a small boat by the shore. Place the subject just above center and leave room for controls below. In portrait, keep the entire spire and shoreline in frame. In landscape, extend the environment on both sides without stretching the model.
+
+【Forms and materials】
+Describe the wooden house, tower, puppy lanterns and mast with fine dark brown lines. Crosshatch shadows, reserve paper white and sparsely tint the gray-pink treetops. Model foreground, middle distance and background separately. Rotation must reveal thickness, occlusion and parallax without drifting outlines. Main palette: #342920, #7F6450, #AE957C, #E6C3B2, #FDFBF5. Color treatment: Low saturation. Lighting: Daylight.
+
+【Camera and interaction】
+Drag horizontally with one finger to orbit and vertically to adjust elevation. Zoom with a wheel or pinch, setting a minimum distance to prevent clipping through the model. Ease to a stop on release. On resize, reframe using the subject bounding box without cropping it.
+
+【Performance】
+Share geometry and materials, instance repeated objects and merge static meshes. Cap mobile pixel counts. Pause when offscreen or hidden. Dispose of unused textures and render targets on scene changes.
 ```
 
 </details>

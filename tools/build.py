@@ -10,33 +10,45 @@ app='https://neta.art/app/3d-skill-book'
 repo='netaart/3d-skill-book'
 def link(x):return 'docs/'+styles[x['fam']]+suffix+'#'+x['id']
 def save(f,s):(root/f).write_text(s.strip()+'\n',encoding='utf8')
-english=json.loads((root/'tools/titles.json').read_text(encoding='utf8'))
+translations=json.loads((root/'prompts.en.json').read_text(encoding='utf8'))
+assert [x['id'] for x in data]==[x['id'] for x in translations]
+english={x['id']:x for x in translations}
+for x in data:
+ en=english[x['id']]
+ assert x['colors']==en['colors'] and x['authors']==en['authors'] and x['ref']==en['ref']
+ assert en['prompt'] and '```' not in en['prompt'] and not re.search('[一-龥]',en['prompt'])
+ assert re.findall(r'#[A-Fa-f0-9]{6}',x['prompt'])==re.findall(r'#[A-Fa-f0-9]{6}',en['prompt'])
+ assert x['prompt'].count('【')==en['prompt'].count('【')
+unique=len(set(x['prompt'] for x in data))
+assert unique==len(set(x['prompt'] for x in translations))
+def image(k):return f'images/{k}.'+('webp' if (root/f'images/{k}.webp').is_file() else 'jpg')
 for zh in (True,False):
  def t(a,b):return a if zh else b
- def title(x):return x['name'] if zh else english[x['name']]
+ def entry(x):return x if zh else english[x['id']]
+ def title(x):return entry(x)['name']
  suffix=t('.zh-CN.md','.md')
  url=app+'?lang='+t('zh-CN','en')
  for fam,en in styles.items():
   rows=[x for x in data if x['fam']==fam]; s=f'[← {t("首页","Home")}](../README{suffix})\n\n# {t(fam,en)} ({len(rows)})\n\n'
-  s+=' · '.join(f"[{title(x)}](#{x['id']})" for x in rows)+'\n\n'
+  s+=' · '.join(f"[{title(x)}{(' · '+x['id']) if sum(title(y)==title(x) for y in rows)>1 else ''}](#{x['id']})" for x in rows)+'\n\n'
   for x in rows:
-   id=x['id']; assert re.fullmatch('[a-z0-9-]+',id) and (root/f'images/{id}.jpg').exists() and x['prompt'] and '```' not in x['prompt']
+   id=x['id']; assert re.fullmatch('[a-z0-9-]+',id) and (root/image(id)).is_file() and x['prompt'] and '```' not in x['prompt']
    credit=' · '.join([x['ref']]+x['authors'])
    s+=f'''<a name="{id}"></a>
 
-## {title(x)}
+## {title(x)} · `{id}`
 
-[![{title(x)}](../images/{id}.jpg)]({url}&model={id})
+[![{title(x)}](../{image(id)})]({url}&model={id})
 
-[{t('旋转查看','View in 3D')}]({url}&model={id}) · {' / '.join(x['tags'])}
+[{t('旋转查看','View in 3D')}]({url}&model={id}) · {' / '.join(entry(x)['tags'])}
 
-{t('灵感来源','Inspiration')}：{credit}
+{t('灵感来源：','Inspiration: ')}{credit}
 
 <details>
-<summary>{t('展开后点击代码块右上角复制','Copy prompt (Chinese)')}</summary>
+<summary>{t('展开后点击代码块右上角复制','Show English prompt · Copy from the code block')}</summary>
 
 ```text
-{x['prompt']}
+{entry(x)['prompt']}
 ```
 
 </details>
@@ -48,17 +60,19 @@ for zh in (True,False):
 
 # {t('钟楼百景','3D Skill Book')}
 
-[![{t('收藏数','Stars')}](https://img.shields.io/github/stars/{repo}?style=social&label={t('%E6%94%B6%E8%97%8F','Stars')})](https://github.com/{repo}) ![{t('提示词','Prompts')}](https://img.shields.io/badge/{t('%E6%8F%90%E7%A4%BA%E8%AF%8D','prompts')}-{len(data)}-16796c) ![Three.js](https://img.shields.io/badge/Three.js-WebGL2-222222)
+[![{t('收藏数','Stars')}](https://img.shields.io/github/stars/{repo}?style=social&label={t('%E6%94%B6%E8%97%8F','Stars')})](https://github.com/{repo}) ![{t('场景','Scenes')}](https://img.shields.io/badge/{t('%E5%9C%BA%E6%99%AF','scenes')}-{len(data)}-16796c) ![Three.js](https://img.shields.io/badge/Three.js-WebGL2-222222)
 
-{switch} · [{t('在线画廊','Live gallery')}]({url}) · [{t('提示词数据','Prompt data')}](prompts.json) · [{t('参与贡献','Contribute')}](CONTRIBUTING.md)
+{switch} · [{t('在线画廊','Live gallery')}]({url}) · [{t('提示词数据','Prompt data')}]({t('prompts.json','prompts.en.json')}) · [{t('参与贡献','Contribute')}](CONTRIBUTING.md)
 
-{t('同一座钟楼，换一种画法，水面、屋顶和远山会怎样变化？这里收录了 '+str(len(data))+' 条中文 Three.js 场景提示词。每条都写明机位、几何比例、材质和首帧验收标准。','One clocktower island, '+str(len(data))+' ways to render it in Three.js. Each Chinese prompt describes the camera, geometry, materials and what to check in the first frame.')}
+{t(f'从重墨漫画到手工纸艺，探索 {len(data)} 个可旋转的 Three.js 场景。共有 {unique} 份不同的提示词，每份都有中文原文和英文译文。{len(data)-unique} 个星铃屿条目与对应的钟楼场景共用提示词。',f'Explore {len(data)} orbitable Three.js scenes, from bold ink to paper craft. All {unique} distinct prompts are available in English and Chinese. {len(data)-unique} Starbell entries reuse the prompts of their matching clocktower scenes.')}
+
+[English JSON](prompts.en.json) · [{t('中文原文 JSON','Chinese JSON')}](prompts.json) · [CC BY 4.0 / MIT](LICENSE)
 
 ## {t('精选 · 点击图片查看提示词','Featured · Click a preview for its prompt')}
 
 '''
  for keys in [['works-slack','ink','house-ginger'],['mini','pastel','house-fungi']]:
-  items=[byid[k] for k in keys];s+=' | '.join(title(x) for x in items)+'\n:---: | :---: | :---:\n'+' | '.join(f"[![{title(x)}](images/{x['id']}.jpg)]({link(x)})" for x in items)+'\n'+' | '.join(f"[{t('查看三维场景','View in 3D')} ↗]({url}&model={x['id']})" for x in items)+'\n\n'
+  items=[byid[k] for k in keys];s+=' | '.join(title(x) for x in items)+'\n:---: | :---: | :---:\n'+' | '.join(f"[![{title(x)}]({image(x['id'])})]({link(x)})" for x in items)+'\n'+' | '.join(f"[{t('查看三维场景','View in 3D')} ↗]({url}&model={x['id']})" for x in items)+'\n\n'
  s+=t('## 全部提示词','## All prompts')+'\n\n'+t('流派 | 数量 | 示例','Style | Count | Examples')+'\n---|---:|---\n'
  for fam,en in styles.items():
   rows=[x for x in data if x['fam']==fam];s+=f'[{t(fam,en)}](docs/{en}{suffix}) | {len(rows)} | '+ ' · '.join(title(x) for x in rows[:3])+'\n'
@@ -78,5 +92,5 @@ for zh in (True,False):
 
 ## Credits and licensing
 
-Thanks to Xixi and the creators credited in each entry. This collection includes prompts and previews, not the player or models.''')+'\n\n'+t('审阅草案，尚未授予公开再分发许可。','Review draft. No redistribution license granted yet.')
+Thanks to Xixi and the creators credited in each entry. This collection includes prompts and previews, not the player or models.''')+'\n\n'+t('提示词、译文、预览图和文档采用 [CC BY 4.0](LICENSE)，自有构建工具采用 [MIT](tools/LICENSE)。请保留各条目原有署名，注明修改。第三方原作和商标不在授权范围内。','Prompts, translations, previews and documentation: [CC BY 4.0](LICENSE). Original build tools: [MIT](tools/LICENSE). Retain entry credits and indicate changes. Third-party source works and trademarks are excluded.')
  save('README.zh-CN.md' if zh else 'README.md',s)

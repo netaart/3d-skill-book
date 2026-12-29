@@ -1,12 +1,12 @@
 [← 首页](../README.zh-CN.md)
 
-# 像素与复古成像 (9)
+# 像素与复古成像 (12)
 
-[霓虹像素](#neon) · [粗颗粒像素](#coarse) · [像素与三维融合](#hd2d) · [八位机像素](#bit8) · [复古三维](#retro) · [1-bit 抖动版画](#obradinn) · [像素](#pixel) · [霓虹像素海港](#hyperlight) · [掌机四色](#works-gameboy)
+[霓虹像素](#neon) · [粗颗粒像素](#coarse) · [像素与三维融合](#hd2d) · [八位机像素](#bit8) · [复古三维](#retro) · [1-bit 抖动版画](#obradinn) · [像素](#pixel) · [霓虹像素海港](#hyperlight) · [掌机四色](#works-gameboy) · [云桥像素](#starbell-15) · [砖云群岛](#starbell-26) · [岩湾像素志](#starbell-39)
 
 <a name="neon"></a>
 
-## 霓虹像素
+## 霓虹像素 · `neon`
 
 [![霓虹像素](../images/neon.jpg)](https://neta.art/app/3d-skill-book?lang=zh-CN&model=neon)
 
@@ -42,7 +42,7 @@ Y 轴向上，海面 y=0。沿角度 t 取岛岸半径 r=5.3+0.23sin(3t+0.24)+0.
 
 <a name="coarse"></a>
 
-## 粗颗粒像素
+## 粗颗粒像素 · `coarse`
 
 [![粗颗粒像素](../images/coarse.jpg)](https://neta.art/app/3d-skill-book?lang=zh-CN&model=coarse)
 
@@ -78,7 +78,7 @@ Y 轴向上，海面 y=0。沿角度 t 取岛岸半径 r=5.3+0.23sin(3t+0.24)+0.
 
 <a name="hd2d"></a>
 
-## 像素与三维融合
+## 像素与三维融合 · `hd2d`
 
 [![像素与三维融合](../images/hd2d.jpg)](https://neta.art/app/3d-skill-book?lang=zh-CN&model=hd2d)
 
@@ -114,7 +114,7 @@ Y 轴向上，海面 y=0。沿角度 t 取岛岸半径 r=5.3+0.23sin(3t+0.24)+0.
 
 <a name="bit8"></a>
 
-## 八位机像素
+## 八位机像素 · `bit8`
 
 [![八位机像素](../images/bit8.jpg)](https://neta.art/app/3d-skill-book?lang=zh-CN&model=bit8)
 
@@ -150,7 +150,7 @@ Y 轴向上，海面 y=0。沿角度 t 取岛岸半径 r=5.3+0.23sin(3t+0.24)+0.
 
 <a name="retro"></a>
 
-## 复古三维
+## 复古三维 · `retro`
 
 [![复古三维](../images/retro.jpg)](https://neta.art/app/3d-skill-book?lang=zh-CN&model=retro)
 
@@ -186,7 +186,7 @@ Y 轴向上，海面 y=0。沿角度 t 取岛岸半径 r=5.3+0.23sin(3t+0.24)+0.
 
 <a name="obradinn"></a>
 
-## 1-bit 抖动版画
+## 1-bit 抖动版画 · `obradinn`
 
 [![1-bit 抖动版画](../images/obradinn.jpg)](https://neta.art/app/3d-skill-book?lang=zh-CN&model=obradinn)
 
@@ -222,7 +222,7 @@ Y 轴向上，海面 y=0。沿角度 t 取岛岸半径 r=5.3+0.23sin(3t+0.24)+0.
 
 <a name="pixel"></a>
 
-## 像素
+## 像素 · `pixel`
 
 [![像素](../images/pixel.jpg)](https://neta.art/app/3d-skill-book?lang=zh-CN&model=pixel)
 
@@ -258,7 +258,7 @@ Y 轴向上，海面 y=0。沿角度 t 取岛岸半径 r=5.3+0.23sin(3t+0.24)+0.
 
 <a name="hyperlight"></a>
 
-## 霓虹像素海港
+## 霓虹像素海港 · `hyperlight`
 
 [![霓虹像素海港](../images/hyperlight.jpg)](https://neta.art/app/3d-skill-book?lang=zh-CN&model=hyperlight)
 
@@ -294,7 +294,7 @@ Y 轴向上，海面 y=0。沿角度 t 取岛岸半径 r=5.3+0.23sin(3t+0.24)+0.
 
 <a name="works-gameboy"></a>
 
-## 掌机四色
+## 掌机四色 · `works-gameboy`
 
 [![掌机四色](../images/works-gameboy.jpg)](https://neta.art/app/3d-skill-book?lang=zh-CN&model=works-gameboy)
 
@@ -324,6 +324,90 @@ Y 轴向上，海面 y=0。沿角度 t 取岛岸半径 r=5.3+0.23sin(3t+0.24)+0.
 【对照验收】
 四档豆绿从浅到深排开，最深的一档只用来压住轮廓。交错的小点让水面在有限的灰阶里也能闪动。
 在 390×844 首帧核对上述特征，再旋转 90° 检查背面、遮挡和倒影。若不符，先改机位与轮廓，再调光色，最后加细节。输出完整代码，不省略着色器或交互逻辑。
+```
+
+</details>
+
+<a name="starbell-15"></a>
+
+## 云桥像素 · `starbell-15`
+
+[![云桥像素](../images/starbell-15.webp)](https://neta.art/app/3d-skill-book?lang=zh-CN&model=starbell-15)
+
+[旋转查看](https://neta.art/app/3d-skill-book?lang=zh-CN&model=starbell-15) · 建筑重构 / 实时 3D / 自然色 / 日光
+
+灵感来源：jiyuan · 星铃屿 15 · 建筑重构 · V2
+
+<details>
+<summary>展开后点击代码块右上角复制</summary>
+
+```text
+参照《星铃屿》的实时场景「云桥像素」，设计一个可环视的 Three.js 钟楼场景。以下提示词根据成片整理，并非原始指令。
+
+【首帧构图】
+多层红瓦亭阁立在浮石之上，狭长吊桥伸向天边，青色云层用像素阶梯收边。
+
+【色彩与光照】
+采用像素与复古成像，光照以日光为主。参考图取色：#493F50、#92876A、#7CB1C4、#82B0C6、#91D1D5。把最清晰的形状留在主体，远景简化层次。
+
+【空间与交互】
+前景、钟楼和背景分开建模，保留转动时的遮挡关系。支持拖动环视、双指或滚轮缩放；视口变化时保留主要轮廓。静态零件共用几何和材质，离屏暂停渲染。
+```
+
+</details>
+
+<a name="starbell-26"></a>
+
+## 砖云群岛 · `starbell-26`
+
+[![砖云群岛](../images/starbell-26.webp)](https://neta.art/app/3d-skill-book?lang=zh-CN&model=starbell-26)
+
+[旋转查看](https://neta.art/app/3d-skill-book?lang=zh-CN&model=starbell-26) · 场景实验 / 实时 3D / 自然色 / 日光
+
+灵感来源：jiyuan · 星铃屿 26 · 场景实验
+
+<details>
+<summary>展开后点击代码块右上角复制</summary>
+
+```text
+参照《星铃屿》的实时场景「砖云群岛」，设计一个可环视的 Three.js 钟楼场景。以下提示词根据成片整理，并非原始指令。
+
+【首帧构图】
+蓝紫天空下，砖块房屋、云朵和树冠都保留清楚的像素边缘，海面洒满细碎白点。
+
+【色彩与光照】
+采用像素与复古成像，光照以日光为主。参考图取色：#585253、#339ACF、#51A1E4、#A2AEFC、#C0C5BB。把最清晰的形状留在主体，远景简化层次。
+
+【空间与交互】
+前景、钟楼和背景分开建模，保留转动时的遮挡关系。支持拖动环视、双指或滚轮缩放；视口变化时保留主要轮廓。静态零件共用几何和材质，离屏暂停渲染。
+```
+
+</details>
+
+<a name="starbell-39"></a>
+
+## 岩湾像素志 · `starbell-39`
+
+[![岩湾像素志](../images/starbell-39.webp)](https://neta.art/app/3d-skill-book?lang=zh-CN&model=starbell-39)
+
+[旋转查看](https://neta.art/app/3d-skill-book?lang=zh-CN&model=starbell-39) · 平行世界 / 实时 3D / 自然色 / 日光
+
+灵感来源：jiyuan · 星铃屿 39 · 平行世界 · V3
+
+<details>
+<summary>展开后点击代码块右上角复制</summary>
+
+```text
+参照《星铃屿》的实时场景「岩湾像素志」，设计一个可环视的 Three.js 钟楼场景。以下提示词根据成片整理，并非原始指令。
+
+【首帧构图】
+从斜上方看棕色港湾，红顶小屋、木桥与岩块都有像素切边，暗水衬出暖色岸线。
+
+【色彩与光照】
+采用像素与复古成像，光照以日光为主。参考图取色：#192835、#1C5158、#615437、#A25B4B、#B1B183。把最清晰的形状留在主体，远景简化层次。
+
+【空间与交互】
+前景、钟楼和背景分开建模，保留转动时的遮挡关系。支持拖动环视、双指或滚轮缩放；视口变化时保留主要轮廓。静态零件共用几何和材质，离屏暂停渲染。
 ```
 
 </details>

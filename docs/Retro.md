@@ -1,329 +1,413 @@
 [← Home](../README.md)
 
-# Retro (9)
+# Retro (12)
 
-[Neon Pixels](#neon) · [Chunky Pixels](#coarse) · [Pixel Art in 3D](#hd2d) · [8-Bit Pixels](#bit8) · [Retro 3D](#retro) · [1-Bit Dithering](#obradinn) · [Pixel Art](#pixel) · [Neon Pixel Harbor](#hyperlight) · [Four-Color Handheld](#works-gameboy)
+[Neon Pixels](#neon) · [Chunky Pixels](#coarse) · [Pixel Art in 3D](#hd2d) · [8-Bit Pixels](#bit8) · [Retro 3D](#retro) · [1-Bit Dithering](#obradinn) · [Pixel Art](#pixel) · [Neon Pixel Harbor](#hyperlight) · [Four-Color Handheld](#works-gameboy) · [Pixel Skybridge](#starbell-15) · [Brick Cloud Islands](#starbell-26) · [Pixel Bay](#starbell-39)
 
 <a name="neon"></a>
 
-## Neon Pixels
+## Neon Pixels · `neon`
 
 [![Neon Pixels](../images/neon.jpg)](https://neta.art/app/3d-skill-book?lang=en&model=neon)
 
-[View in 3D](https://neta.art/app/3d-skill-book?lang=en&model=neon) · 热烈 / 神秘 / 高饱和 / 夜景
+[View in 3D](https://neta.art/app/3d-skill-book?lang=en&model=neon) · Vibrant / Mysterious / High saturation / Night
 
-Inspiration：《Hyper Light Drifter》《Narita Boy》
+Inspiration: 《Hyper Light Drifter》《Narita Boy》
 
 <details>
-<summary>Copy prompt (Chinese)</summary>
+<summary>Show English prompt · Copy from the code block</summary>
 
 ```text
-请交付一个可直接运行的 HTML，用 Three.js 实现可自由环视的「霓虹像素」。固定库版本，程序生成几何与材质，不依赖本地素材。若附参考图，只用它校对构图与光色，不能把图片当作岛屿或背景贴片。
+Deliver a single runnable HTML file implementing “Neon Pixels” as a freely orbitable Three.js scene. Pin library versions, generate geometry and materials procedurally and require no local assets. Use any reference image only to check composition, color and lighting, never as a flat island or backdrop.
 
-【首帧目标】
-从海上斜看钟楼小岛。前景小船和码头引向石阶，中景钟楼是视觉中心，远山衬出塔尖。像素与复古成像，突出发光像素。先渲染到低分辨率缓冲区，再用最近邻放大。限制色阶，用有序抖动衔接明暗。水面高光以短像素簇逐帧闪动，保持钟面可辨。
-高饱和，夜景，热烈、神秘。成图明暗对照色：#16154C、#521273、#294B8A、#7631B0、#F997E7。
+【First frame】
+View the clocktower island obliquely from the sea. A foreground boat and pier lead to stone steps. Center attention on the midground clocktower, with distant mountains behind its spire. Style: Pixel and retro rendering. Emphasize Glowing pixels. Render into a low-resolution buffer and upscale with nearest-neighbor filtering. Limit tonal levels and bridge them with ordered dithering. Flicker small pixel clusters on the water while keeping the clock legible.
+High saturation, Night, Vibrant, Mysterious. Final value and color references: #16154C, #521273, #294B8A, #7631B0, #F997E7.
 
-【先搭白模，锁定比例】
-Y 轴向上，海面 y=0。沿角度 t 取岛岸半径 r=5.3+0.23sin(3t+0.24)+0.153cos(6t)+0.106sin(11t)，岸线 (x,z)=(r cos t,0.823r sin t)。中央抬高，边缘做岩石断面。主塔轴心 (x,z)=(-0.94,-1.53)，钟面中心约 (-0.94,5.242,-0.179)，朝 +Z。分件建出石基、塔身、檐口、尖顶、钟盘和指针。沿 +Z 留出下行台阶，码头向前延至 z≈7，低房和树丛分列两侧，不挡钟面。
+【Blockout and proportions】
+Use Y up and sea level y=0. At angle t use island radius r=5.3+0.23sin(3t+0.24)+0.153cos(6t)+0.106sin(11t) and shoreline (x,z)=(r cos t,0.823r sin t). Raise the center and expose rocky cuts at the edge. Place the tower axis at (x,z)=(-0.94,-1.53), with the clock center near (-0.94,5.242,-0.179) facing +Z. Build the stone base, shaft, cornice, spire, dial and hands separately. Leave descending steps along +Z. Extend the pier forward to z≈7. Flank it with low houses and shrubs without blocking the clock.
 
-【竖屏相机起点】
-透视相机 near=0.08、far=240。令 q=视口宽/高，垂直视角为 2×atan(tan(17°)×max(1,0.75/q))，转为度数传入。目标 P=(0,4.16,1.62)，方位 a=0.255、仰角 b=0.317（弧度），距离 D=max(18.25,14.93/max(0.75,q))×1.225/0.612。机位 P+D×(sin(a)cos(b),sin(b),cos(a)cos(b))，看向 P。竖屏 setViewOffset(w,h,0,round(0.037h),w,h)。先保证塔尖与前景船完整，再微调距离。
+【Portrait camera】
+Perspective camera: near=0.08, far=240. Let q=viewport width/height. Set vertical FOV to 2×atan(tan(17°)×max(1,0.75/q)), converted to degrees before passing it to the camera. Target P=(0,4.16,1.62), azimuth a=0.255, elevation b=0.317 (radians), distance D=max(18.25,14.93/max(0.75,q))×1.225/0.612. Position the camera at P+D×(sin(a)cos(b),sin(b),cos(a)cos(b)), looking at P. In portrait use setViewOffset(w,h,0,round(0.037h),w,h). Keep the entire spire and foreground boat in frame before fine-tuning the distance.
 
-【着色与运动建议】
-按视口等比例缩小离屏缓冲，关闭 mipmap，以 NearestFilter 放大；抖动矩阵对齐低分辨率网格，移动时检查像素边界。用镜像相机把岸上景物画入半分辨率纹理，反射时排除水面自身。两层错速波纹横向扰动反射，船体随波轻微起伏。固定随机种子，动画使用秒计时。单指拖动环视、双指或滚轮缩放；调整窗口时重算投影。重复构件用实例化，限制像素比，画面无文字按钮。
+【Shading and motion】
+Scale down an offscreen buffer at the viewport aspect ratio. Disable mipmaps and upscale with NearestFilter. Align dithering to the low-resolution grid and check pixel edges in motion. Use a mirrored camera to render shore objects to a half-resolution texture, excluding the water itself. Distort reflections laterally with two ripple layers at different speeds. Let the boat bob gently. Fix the random seed and time animation in seconds. Support one-finger orbit and pinch or wheel zoom. Recompute projection on resize. Instance repeated geometry, limit pixel ratio and keep text and buttons out of frame.
 
-【对照验收】
-紫色的暗部保留了建筑轮廓，桃红高光以像素小块聚在近岸。倒影里的碎色比灯光本身更抢眼。
-在 390×844 首帧核对上述特征，再旋转 90° 检查背面、遮挡和倒影。若不符，先改机位与轮廓，再调光色，最后加细节。输出完整代码，不省略着色器或交互逻辑。
+【Visual checks】
+Purple shadows preserve building outlines. Pink highlights cluster in pixel blocks near shore. Broken color in the reflections stands out more than the lamps.
+Check these features in the first frame at 390×844. Orbit 90° to inspect the back, occlusion and reflections. Correct camera and silhouettes first, then light and color, and details last. Output complete code including shaders and interaction logic.
 ```
 
 </details>
 
 <a name="coarse"></a>
 
-## Chunky Pixels
+## Chunky Pixels · `coarse`
 
 [![Chunky Pixels](../images/coarse.jpg)](https://neta.art/app/3d-skill-book?lang=en&model=coarse)
 
-[View in 3D](https://neta.art/app/3d-skill-book?lang=en&model=coarse) · 怀旧 / 神秘 / 低饱和 / 阴雨雾
+[View in 3D](https://neta.art/app/3d-skill-book?lang=en&model=coarse) · Nostalgic / Mysterious / Low saturation / Rain and mist
 
-Inspiration：《The Last Door》《Undertale》
+Inspiration: 《The Last Door》《Undertale》
 
 <details>
-<summary>Copy prompt (Chinese)</summary>
+<summary>Show English prompt · Copy from the code block</summary>
 
 ```text
-请交付一个可直接运行的 HTML，用 Three.js 实现可自由环视的「粗颗粒像素」。固定库版本，程序生成几何与材质，不依赖本地素材。若附参考图，只用它校对构图与光色，不能把图片当作岛屿或背景贴片。
+Deliver a single runnable HTML file implementing “Chunky Pixels” as a freely orbitable Three.js scene. Pin library versions, generate geometry and materials procedurally and require no local assets. Use any reference image only to check composition, color and lighting, never as a flat island or backdrop.
 
-【首帧目标】
-从海上斜看钟楼小岛。前景小船和码头引向石阶，中景钟楼是视觉中心，远山衬出塔尖。像素与复古成像，突出雾港、低色阶块面。先渲染到低分辨率缓冲区，再用最近邻放大。限制色阶，用有序抖动衔接明暗。水面高光以短像素簇逐帧闪动，保持钟面可辨。
-低饱和，阴雨雾，怀旧、神秘。材质与环境起始色：阴影 #392B53，亮部 #F9EDB1，强调色 #F08558，海水 #47A5AB，天空 #99D7D7。成图明暗对照色：#2A5564、#8E5439、#4A6E77、#688A96、#D2AD7A。
+【First frame】
+View the clocktower island obliquely from the sea. A foreground boat and pier lead to stone steps. Center attention on the midground clocktower, with distant mountains behind its spire. Style: Pixel and retro rendering. Emphasize Foggy harbor · Tonal blocks. Render into a low-resolution buffer and upscale with nearest-neighbor filtering. Limit tonal levels and bridge them with ordered dithering. Flicker small pixel clusters on the water while keeping the clock legible.
+Low saturation, Rain and mist, Nostalgic, Mysterious. Starting colors for materials and environment: shadow #392B53, highlights #F9EDB1, accent #F08558, sea #47A5AB, sky #99D7D7. Final value and color references: #2A5564, #8E5439, #4A6E77, #688A96, #D2AD7A.
 
-【先搭白模，锁定比例】
-Y 轴向上，海面 y=0。沿角度 t 取岛岸半径 r=5.3+0.23sin(3t+0.24)+0.153cos(6t)+0.106sin(11t)，岸线 (x,z)=(r cos t,0.823r sin t)。中央抬高，边缘做岩石断面。主塔轴心 (x,z)=(-0.94,-1.53)，钟面中心约 (-0.94,5.242,-0.179)，朝 +Z。分件建出石基、塔身、檐口、尖顶、钟盘和指针。沿 +Z 留出下行台阶，码头向前延至 z≈7，低房和树丛分列两侧，不挡钟面。
+【Blockout and proportions】
+Use Y up and sea level y=0. At angle t use island radius r=5.3+0.23sin(3t+0.24)+0.153cos(6t)+0.106sin(11t) and shoreline (x,z)=(r cos t,0.823r sin t). Raise the center and expose rocky cuts at the edge. Place the tower axis at (x,z)=(-0.94,-1.53), with the clock center near (-0.94,5.242,-0.179) facing +Z. Build the stone base, shaft, cornice, spire, dial and hands separately. Leave descending steps along +Z. Extend the pier forward to z≈7. Flank it with low houses and shrubs without blocking the clock.
 
-【竖屏相机起点】
-透视相机 near=0.08、far=240。令 q=视口宽/高，垂直视角为 2×atan(tan(17°)×max(1,0.75/q))，转为度数传入。目标 P=(0,4.16,1.62)，方位 a=0.255、仰角 b=0.428（弧度），距离 D=max(18.25,14.93/max(0.75,q))×1.225/0.612。机位 P+D×(sin(a)cos(b),sin(b),cos(a)cos(b))，看向 P。竖屏 setViewOffset(w,h,0,round(0.037h),w,h)。先保证塔尖与前景船完整，再微调距离。
+【Portrait camera】
+Perspective camera: near=0.08, far=240. Let q=viewport width/height. Set vertical FOV to 2×atan(tan(17°)×max(1,0.75/q)), converted to degrees before passing it to the camera. Target P=(0,4.16,1.62), azimuth a=0.255, elevation b=0.428 (radians), distance D=max(18.25,14.93/max(0.75,q))×1.225/0.612. Position the camera at P+D×(sin(a)cos(b),sin(b),cos(a)cos(b)), looking at P. In portrait use setViewOffset(w,h,0,round(0.037h),w,h). Keep the entire spire and foreground boat in frame before fine-tuning the distance.
 
-【着色与运动建议】
-按视口等比例缩小离屏缓冲，关闭 mipmap，以 NearestFilter 放大；抖动矩阵对齐低分辨率网格，移动时检查像素边界。用镜像相机把岸上景物画入半分辨率纹理，反射时排除水面自身。两层错速波纹横向扰动反射，船体随波轻微起伏。固定随机种子，动画使用秒计时。单指拖动环视、双指或滚轮缩放；调整窗口时重算投影。重复构件用实例化，限制像素比，画面无文字按钮。
+【Shading and motion】
+Scale down an offscreen buffer at the viewport aspect ratio. Disable mipmaps and upscale with NearestFilter. Align dithering to the low-resolution grid and check pixel edges in motion. Use a mirrored camera to render shore objects to a half-resolution texture, excluding the water itself. Distort reflections laterally with two ripple layers at different speeds. Let the boat bob gently. Fix the random seed and time animation in seconds. Support one-finger orbit and pinch or wheel zoom. Recompute projection on resize. Instance repeated geometry, limit pixel ratio and keep text and buttons out of frame.
 
-【对照验收】
-雾把远山压成几段粗色带，近处的屋瓦则保留了方块边缘。退后看，零散的亮色刚好连成一条岸线。
-在 390×844 首帧核对上述特征，再旋转 90° 检查背面、遮挡和倒影。若不符，先改机位与轮廓，再调光色，最后加细节。输出完整代码，不省略着色器或交互逻辑。
+【Visual checks】
+Fog compresses the mountains into coarse bands. Nearby tiles retain square edges. Step back and scattered highlights join into a shoreline.
+Check these features in the first frame at 390×844. Orbit 90° to inspect the back, occlusion and reflections. Correct camera and silhouettes first, then light and color, and details last. Output complete code including shaders and interaction logic.
 ```
 
 </details>
 
 <a name="hd2d"></a>
 
-## Pixel Art in 3D
+## Pixel Art in 3D · `hd2d`
 
 [![Pixel Art in 3D](../images/hd2d.jpg)](https://neta.art/app/3d-skill-book?lang=en&model=hd2d)
 
-[View in 3D](https://neta.art/app/3d-skill-book?lang=en&model=hd2d) · 怀旧 / 温暖 / 自然色 / 日光
+[View in 3D](https://neta.art/app/3d-skill-book?lang=en&model=hd2d) · Nostalgic / Warm / Natural colors / Daylight
 
-Inspiration：《八方旅人 II》《三角战略》
+Inspiration: 《八方旅人 II》《三角战略》
 
 <details>
-<summary>Copy prompt (Chinese)</summary>
+<summary>Show English prompt · Copy from the code block</summary>
 
 ```text
-请交付一个可直接运行的 HTML，用 Three.js 实现可自由环视的「像素与三维融合」。固定库版本，程序生成几何与材质，不依赖本地素材。若附参考图，只用它校对构图与光色，不能把图片当作岛屿或背景贴片。
+Deliver a single runnable HTML file implementing “Pixel Art in 3D” as a freely orbitable Three.js scene. Pin library versions, generate geometry and materials procedurally and require no local assets. Use any reference image only to check composition, color and lighting, never as a flat island or backdrop.
 
-【首帧目标】
-从海上斜看钟楼小岛。前景小船和码头引向石阶，中景钟楼是视觉中心，远山衬出塔尖。像素与复古成像，突出五档色阶、微距景深。先渲染到低分辨率缓冲区，再用最近邻放大。限制色阶，用有序抖动衔接明暗。水面高光以短像素簇逐帧闪动，保持钟面可辨。
-自然色，日光，怀旧、温暖。成图明暗对照色：#14566C、#904F39、#2B7489、#5296A7、#B2B5A7。
+【First frame】
+View the clocktower island obliquely from the sea. A foreground boat and pier lead to stone steps. Center attention on the midground clocktower, with distant mountains behind its spire. Style: Pixel and retro rendering. Emphasize Five tones · Macro focus. Render into a low-resolution buffer and upscale with nearest-neighbor filtering. Limit tonal levels and bridge them with ordered dithering. Flicker small pixel clusters on the water while keeping the clock legible.
+Natural colors, Daylight, Nostalgic, Warm. Final value and color references: #14566C, #904F39, #2B7489, #5296A7, #B2B5A7.
 
-【先搭白模，锁定比例】
-Y 轴向上，海面 y=0。沿角度 t 取岛岸半径 r=5.3+0.23sin(3t+0.24)+0.153cos(6t)+0.106sin(11t)，岸线 (x,z)=(r cos t,0.823r sin t)。中央抬高，边缘做岩石断面。主塔轴心 (x,z)=(-0.94,-1.53)，钟面中心约 (-0.94,5.242,-0.179)，朝 +Z。分件建出石基、塔身、檐口、尖顶、钟盘和指针。沿 +Z 留出下行台阶，码头向前延至 z≈7，低房和树丛分列两侧，不挡钟面。
+【Blockout and proportions】
+Use Y up and sea level y=0. At angle t use island radius r=5.3+0.23sin(3t+0.24)+0.153cos(6t)+0.106sin(11t) and shoreline (x,z)=(r cos t,0.823r sin t). Raise the center and expose rocky cuts at the edge. Place the tower axis at (x,z)=(-0.94,-1.53), with the clock center near (-0.94,5.242,-0.179) facing +Z. Build the stone base, shaft, cornice, spire, dial and hands separately. Leave descending steps along +Z. Extend the pier forward to z≈7. Flank it with low houses and shrubs without blocking the clock.
 
-【竖屏相机起点】
-透视相机 near=0.08、far=240。令 q=视口宽/高，垂直视角为 2×atan(tan(17°)×max(1,0.75/q))，转为度数传入。目标 P=(0,4.16,1.62)，方位 a=0.255、仰角 b=0.317（弧度），距离 D=max(18.25,14.93/max(0.75,q))×1.225/0.612。机位 P+D×(sin(a)cos(b),sin(b),cos(a)cos(b))，看向 P。竖屏 setViewOffset(w,h,0,round(0.037h),w,h)。先保证塔尖与前景船完整，再微调距离。
+【Portrait camera】
+Perspective camera: near=0.08, far=240. Let q=viewport width/height. Set vertical FOV to 2×atan(tan(17°)×max(1,0.75/q)), converted to degrees before passing it to the camera. Target P=(0,4.16,1.62), azimuth a=0.255, elevation b=0.317 (radians), distance D=max(18.25,14.93/max(0.75,q))×1.225/0.612. Position the camera at P+D×(sin(a)cos(b),sin(b),cos(a)cos(b)), looking at P. In portrait use setViewOffset(w,h,0,round(0.037h),w,h). Keep the entire spire and foreground boat in frame before fine-tuning the distance.
 
-【着色与运动建议】
-按视口等比例缩小离屏缓冲，关闭 mipmap，以 NearestFilter 放大；抖动矩阵对齐低分辨率网格，移动时检查像素边界。用镜像相机把岸上景物画入半分辨率纹理，反射时排除水面自身。两层错速波纹横向扰动反射，船体随波轻微起伏。固定随机种子，动画使用秒计时。单指拖动环视、双指或滚轮缩放；调整窗口时重算投影。重复构件用实例化，限制像素比，画面无文字按钮。
+【Shading and motion】
+Scale down an offscreen buffer at the viewport aspect ratio. Disable mipmaps and upscale with NearestFilter. Align dithering to the low-resolution grid and check pixel edges in motion. Use a mirrored camera to render shore objects to a half-resolution texture, excluding the water itself. Distort reflections laterally with two ripple layers at different speeds. Let the boat bob gently. Fix the random seed and time animation in seconds. Support one-finger orbit and pinch or wheel zoom. Recompute projection on resize. Instance repeated geometry, limit pixel ratio and keep text and buttons out of frame.
 
-【对照验收】
-近处的塔窗由细小色阶拼成，远山却被镜头柔化。像素边缘和微距景深同时出现，岛就有了玩具般的尺度。
-在 390×844 首帧核对上述特征，再旋转 90° 检查背面、遮挡和倒影。若不符，先改机位与轮廓，再调光色，最后加细节。输出完整代码，不省略着色器或交互逻辑。
+【Visual checks】
+Tiny color steps build the near windows, while the lens softens distant peaks. Pixel edges and macro depth of field give the island toy scale.
+Check these features in the first frame at 390×844. Orbit 90° to inspect the back, occlusion and reflections. Correct camera and silhouettes first, then light and color, and details last. Output complete code including shaders and interaction logic.
 ```
 
 </details>
 
 <a name="bit8"></a>
 
-## 8-Bit Pixels
+## 8-Bit Pixels · `bit8`
 
 [![8-Bit Pixels](../images/bit8.jpg)](https://neta.art/app/3d-skill-book?lang=en&model=bit8)
 
-[View in 3D](https://neta.art/app/3d-skill-book?lang=en&model=bit8) · 怀旧 / 俏皮 / 高饱和 / 日光
+[View in 3D](https://neta.art/app/3d-skill-book?lang=en&model=bit8) · Nostalgic / Playful / High saturation / Daylight
 
-Inspiration：《铲子骑士》《VVVVVV》
+Inspiration: 《铲子骑士》《VVVVVV》
 
 <details>
-<summary>Copy prompt (Chinese)</summary>
+<summary>Show English prompt · Copy from the code block</summary>
 
 ```text
-请交付一个可直接运行的 HTML，用 Three.js 实现可自由环视的「八位机像素」。固定库版本，程序生成几何与材质，不依赖本地素材。若附参考图，只用它校对构图与光色，不能把图片当作岛屿或背景贴片。
+Deliver a single runnable HTML file implementing “8-Bit Pixels” as a freely orbitable Three.js scene. Pin library versions, generate geometry and materials procedurally and require no local assets. Use any reference image only to check composition, color and lighting, never as a flat island or backdrop.
 
-【首帧目标】
-从海上斜看钟楼小岛。前景小船和码头引向石阶，中景钟楼是视觉中心，远山衬出塔尖。像素与复古成像，突出限色、块面。先渲染到低分辨率缓冲区，再用最近邻放大。限制色阶，用有序抖动衔接明暗。水面高光以短像素簇逐帧闪动，保持钟面可辨。
-高饱和，日光，怀旧、俏皮。材质与环境起始色：阴影 #211842，亮部 #FFF1BB，强调色 #FF464D，海水 #1487E7，天空 #528CFF。成图明暗对照色：#2C4D89、#AC4E3C、#386EAF、#4894D4、#F2D093。
+【First frame】
+View the clocktower island obliquely from the sea. A foreground boat and pier lead to stone steps. Center attention on the midground clocktower, with distant mountains behind its spire. Style: Pixel and retro rendering. Emphasize Limited palette · Bold shapes. Render into a low-resolution buffer and upscale with nearest-neighbor filtering. Limit tonal levels and bridge them with ordered dithering. Flicker small pixel clusters on the water while keeping the clock legible.
+High saturation, Daylight, Nostalgic, Playful. Starting colors for materials and environment: shadow #211842, highlights #FFF1BB, accent #FF464D, sea #1487E7, sky #528CFF. Final value and color references: #2C4D89, #AC4E3C, #386EAF, #4894D4, #F2D093.
 
-【先搭白模，锁定比例】
-Y 轴向上，海面 y=0。沿角度 t 取岛岸半径 r=5.3+0.23sin(3t+0.24)+0.153cos(6t)+0.106sin(11t)，岸线 (x,z)=(r cos t,0.823r sin t)。中央抬高，边缘做岩石断面。主塔轴心 (x,z)=(-0.94,-1.53)，钟面中心约 (-0.94,5.242,-0.179)，朝 +Z。分件建出石基、塔身、檐口、尖顶、钟盘和指针。沿 +Z 留出下行台阶，码头向前延至 z≈7，低房和树丛分列两侧，不挡钟面。
+【Blockout and proportions】
+Use Y up and sea level y=0. At angle t use island radius r=5.3+0.23sin(3t+0.24)+0.153cos(6t)+0.106sin(11t) and shoreline (x,z)=(r cos t,0.823r sin t). Raise the center and expose rocky cuts at the edge. Place the tower axis at (x,z)=(-0.94,-1.53), with the clock center near (-0.94,5.242,-0.179) facing +Z. Build the stone base, shaft, cornice, spire, dial and hands separately. Leave descending steps along +Z. Extend the pier forward to z≈7. Flank it with low houses and shrubs without blocking the clock.
 
-【竖屏相机起点】
-透视相机 near=0.08、far=240。令 q=视口宽/高，垂直视角为 2×atan(tan(17°)×max(1,0.75/q))，转为度数传入。目标 P=(0,4.16,1.62)，方位 a=0.255、仰角 b=0.428（弧度），距离 D=max(18.25,14.93/max(0.75,q))×1.225/0.612。机位 P+D×(sin(a)cos(b),sin(b),cos(a)cos(b))，看向 P。竖屏 setViewOffset(w,h,0,round(0.037h),w,h)。先保证塔尖与前景船完整，再微调距离。
+【Portrait camera】
+Perspective camera: near=0.08, far=240. Let q=viewport width/height. Set vertical FOV to 2×atan(tan(17°)×max(1,0.75/q)), converted to degrees before passing it to the camera. Target P=(0,4.16,1.62), azimuth a=0.255, elevation b=0.428 (radians), distance D=max(18.25,14.93/max(0.75,q))×1.225/0.612. Position the camera at P+D×(sin(a)cos(b),sin(b),cos(a)cos(b)), looking at P. In portrait use setViewOffset(w,h,0,round(0.037h),w,h). Keep the entire spire and foreground boat in frame before fine-tuning the distance.
 
-【着色与运动建议】
-按视口等比例缩小离屏缓冲，关闭 mipmap，以 NearestFilter 放大；抖动矩阵对齐低分辨率网格，移动时检查像素边界。用镜像相机把岸上景物画入半分辨率纹理，反射时排除水面自身。两层错速波纹横向扰动反射，船体随波轻微起伏。固定随机种子，动画使用秒计时。单指拖动环视、双指或滚轮缩放；调整窗口时重算投影。重复构件用实例化，限制像素比，画面无文字按钮。
+【Shading and motion】
+Scale down an offscreen buffer at the viewport aspect ratio. Disable mipmaps and upscale with NearestFilter. Align dithering to the low-resolution grid and check pixel edges in motion. Use a mirrored camera to render shore objects to a half-resolution texture, excluding the water itself. Distort reflections laterally with two ripple layers at different speeds. Let the boat bob gently. Fix the random seed and time animation in seconds. Support one-finger orbit and pinch or wheel zoom. Recompute projection on resize. Instance repeated geometry, limit pixel ratio and keep text and buttons out of frame.
 
-【对照验收】
-海面只分几档蓝，岸线像台阶一样逐格转弯。屋顶的红色集中在少量像素里，缩小后反而更醒目。
-在 390×844 首帧核对上述特征，再旋转 90° 检查背面、遮挡和倒影。若不符，先改机位与轮廓，再调光色，最后加细节。输出完整代码，不省略着色器或交互逻辑。
+【Visual checks】
+The sea uses few blues. The shoreline turns in pixel steps. Red is concentrated in so few roof pixels that it stands out even more at small scale.
+Check these features in the first frame at 390×844. Orbit 90° to inspect the back, occlusion and reflections. Correct camera and silhouettes first, then light and color, and details last. Output complete code including shaders and interaction logic.
 ```
 
 </details>
 
 <a name="retro"></a>
 
-## Retro 3D
+## Retro 3D · `retro`
 
 [![Retro 3D](../images/retro.jpg)](https://neta.art/app/3d-skill-book?lang=en&model=retro)
 
-[View in 3D](https://neta.art/app/3d-skill-book?lang=en&model=retro) · 怀旧 / 诡异 / 低饱和 / 日光
+[View in 3D](https://neta.art/app/3d-skill-book?lang=en&model=retro) · Nostalgic / Eerie / Low saturation / Daylight
 
-Inspiration：《SIGNALIS》《Crow Country》
+Inspiration: 《SIGNALIS》《Crow Country》
 
 <details>
-<summary>Copy prompt (Chinese)</summary>
+<summary>Show English prompt · Copy from the code block</summary>
 
 ```text
-请交付一个可直接运行的 HTML，用 Three.js 实现可自由环视的「复古三维」。固定库版本，程序生成几何与材质，不依赖本地素材。若附参考图，只用它校对构图与光色，不能把图片当作岛屿或背景贴片。
+Deliver a single runnable HTML file implementing “Retro 3D” as a freely orbitable Three.js scene. Pin library versions, generate geometry and materials procedurally and require no local assets. Use any reference image only to check composition, color and lighting, never as a flat island or backdrop.
 
-【首帧目标】
-从海上斜看钟楼小岛。前景小船和码头引向石阶，中景钟楼是视觉中心，远山衬出塔尖。像素与复古成像，突出低清采样、色阶。先渲染到低分辨率缓冲区，再用最近邻放大。限制色阶，用有序抖动衔接明暗。水面高光以短像素簇逐帧闪动，保持钟面可辨。
-低饱和，日光，怀旧、诡异。材质与环境起始色：阴影 #352954，亮部 #F5DDAC，强调色 #B05E54，海水 #45829A，天空 #A7A1CE。成图明暗对照色：#134B5C、#6B5850、#316774、#518694、#A6B7CF。
+【First frame】
+View the clocktower island obliquely from the sea. A foreground boat and pier lead to stone steps. Center attention on the midground clocktower, with distant mountains behind its spire. Style: Pixel and retro rendering. Emphasize Low resolution · Tonal steps. Render into a low-resolution buffer and upscale with nearest-neighbor filtering. Limit tonal levels and bridge them with ordered dithering. Flicker small pixel clusters on the water while keeping the clock legible.
+Low saturation, Daylight, Nostalgic, Eerie. Starting colors for materials and environment: shadow #352954, highlights #F5DDAC, accent #B05E54, sea #45829A, sky #A7A1CE. Final value and color references: #134B5C, #6B5850, #316774, #518694, #A6B7CF.
 
-【先搭白模，锁定比例】
-Y 轴向上，海面 y=0。沿角度 t 取岛岸半径 r=5.3+0.23sin(3t+0.24)+0.153cos(6t)+0.106sin(11t)，岸线 (x,z)=(r cos t,0.823r sin t)。中央抬高，边缘做岩石断面。主塔轴心 (x,z)=(-0.94,-1.53)，钟面中心约 (-0.94,5.242,-0.179)，朝 +Z。分件建出石基、塔身、檐口、尖顶、钟盘和指针。沿 +Z 留出下行台阶，码头向前延至 z≈7，低房和树丛分列两侧，不挡钟面。
+【Blockout and proportions】
+Use Y up and sea level y=0. At angle t use island radius r=5.3+0.23sin(3t+0.24)+0.153cos(6t)+0.106sin(11t) and shoreline (x,z)=(r cos t,0.823r sin t). Raise the center and expose rocky cuts at the edge. Place the tower axis at (x,z)=(-0.94,-1.53), with the clock center near (-0.94,5.242,-0.179) facing +Z. Build the stone base, shaft, cornice, spire, dial and hands separately. Leave descending steps along +Z. Extend the pier forward to z≈7. Flank it with low houses and shrubs without blocking the clock.
 
-【竖屏相机起点】
-透视相机 near=0.08、far=240。令 q=视口宽/高，垂直视角为 2×atan(tan(17°)×max(1,0.75/q))，转为度数传入。目标 P=(0,4.16,1.62)，方位 a=0.255、仰角 b=0.428（弧度），距离 D=max(18.25,14.93/max(0.75,q))×1.225/0.612。机位 P+D×(sin(a)cos(b),sin(b),cos(a)cos(b))，看向 P。竖屏 setViewOffset(w,h,0,round(0.037h),w,h)。先保证塔尖与前景船完整，再微调距离。
+【Portrait camera】
+Perspective camera: near=0.08, far=240. Let q=viewport width/height. Set vertical FOV to 2×atan(tan(17°)×max(1,0.75/q)), converted to degrees before passing it to the camera. Target P=(0,4.16,1.62), azimuth a=0.255, elevation b=0.428 (radians), distance D=max(18.25,14.93/max(0.75,q))×1.225/0.612. Position the camera at P+D×(sin(a)cos(b),sin(b),cos(a)cos(b)), looking at P. In portrait use setViewOffset(w,h,0,round(0.037h),w,h). Keep the entire spire and foreground boat in frame before fine-tuning the distance.
 
-【着色与运动建议】
-按视口等比例缩小离屏缓冲，关闭 mipmap，以 NearestFilter 放大；抖动矩阵对齐低分辨率网格，移动时检查像素边界。用镜像相机把岸上景物画入半分辨率纹理，反射时排除水面自身。两层错速波纹横向扰动反射，船体随波轻微起伏。固定随机种子，动画使用秒计时。单指拖动环视、双指或滚轮缩放；调整窗口时重算投影。重复构件用实例化，限制像素比，画面无文字按钮。
+【Shading and motion】
+Scale down an offscreen buffer at the viewport aspect ratio. Disable mipmaps and upscale with NearestFilter. Align dithering to the low-resolution grid and check pixel edges in motion. Use a mirrored camera to render shore objects to a half-resolution texture, excluding the water itself. Distort reflections laterally with two ripple layers at different speeds. Let the boat bob gently. Fix the random seed and time animation in seconds. Support one-finger orbit and pinch or wheel zoom. Recompute projection on resize. Instance repeated geometry, limit pixel ratio and keep text and buttons out of frame.
 
-【对照验收】
-山脊的折角和水面的色带都清晰可见。低精度采样把繁复的建筑压成小色块，留下早期三维画面的硬朗感。
-在 390×844 首帧核对上述特征，再旋转 90° 检查背面、遮挡和倒影。若不符，先改机位与轮廓，再调光色，最后加细节。输出完整代码，不省略着色器或交互逻辑。
+【Visual checks】
+Angular ridges and water bands remain distinct. Low-resolution sampling compresses complex buildings into small patches with the hard edges of early three-dimensional graphics.
+Check these features in the first frame at 390×844. Orbit 90° to inspect the back, occlusion and reflections. Correct camera and silhouettes first, then light and color, and details last. Output complete code including shaders and interaction logic.
 ```
 
 </details>
 
 <a name="obradinn"></a>
 
-## 1-Bit Dithering
+## 1-Bit Dithering · `obradinn`
 
 [![1-Bit Dithering](../images/obradinn.jpg)](https://neta.art/app/3d-skill-book?lang=en&model=obradinn)
 
-[View in 3D](https://neta.art/app/3d-skill-book?lang=en&model=obradinn) · 神秘 / 怀旧 / 单色 / 限色 / 日光
+[View in 3D](https://neta.art/app/3d-skill-book?lang=en&model=obradinn) · Mysterious / Nostalgic / Monochrome or limited palette / Daylight
 
-Inspiration：《奥伯拉·丁的回归》
+Inspiration: 《奥伯拉·丁的回归》
 
 <details>
-<summary>Copy prompt (Chinese)</summary>
+<summary>Show English prompt · Copy from the code block</summary>
 
 ```text
-请交付一个可直接运行的 HTML，用 Three.js 实现可自由环视的「1-bit 抖动版画」。固定库版本，程序生成几何与材质，不依赖本地素材。若附参考图，只用它校对构图与光色，不能把图片当作岛屿或背景贴片。
+Deliver a single runnable HTML file implementing “1-Bit Dithering” as a freely orbitable Three.js scene. Pin library versions, generate geometry and materials procedurally and require no local assets. Use any reference image only to check composition, color and lighting, never as a flat island or backdrop.
 
-【首帧目标】
-从海上斜看钟楼小岛。前景小船和码头引向石阶，中景钟楼是视觉中心，远山衬出塔尖。像素与复古成像，突出双色印版、交错网点。先渲染到低分辨率缓冲区，再用最近邻放大。限制色阶，用有序抖动衔接明暗。水面高光以短像素簇逐帧闪动，保持钟面可辨。
-单色 / 限色，日光，神秘、怀旧。材质与环境起始色：天空 #FAF4DF，雾 #FAF4DF，远山 #746550，水 #968B7B，阴影 #201610，亮部 #FAF4DF。成图明暗对照色：#393128、#635C51、#8D8779、#CEC8B6、#F3EDD8。
+【First frame】
+View the clocktower island obliquely from the sea. A foreground boat and pier lead to stone steps. Center attention on the midground clocktower, with distant mountains behind its spire. Style: Pixel and retro rendering. Emphasize Two-color print · Offset dots. Render into a low-resolution buffer and upscale with nearest-neighbor filtering. Limit tonal levels and bridge them with ordered dithering. Flicker small pixel clusters on the water while keeping the clock legible.
+Monochrome or limited palette, Daylight, Mysterious, Nostalgic. Starting colors for materials and environment: sky #FAF4DF, fog #FAF4DF, distant peaks #746550, water #968B7B, shadow #201610, highlights #FAF4DF. Final value and color references: #393128, #635C51, #8D8779, #CEC8B6, #F3EDD8.
 
-【先搭白模，锁定比例】
-Y 轴向上，海面 y=0。沿角度 t 取岛岸半径 r=5.3+0.23sin(3t+0.24)+0.153cos(6t)+0.106sin(11t)，岸线 (x,z)=(r cos t,0.823r sin t)。中央抬高，边缘做岩石断面。主塔轴心 (x,z)=(-0.94,-1.53)，钟面中心约 (-0.94,5.242,-0.179)，朝 +Z。分件建出石基、塔身、檐口、尖顶、钟盘和指针。沿 +Z 留出下行台阶，码头向前延至 z≈7，低房和树丛分列两侧，不挡钟面。
+【Blockout and proportions】
+Use Y up and sea level y=0. At angle t use island radius r=5.3+0.23sin(3t+0.24)+0.153cos(6t)+0.106sin(11t) and shoreline (x,z)=(r cos t,0.823r sin t). Raise the center and expose rocky cuts at the edge. Place the tower axis at (x,z)=(-0.94,-1.53), with the clock center near (-0.94,5.242,-0.179) facing +Z. Build the stone base, shaft, cornice, spire, dial and hands separately. Leave descending steps along +Z. Extend the pier forward to z≈7. Flank it with low houses and shrubs without blocking the clock.
 
-【竖屏相机起点】
-透视相机 near=0.08、far=240。令 q=视口宽/高，垂直视角为 2×atan(tan(17°)×max(1,0.75/q))，转为度数传入。目标 P=(0,4.16,1.62)，方位 a=0.255、仰角 b=0.317（弧度），距离 D=max(18.25,14.93/max(0.75,q))×1.225/0.612。机位 P+D×(sin(a)cos(b),sin(b),cos(a)cos(b))，看向 P。竖屏 setViewOffset(w,h,0,round(0.037h),w,h)。先保证塔尖与前景船完整，再微调距离。
+【Portrait camera】
+Perspective camera: near=0.08, far=240. Let q=viewport width/height. Set vertical FOV to 2×atan(tan(17°)×max(1,0.75/q)), converted to degrees before passing it to the camera. Target P=(0,4.16,1.62), azimuth a=0.255, elevation b=0.317 (radians), distance D=max(18.25,14.93/max(0.75,q))×1.225/0.612. Position the camera at P+D×(sin(a)cos(b),sin(b),cos(a)cos(b)), looking at P. In portrait use setViewOffset(w,h,0,round(0.037h),w,h). Keep the entire spire and foreground boat in frame before fine-tuning the distance.
 
-【着色与运动建议】
-按视口等比例缩小离屏缓冲，关闭 mipmap，以 NearestFilter 放大；抖动矩阵对齐低分辨率网格，移动时检查像素边界。用镜像相机把岸上景物画入半分辨率纹理，反射时排除水面自身。两层错速波纹横向扰动反射，船体随波轻微起伏。固定随机种子，动画使用秒计时。单指拖动环视、双指或滚轮缩放；调整窗口时重算投影。重复构件用实例化，限制像素比，画面无文字按钮。
+【Shading and motion】
+Scale down an offscreen buffer at the viewport aspect ratio. Disable mipmaps and upscale with NearestFilter. Align dithering to the low-resolution grid and check pixel edges in motion. Use a mirrored camera to render shore objects to a half-resolution texture, excluding the water itself. Distort reflections laterally with two ripple layers at different speeds. Let the boat bob gently. Fix the random seed and time animation in seconds. Support one-finger orbit and pinch or wheel zoom. Recompute projection on resize. Instance repeated geometry, limit pixel ratio and keep text and buttons out of frame.
 
-【对照验收】
-只有墨黑和纸白，灰度全靠网点的疏密。山脊几乎一笔带过，近岸却堆满了细密的黑色刻痕。
-在 390×844 首帧核对上述特征，再旋转 90° 检查背面、遮挡和倒影。若不符，先改机位与轮廓，再调光色，最后加细节。输出完整代码，不省略着色器或交互逻辑。
+【Visual checks】
+Use only ink black and paper white. Dot density supplies every gray. One stroke nearly suffices for the ridge, but fine incisions crowd the near shore.
+Check these features in the first frame at 390×844. Orbit 90° to inspect the back, occlusion and reflections. Correct camera and silhouettes first, then light and color, and details last. Output complete code including shaders and interaction logic.
 ```
 
 </details>
 
 <a name="pixel"></a>
 
-## Pixel Art
+## Pixel Art · `pixel`
 
 [![Pixel Art](../images/pixel.jpg)](https://neta.art/app/3d-skill-book?lang=en&model=pixel)
 
-[View in 3D](https://neta.art/app/3d-skill-book?lang=en&model=pixel) · 怀旧 / 俏皮 / 高饱和 / 日光
+[View in 3D](https://neta.art/app/3d-skill-book?lang=en&model=pixel) · Nostalgic / Playful / High saturation / Daylight
 
-Inspiration：自制 · 星铃屿
+Inspiration: 自制 · 星铃屿
 
 <details>
-<summary>Copy prompt (Chinese)</summary>
+<summary>Show English prompt · Copy from the code block</summary>
 
 ```text
-请交付一个可直接运行的 HTML，用 Three.js 实现可自由环视的「像素」。固定库版本，程序生成几何与材质，不依赖本地素材。若附参考图，只用它校对构图与光色，不能把图片当作岛屿或背景贴片。
+Deliver a single runnable HTML file implementing “Pixel Art” as a freely orbitable Three.js scene. Pin library versions, generate geometry and materials procedurally and require no local assets. Use any reference image only to check composition, color and lighting, never as a flat island or backdrop.
 
-【首帧目标】
-从海上斜看钟楼小岛。前景小船和码头引向石阶，中景钟楼是视觉中心，远山衬出塔尖。像素与复古成像，突出复古像素。先渲染到低分辨率缓冲区，再用最近邻放大。限制色阶，用有序抖动衔接明暗。水面高光以短像素簇逐帧闪动，保持钟面可辨。
-高饱和，日光，怀旧、俏皮。成图明暗对照色：#0D5072、#906E71、#55A9D0、#EEC479、#B5EDEB。
+【First frame】
+View the clocktower island obliquely from the sea. A foreground boat and pier lead to stone steps. Center attention on the midground clocktower, with distant mountains behind its spire. Style: Pixel and retro rendering. Emphasize Retro pixels. Render into a low-resolution buffer and upscale with nearest-neighbor filtering. Limit tonal levels and bridge them with ordered dithering. Flicker small pixel clusters on the water while keeping the clock legible.
+High saturation, Daylight, Nostalgic, Playful. Final value and color references: #0D5072, #906E71, #55A9D0, #EEC479, #B5EDEB.
 
-【先搭白模，锁定比例】
-Y 轴向上，海面 y=0。沿角度 t 取岛岸半径 r=5.3+0.23sin(3t+0.24)+0.153cos(6t)+0.106sin(11t)，岸线 (x,z)=(r cos t,0.823r sin t)。中央抬高，边缘做岩石断面。主塔轴心 (x,z)=(-0.94,-1.53)，钟面中心约 (-0.94,5.242,-0.179)，朝 +Z。分件建出石基、塔身、檐口、尖顶、钟盘和指针。沿 +Z 留出下行台阶，码头向前延至 z≈7，低房和树丛分列两侧，不挡钟面。
+【Blockout and proportions】
+Use Y up and sea level y=0. At angle t use island radius r=5.3+0.23sin(3t+0.24)+0.153cos(6t)+0.106sin(11t) and shoreline (x,z)=(r cos t,0.823r sin t). Raise the center and expose rocky cuts at the edge. Place the tower axis at (x,z)=(-0.94,-1.53), with the clock center near (-0.94,5.242,-0.179) facing +Z. Build the stone base, shaft, cornice, spire, dial and hands separately. Leave descending steps along +Z. Extend the pier forward to z≈7. Flank it with low houses and shrubs without blocking the clock.
 
-【竖屏相机起点】
-透视相机 near=0.08、far=240。令 q=视口宽/高，垂直视角为 2×atan(tan(17°)×max(1,0.75/q))，转为度数传入。目标 P=(0,4.16,1.62)，方位 a=0.255、仰角 b=0.428（弧度），距离 D=max(18.25,14.93/max(0.75,q))×1.225/0.612。机位 P+D×(sin(a)cos(b),sin(b),cos(a)cos(b))，看向 P。竖屏 setViewOffset(w,h,0,round(0.037h),w,h)。先保证塔尖与前景船完整，再微调距离。
+【Portrait camera】
+Perspective camera: near=0.08, far=240. Let q=viewport width/height. Set vertical FOV to 2×atan(tan(17°)×max(1,0.75/q)), converted to degrees before passing it to the camera. Target P=(0,4.16,1.62), azimuth a=0.255, elevation b=0.428 (radians), distance D=max(18.25,14.93/max(0.75,q))×1.225/0.612. Position the camera at P+D×(sin(a)cos(b),sin(b),cos(a)cos(b)), looking at P. In portrait use setViewOffset(w,h,0,round(0.037h),w,h). Keep the entire spire and foreground boat in frame before fine-tuning the distance.
 
-【着色与运动建议】
-按视口等比例缩小离屏缓冲，关闭 mipmap，以 NearestFilter 放大；抖动矩阵对齐低分辨率网格，移动时检查像素边界。用镜像相机把岸上景物画入半分辨率纹理，反射时排除水面自身。两层错速波纹横向扰动反射，船体随波轻微起伏。固定随机种子，动画使用秒计时。单指拖动环视、双指或滚轮缩放；调整窗口时重算投影。重复构件用实例化，限制像素比，画面无文字按钮。
+【Shading and motion】
+Scale down an offscreen buffer at the viewport aspect ratio. Disable mipmaps and upscale with NearestFilter. Align dithering to the low-resolution grid and check pixel edges in motion. Use a mirrored camera to render shore objects to a half-resolution texture, excluding the water itself. Distort reflections laterally with two ripple layers at different speeds. Let the boat bob gently. Fix the random seed and time animation in seconds. Support one-finger orbit and pinch or wheel zoom. Recompute projection on resize. Instance repeated geometry, limit pixel ratio and keep text and buttons out of frame.
 
-【对照验收】
-深蓝海面由短短的横线叠成，塔尖则沿像素格向上收窄。几块偏粉的树冠把小岛从冷色背景里分离出来。
-在 390×844 首帧核对上述特征，再旋转 90° 检查背面、遮挡和倒影。若不符，先改机位与轮廓，再调光色，最后加细节。输出完整代码，不省略着色器或交互逻辑。
+【Visual checks】
+Short horizontal strokes build a deep blue sea. The spire tapers along the pixel grid. Pink crowns separate the island from its cool background.
+Check these features in the first frame at 390×844. Orbit 90° to inspect the back, occlusion and reflections. Correct camera and silhouettes first, then light and color, and details last. Output complete code including shaders and interaction logic.
 ```
 
 </details>
 
 <a name="hyperlight"></a>
 
-## Neon Pixel Harbor
+## Neon Pixel Harbor · `hyperlight`
 
 [![Neon Pixel Harbor](../images/hyperlight.jpg)](https://neta.art/app/3d-skill-book?lang=en&model=hyperlight)
 
-[View in 3D](https://neta.art/app/3d-skill-book?lang=en&model=hyperlight) · 热烈 / 神秘 / 高饱和 / 夜景
+[View in 3D](https://neta.art/app/3d-skill-book?lang=en&model=hyperlight) · Vibrant / Mysterious / High saturation / Night
 
-Inspiration：《Hyper Light Drifter》
+Inspiration: 《Hyper Light Drifter》
 
 <details>
-<summary>Copy prompt (Chinese)</summary>
+<summary>Show English prompt · Copy from the code block</summary>
 
 ```text
-请交付一个可直接运行的 HTML，用 Three.js 实现可自由环视的「霓虹像素海港」。固定库版本，程序生成几何与材质，不依赖本地素材。若附参考图，只用它校对构图与光色，不能把图片当作岛屿或背景贴片。
+Deliver a single runnable HTML file implementing “Neon Pixel Harbor” as a freely orbitable Three.js scene. Pin library versions, generate geometry and materials procedurally and require no local assets. Use any reference image only to check composition, color and lighting, never as a flat island or backdrop.
 
-【首帧目标】
-从海上斜看钟楼小岛。前景小船和码头引向石阶，中景钟楼是视觉中心，远山衬出塔尖。像素与复古成像，突出十六色、桃红树、断拱遗迹。先渲染到低分辨率缓冲区，再用最近邻放大。限制色阶，用有序抖动衔接明暗。水面高光以短像素簇逐帧闪动，保持钟面可辨。
-高饱和，夜景，热烈、神秘。材质与环境起始色：天空 #453775，雾 #FF8796，远山 #393261，水 #254B76，阴影 #171632，亮部 #4CE4E7。成图明暗对照色：#19456D、#8E3674、#F14E8B、#35E2DE、#F0F6F9。
+【First frame】
+View the clocktower island obliquely from the sea. A foreground boat and pier lead to stone steps. Center attention on the midground clocktower, with distant mountains behind its spire. Style: Pixel and retro rendering. Emphasize 16 colors · Pink trees · Ruined arches. Render into a low-resolution buffer and upscale with nearest-neighbor filtering. Limit tonal levels and bridge them with ordered dithering. Flicker small pixel clusters on the water while keeping the clock legible.
+High saturation, Night, Vibrant, Mysterious. Starting colors for materials and environment: sky #453775, fog #FF8796, distant peaks #393261, water #254B76, shadow #171632, highlights #4CE4E7. Final value and color references: #19456D, #8E3674, #F14E8B, #35E2DE, #F0F6F9.
 
-【先搭白模，锁定比例】
-Y 轴向上，海面 y=0。沿角度 t 取岛岸半径 r=5.3+0.23sin(3t+0.24)+0.153cos(6t)+0.106sin(11t)，岸线 (x,z)=(r cos t,0.823r sin t)。中央抬高，边缘做岩石断面。主塔轴心 (x,z)=(-0.94,-1.53)，钟面中心约 (-0.94,5.242,-0.179)，朝 +Z。分件建出石基、塔身、檐口、尖顶、钟盘和指针。沿 +Z 留出下行台阶，码头向前延至 z≈7，低房和树丛分列两侧，不挡钟面。
+【Blockout and proportions】
+Use Y up and sea level y=0. At angle t use island radius r=5.3+0.23sin(3t+0.24)+0.153cos(6t)+0.106sin(11t) and shoreline (x,z)=(r cos t,0.823r sin t). Raise the center and expose rocky cuts at the edge. Place the tower axis at (x,z)=(-0.94,-1.53), with the clock center near (-0.94,5.242,-0.179) facing +Z. Build the stone base, shaft, cornice, spire, dial and hands separately. Leave descending steps along +Z. Extend the pier forward to z≈7. Flank it with low houses and shrubs without blocking the clock.
 
-【竖屏相机起点】
-透视相机 near=0.08、far=240。令 q=视口宽/高，垂直视角为 2×atan(tan(17°)×max(1,0.75/q))，转为度数传入。目标 P=(0,4.16,1.62)，方位 a=0.255、仰角 b=0.317（弧度），距离 D=max(18.25,14.93/max(0.75,q))×1.225/0.612。机位 P+D×(sin(a)cos(b),sin(b),cos(a)cos(b))，看向 P。竖屏 setViewOffset(w,h,0,round(0.037h),w,h)。先保证塔尖与前景船完整，再微调距离。
+【Portrait camera】
+Perspective camera: near=0.08, far=240. Let q=viewport width/height. Set vertical FOV to 2×atan(tan(17°)×max(1,0.75/q)), converted to degrees before passing it to the camera. Target P=(0,4.16,1.62), azimuth a=0.255, elevation b=0.317 (radians), distance D=max(18.25,14.93/max(0.75,q))×1.225/0.612. Position the camera at P+D×(sin(a)cos(b),sin(b),cos(a)cos(b)), looking at P. In portrait use setViewOffset(w,h,0,round(0.037h),w,h). Keep the entire spire and foreground boat in frame before fine-tuning the distance.
 
-【着色与运动建议】
-按视口等比例缩小离屏缓冲，关闭 mipmap，以 NearestFilter 放大；抖动矩阵对齐低分辨率网格，移动时检查像素边界。用镜像相机把岸上景物画入半分辨率纹理，反射时排除水面自身。两层错速波纹横向扰动反射，船体随波轻微起伏。固定随机种子，动画使用秒计时。单指拖动环视、双指或滚轮缩放；调整窗口时重算投影。重复构件用实例化，限制像素比，画面无文字按钮。
+【Shading and motion】
+Scale down an offscreen buffer at the viewport aspect ratio. Disable mipmaps and upscale with NearestFilter. Align dithering to the low-resolution grid and check pixel edges in motion. Use a mirrored camera to render shore objects to a half-resolution texture, excluding the water itself. Distort reflections laterally with two ripple layers at different speeds. Let the boat bob gently. Fix the random seed and time animation in seconds. Support one-finger orbit and pinch or wheel zoom. Recompute projection on resize. Instance repeated geometry, limit pixel ratio and keep text and buttons out of frame.
 
-【对照验收】
-桃红树冠与断拱共用一套有限的色阶。最亮的青色留给水面和墙角，废墟因此多了一层电子光泽。
-在 390×844 首帧核对上述特征，再旋转 90° 检查背面、遮挡和倒影。若不符，先改机位与轮廓，再调光色，最后加细节。输出完整代码，不省略着色器或交互逻辑。
+【Visual checks】
+Pink crowns and ruined arches share a limited palette. Reserve the brightest cyan for water and wall corners to give the ruins an electronic sheen.
+Check these features in the first frame at 390×844. Orbit 90° to inspect the back, occlusion and reflections. Correct camera and silhouettes first, then light and color, and details last. Output complete code including shaders and interaction logic.
 ```
 
 </details>
 
 <a name="works-gameboy"></a>
 
-## Four-Color Handheld
+## Four-Color Handheld · `works-gameboy`
 
 [![Four-Color Handheld](../images/works-gameboy.jpg)](https://neta.art/app/3d-skill-book?lang=en&model=works-gameboy)
 
-[View in 3D](https://neta.art/app/3d-skill-book?lang=en&model=works-gameboy) · 怀旧 / 俏皮 / 单色 / 限色 / 日光
+[View in 3D](https://neta.art/app/3d-skill-book?lang=en&model=works-gameboy) · Nostalgic / Playful / Monochrome or limited palette / Daylight
 
-Inspiration：《Game Boy DMG-01 · 解剖图鉴》
+Inspiration: 《Game Boy DMG-01 · 解剖图鉴》
 
 <details>
-<summary>Copy prompt (Chinese)</summary>
+<summary>Show English prompt · Copy from the code block</summary>
 
 ```text
-请交付一个可直接运行的 HTML，用 Three.js 实现可自由环视的「掌机四色」。固定库版本，程序生成几何与材质，不依赖本地素材。若附参考图，只用它校对构图与光色，不能把图片当作岛屿或背景贴片。
+Deliver a single runnable HTML file implementing “Four-Color Handheld” as a freely orbitable Three.js scene. Pin library versions, generate geometry and materials procedurally and require no local assets. Use any reference image only to check composition, color and lighting, never as a flat island or backdrop.
 
-【首帧目标】
-从海上斜看钟楼小岛。前景小船和码头引向石阶，中景钟楼是视觉中心，远山衬出塔尖。像素与复古成像，突出豆绿四阶、点阵。先渲染到低分辨率缓冲区，再用最近邻放大。限制色阶，用有序抖动衔接明暗。水面高光以短像素簇逐帧闪动，保持钟面可辨。
-单色 / 限色，日光，怀旧、俏皮。材质与环境起始色：阴影 #163B35，亮部 #D8E5A7，强调色 #40775B，海水 #97B96B，天空 #D8E5A7。成图明暗对照色：#163429、#517443、#6F914A、#9BBD4D、#E7F594。
+【First frame】
+View the clocktower island obliquely from the sea. A foreground boat and pier lead to stone steps. Center attention on the midground clocktower, with distant mountains behind its spire. Style: Pixel and retro rendering. Emphasize Four greens · Dot grid. Render into a low-resolution buffer and upscale with nearest-neighbor filtering. Limit tonal levels and bridge them with ordered dithering. Flicker small pixel clusters on the water while keeping the clock legible.
+Monochrome or limited palette, Daylight, Nostalgic, Playful. Starting colors for materials and environment: shadow #163B35, highlights #D8E5A7, accent #40775B, sea #97B96B, sky #D8E5A7. Final value and color references: #163429, #517443, #6F914A, #9BBD4D, #E7F594.
 
-【先搭白模，锁定比例】
-Y 轴向上，海面 y=0。沿角度 t 取岛岸半径 r=5.3+0.23sin(3t+0.24)+0.153cos(6t)+0.106sin(11t)，岸线 (x,z)=(r cos t,0.823r sin t)。中央抬高，边缘做岩石断面。主塔轴心 (x,z)=(-0.94,-1.53)，钟面中心约 (-0.94,5.242,-0.179)，朝 +Z。分件建出石基、塔身、檐口、尖顶、钟盘和指针。沿 +Z 留出下行台阶，码头向前延至 z≈7，低房和树丛分列两侧，不挡钟面。
+【Blockout and proportions】
+Use Y up and sea level y=0. At angle t use island radius r=5.3+0.23sin(3t+0.24)+0.153cos(6t)+0.106sin(11t) and shoreline (x,z)=(r cos t,0.823r sin t). Raise the center and expose rocky cuts at the edge. Place the tower axis at (x,z)=(-0.94,-1.53), with the clock center near (-0.94,5.242,-0.179) facing +Z. Build the stone base, shaft, cornice, spire, dial and hands separately. Leave descending steps along +Z. Extend the pier forward to z≈7. Flank it with low houses and shrubs without blocking the clock.
 
-【竖屏相机起点】
-透视相机 near=0.08、far=240。令 q=视口宽/高，垂直视角为 2×atan(tan(17°)×max(1,0.75/q))，转为度数传入。目标 P=(0,4.16,1.62)，方位 a=0.255、仰角 b=0.428（弧度），距离 D=max(18.25,14.93/max(0.75,q))×1.225/0.612。机位 P+D×(sin(a)cos(b),sin(b),cos(a)cos(b))，看向 P。竖屏 setViewOffset(w,h,0,round(0.037h),w,h)。先保证塔尖与前景船完整，再微调距离。
+【Portrait camera】
+Perspective camera: near=0.08, far=240. Let q=viewport width/height. Set vertical FOV to 2×atan(tan(17°)×max(1,0.75/q)), converted to degrees before passing it to the camera. Target P=(0,4.16,1.62), azimuth a=0.255, elevation b=0.428 (radians), distance D=max(18.25,14.93/max(0.75,q))×1.225/0.612. Position the camera at P+D×(sin(a)cos(b),sin(b),cos(a)cos(b)), looking at P. In portrait use setViewOffset(w,h,0,round(0.037h),w,h). Keep the entire spire and foreground boat in frame before fine-tuning the distance.
 
-【着色与运动建议】
-按视口等比例缩小离屏缓冲，关闭 mipmap，以 NearestFilter 放大；抖动矩阵对齐低分辨率网格，移动时检查像素边界。用镜像相机把岸上景物画入半分辨率纹理，反射时排除水面自身。两层错速波纹横向扰动反射，船体随波轻微起伏。固定随机种子，动画使用秒计时。单指拖动环视、双指或滚轮缩放；调整窗口时重算投影。重复构件用实例化，限制像素比，画面无文字按钮。
+【Shading and motion】
+Scale down an offscreen buffer at the viewport aspect ratio. Disable mipmaps and upscale with NearestFilter. Align dithering to the low-resolution grid and check pixel edges in motion. Use a mirrored camera to render shore objects to a half-resolution texture, excluding the water itself. Distort reflections laterally with two ripple layers at different speeds. Let the boat bob gently. Fix the random seed and time animation in seconds. Support one-finger orbit and pinch or wheel zoom. Recompute projection on resize. Instance repeated geometry, limit pixel ratio and keep text and buttons out of frame.
 
-【对照验收】
-四档豆绿从浅到深排开，最深的一档只用来压住轮廓。交错的小点让水面在有限的灰阶里也能闪动。
-在 390×844 首帧核对上述特征，再旋转 90° 检查背面、遮挡和倒影。若不符，先改机位与轮廓，再调光色，最后加细节。输出完整代码，不省略着色器或交互逻辑。
+【Visual checks】
+Arrange four pea greens from light to dark, reserving the darkest for outlines. Staggered dots make the water shimmer within a limited value range.
+Check these features in the first frame at 390×844. Orbit 90° to inspect the back, occlusion and reflections. Correct camera and silhouettes first, then light and color, and details last. Output complete code including shaders and interaction logic.
+```
+
+</details>
+
+<a name="starbell-15"></a>
+
+## Pixel Skybridge · `starbell-15`
+
+[![Pixel Skybridge](../images/starbell-15.webp)](https://neta.art/app/3d-skill-book?lang=en&model=starbell-15)
+
+[View in 3D](https://neta.art/app/3d-skill-book?lang=en&model=starbell-15) · Architecture / Live 3D / Natural colors / Daylight
+
+Inspiration: jiyuan · 星铃屿 15 · 建筑重构 · V2
+
+<details>
+<summary>Show English prompt · Copy from the code block</summary>
+
+```text
+Design an orbitable Three.js clocktower scene based on “Pixel Skybridge” from Starbell Island. This prompt describes the finished scene, not the original generation instructions.
+
+【Composition】
+Tiered red-tiled pavilions rise on floating rocks. A narrow suspension bridge reaches toward the horizon. Stair-step the edges of cyan clouds in pixels.
+
+【Color and light】
+Style: Pixel and retro rendering. Main lighting: Daylight. Colors sampled from the reference: #493F50, #92876A, #7CB1C4, #82B0C6, #91D1D5. Reserve the clearest shapes for the subject and simplify distant layers.
+
+【Space and interaction】
+Model the foreground, clocktower and background separately so they occlude each other correctly as the camera orbits. Support drag to orbit and pinch or scroll to zoom. Preserve the main silhouette when the viewport changes. Share geometry and materials across static parts. Pause rendering offscreen.
+```
+
+</details>
+
+<a name="starbell-26"></a>
+
+## Brick Cloud Islands · `starbell-26`
+
+[![Brick Cloud Islands](../images/starbell-26.webp)](https://neta.art/app/3d-skill-book?lang=en&model=starbell-26)
+
+[View in 3D](https://neta.art/app/3d-skill-book?lang=en&model=starbell-26) · Scene study / Live 3D / Natural colors / Daylight
+
+Inspiration: jiyuan · 星铃屿 26 · 场景实验
+
+<details>
+<summary>Show English prompt · Copy from the code block</summary>
+
+```text
+Design an orbitable Three.js clocktower scene based on “Brick Cloud Islands” from Starbell Island. This prompt describes the finished scene, not the original generation instructions.
+
+【Composition】
+Under a blue-violet sky, brick houses, clouds and crowns have crisp pixel edges. Tiny white flecks cover the sea.
+
+【Color and light】
+Style: Pixel and retro rendering. Main lighting: Daylight. Colors sampled from the reference: #585253, #339ACF, #51A1E4, #A2AEFC, #C0C5BB. Reserve the clearest shapes for the subject and simplify distant layers.
+
+【Space and interaction】
+Model the foreground, clocktower and background separately so they occlude each other correctly as the camera orbits. Support drag to orbit and pinch or scroll to zoom. Preserve the main silhouette when the viewport changes. Share geometry and materials across static parts. Pause rendering offscreen.
+```
+
+</details>
+
+<a name="starbell-39"></a>
+
+## Pixel Bay · `starbell-39`
+
+[![Pixel Bay](../images/starbell-39.webp)](https://neta.art/app/3d-skill-book?lang=en&model=starbell-39)
+
+[View in 3D](https://neta.art/app/3d-skill-book?lang=en&model=starbell-39) · Parallel worlds / Live 3D / Natural colors / Daylight
+
+Inspiration: jiyuan · 星铃屿 39 · 平行世界 · V3
+
+<details>
+<summary>Show English prompt · Copy from the code block</summary>
+
+```text
+Design an orbitable Three.js clocktower scene based on “Pixel Bay” from Starbell Island. This prompt describes the finished scene, not the original generation instructions.
+
+【Composition】
+Look obliquely down into a brown harbor. Pixel-cut edges define red-roofed houses, wooden bridges and rocks. Dark water sets off the warm shore.
+
+【Color and light】
+Style: Pixel and retro rendering. Main lighting: Daylight. Colors sampled from the reference: #192835, #1C5158, #615437, #A25B4B, #B1B183. Reserve the clearest shapes for the subject and simplify distant layers.
+
+【Space and interaction】
+Model the foreground, clocktower and background separately so they occlude each other correctly as the camera orbits. Support drag to orbit and pinch or scroll to zoom. Preserve the main silhouette when the viewport changes. Share geometry and materials across static parts. Pause rendering offscreen.
 ```
 
 </details>

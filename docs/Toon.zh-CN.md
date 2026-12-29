@@ -1,12 +1,12 @@
 [← 首页](../README.zh-CN.md)
 
-# 卡通渲染 (13)
+# 卡通渲染 (17)
 
-[宝石浅湾](#works-slack) · [厚墨线手绘漫画](#hades) · [节奏漫画赛璐璐](#hifirush) · [橡皮管动画](#rubber) · [赛璐璐海浪](#works-inktide) · [双色版画](#lab-twotone) · [水彩赛璐璐原野](#botw) · [晴空飞行节](#sky-regatta) · [冲浪漫画](#surf) · [强色漫画](#bold) · [皮克斯式电影卡通](#ittakestwo) · [夸张怪诞卡通](#psychonauts) · [赛璐璐](#cel)
+[宝石浅湾](#works-slack) · [厚墨线手绘漫画](#hades) · [节奏漫画赛璐璐](#hifirush) · [橡皮管动画](#rubber) · [赛璐璐海浪](#works-inktide) · [双色版画](#lab-twotone) · [水彩赛璐璐原野](#botw) · [晴空飞行节](#sky-regatta) · [冲浪漫画](#surf) · [强色漫画](#bold) · [皮克斯式电影卡通](#ittakestwo) · [夸张怪诞卡通](#psychonauts) · [赛璐璐 · cel](#cel) · [赛璐璐 · starbell-01](#starbell-01) · [美漫印刷](#starbell-03) · [橘汽水天文馆](#starbell-10) · [泡泡镇广场](#starbell-35)
 
 <a name="works-slack"></a>
 
-## 宝石浅湾
+## 宝石浅湾 · `works-slack`
 
 [![宝石浅湾](../images/works-slack.jpg)](https://neta.art/app/3d-skill-book?lang=zh-CN&model=works-slack)
 
@@ -42,7 +42,7 @@ Y 轴向上，海面 y=0。沿角度 t 取岛岸半径 r=5.3+0.23sin(3t+0.24)+0.
 
 <a name="hades"></a>
 
-## 厚墨线手绘漫画
+## 厚墨线手绘漫画 · `hades`
 
 [![厚墨线手绘漫画](../images/hades.jpg)](https://neta.art/app/3d-skill-book?lang=zh-CN&model=hades)
 
@@ -78,7 +78,7 @@ Y 轴向上，海面 y=0。沿角度 t 取岛岸半径 r=5.3+0.23sin(3t+0.24)+0.
 
 <a name="hifirush"></a>
 
-## 节奏漫画赛璐璐
+## 节奏漫画赛璐璐 · `hifirush`
 
 [![节奏漫画赛璐璐](../images/hifirush.jpg)](https://neta.art/app/3d-skill-book?lang=zh-CN&model=hifirush)
 
@@ -114,7 +114,7 @@ Y 轴向上，海面 y=0。沿角度 t 取岛岸半径 r=5.3+0.23sin(3t+0.24)+0.
 
 <a name="rubber"></a>
 
-## 橡皮管动画
+## 橡皮管动画 · `rubber`
 
 [![橡皮管动画](../images/rubber.jpg)](https://neta.art/app/3d-skill-book?lang=zh-CN&model=rubber)
 
@@ -150,7 +150,7 @@ Y 轴向上，海面 y=0。沿角度 t 取岛岸半径 r=5.3+0.23sin(3t+0.24)+0.
 
 <a name="works-inktide"></a>
 
-## 赛璐璐海浪
+## 赛璐璐海浪 · `works-inktide`
 
 [![赛璐璐海浪](../images/works-inktide.jpg)](https://neta.art/app/3d-skill-book?lang=zh-CN&model=works-inktide)
 
@@ -186,7 +186,7 @@ Y 轴向上，海面 y=0。沿角度 t 取岛岸半径 r=5.3+0.23sin(3t+0.24)+0.
 
 <a name="lab-twotone"></a>
 
-## 双色版画
+## 双色版画 · `lab-twotone`
 
 [![双色版画](../images/lab-twotone.jpg)](https://neta.art/app/3d-skill-book?lang=zh-CN&model=lab-twotone)
 
@@ -222,7 +222,7 @@ Y 轴向上，海面 y=0。沿角度 t 取岛岸半径 r=5.3+0.23sin(3t+0.24)+0.
 
 <a name="botw"></a>
 
-## 水彩赛璐璐原野
+## 水彩赛璐璐原野 · `botw`
 
 [![水彩赛璐璐原野](../images/botw.jpg)](https://neta.art/app/3d-skill-book?lang=zh-CN&model=botw)
 
@@ -258,7 +258,7 @@ Y 轴向上，海面 y=0。沿角度 t 取岛岸半径 r=5.3+0.23sin(3t+0.24)+0.
 
 <a name="sky-regatta"></a>
 
-## 晴空飞行节
+## 晴空飞行节 · `sky-regatta`
 
 [![晴空飞行节](../images/sky-regatta.jpg)](https://neta.art/app/3d-skill-book?lang=zh-CN&model=sky-regatta)
 
@@ -294,7 +294,7 @@ Y 轴向上，海面 y=0。沿角度 t 取岛岸半径 r=5.3+0.23sin(3t+0.24)+0.
 
 <a name="surf"></a>
 
-## 冲浪漫画
+## 冲浪漫画 · `surf`
 
 [![冲浪漫画](../images/surf.jpg)](https://neta.art/app/3d-skill-book?lang=zh-CN&model=surf)
 
@@ -330,7 +330,7 @@ Y 轴向上，海面 y=0。沿角度 t 取岛岸半径 r=5.3+0.23sin(3t+0.24)+0.
 
 <a name="bold"></a>
 
-## 强色漫画
+## 强色漫画 · `bold`
 
 [![强色漫画](../images/bold.jpg)](https://neta.art/app/3d-skill-book?lang=zh-CN&model=bold)
 
@@ -366,7 +366,7 @@ Y 轴向上，海面 y=0。沿角度 t 取岛岸半径 r=5.3+0.23sin(3t+0.24)+0.
 
 <a name="ittakestwo"></a>
 
-## 皮克斯式电影卡通
+## 皮克斯式电影卡通 · `ittakestwo`
 
 [![皮克斯式电影卡通](../images/ittakestwo.jpg)](https://neta.art/app/3d-skill-book?lang=zh-CN&model=ittakestwo)
 
@@ -402,7 +402,7 @@ Y 轴向上，海面 y=0。沿角度 t 取岛岸半径 r=5.3+0.23sin(3t+0.24)+0.
 
 <a name="psychonauts"></a>
 
-## 夸张怪诞卡通
+## 夸张怪诞卡通 · `psychonauts`
 
 [![夸张怪诞卡通](../images/psychonauts.jpg)](https://neta.art/app/3d-skill-book?lang=zh-CN&model=psychonauts)
 
@@ -438,7 +438,7 @@ Y 轴向上，海面 y=0。沿角度 t 取岛岸半径 r=5.3+0.23sin(3t+0.24)+0.
 
 <a name="cel"></a>
 
-## 赛璐璐
+## 赛璐璐 · `cel`
 
 [![赛璐璐](../images/cel.jpg)](https://neta.art/app/3d-skill-book?lang=zh-CN&model=cel)
 
@@ -468,6 +468,118 @@ Y 轴向上，海面 y=0。沿角度 t 取岛岸半径 r=5.3+0.23sin(3t+0.24)+0.
 【对照验收】
 塔身从亮面直接跳到阴影，中间几乎没有过渡。屋顶、水面和树冠各自保留大块颜色，缩小也看得清轮廓。
 在 390×844 首帧核对上述特征，再旋转 90° 检查背面、遮挡和倒影。若不符，先改机位与轮廓，再调光色，最后加细节。输出完整代码，不省略着色器或交互逻辑。
+```
+
+</details>
+
+<a name="starbell-01"></a>
+
+## 赛璐璐 · `starbell-01`
+
+[![赛璐璐](../images/starbell-01.webp)](https://neta.art/app/3d-skill-book?lang=zh-CN&model=starbell-01)
+
+[旋转查看](https://neta.art/app/3d-skill-book?lang=zh-CN&model=starbell-01) · 渲染与几何 / 实时 3D / 自然色 / 日光
+
+灵感来源：jiyuan · 星铃屿 01 · 渲染与几何
+
+<details>
+<summary>展开后点击代码块右上角复制</summary>
+
+```text
+参照《星铃屿》的实时场景「赛璐璐」，设计一个可环视的 Three.js 钟楼场景。以下提示词根据成片整理，并非原始指令。
+
+【首帧构图】
+晴空白云压在碧海之上，樱粉色树冠围住红顶钟楼，明暗分成干净的大色块。
+
+【色彩与光照】
+采用卡通渲染，光照以日光为主。参考图取色：#5F6367、#1FA2C6、#B2A4A4、#69C5FB、#E8F5FA。把最清晰的形状留在主体，远景简化层次。
+
+【空间与交互】
+前景、钟楼和背景分开建模，保留转动时的遮挡关系。支持拖动环视、双指或滚轮缩放；视口变化时保留主要轮廓。静态零件共用几何和材质，离屏暂停渲染。
+```
+
+</details>
+
+<a name="starbell-03"></a>
+
+## 美漫印刷 · `starbell-03`
+
+[![美漫印刷](../images/starbell-03.webp)](https://neta.art/app/3d-skill-book?lang=zh-CN&model=starbell-03)
+
+[旋转查看](https://neta.art/app/3d-skill-book?lang=zh-CN&model=starbell-03) · 渲染与几何 / 实时 3D / 自然色 / 黄昏暖光
+
+灵感来源：jiyuan · 星铃屿 03 · 渲染与几何 · V2
+
+<details>
+<summary>展开后点击代码块右上角复制</summary>
+
+```text
+参照《星铃屿》的实时场景「美漫印刷」，设计一个可环视的 Three.js 钟楼场景。以下提示词根据成片整理，并非原始指令。
+
+【首帧构图】
+金色大日落在塔尖后方，横向半调线切开紫红天空，鲜艳屋顶与蓝色水面互相衬托。
+
+【色彩与光照】
+采用卡通渲染，光照以黄昏暖光为主。参考图取色：#333869、#31588D、#B35686、#3994AD、#E7B893。把最清晰的形状留在主体，远景简化层次。
+
+【空间与交互】
+前景、钟楼和背景分开建模，保留转动时的遮挡关系。支持拖动环视、双指或滚轮缩放；视口变化时保留主要轮廓。静态零件共用几何和材质，离屏暂停渲染。
+```
+
+</details>
+
+<a name="starbell-10"></a>
+
+## 橘汽水天文馆 · `starbell-10`
+
+[![橘汽水天文馆](../images/starbell-10.webp)](https://neta.art/app/3d-skill-book?lang=zh-CN&model=starbell-10)
+
+[旋转查看](https://neta.art/app/3d-skill-book?lang=zh-CN&model=starbell-10) · 主题小岛 / 实时 3D / 自然色 / 日光
+
+灵感来源：jiyuan · 星铃屿 10 · 主题小岛
+
+<details>
+<summary>展开后点击代码块右上角复制</summary>
+
+```text
+参照《星铃屿》的实时场景「橘汽水天文馆」，设计一个可环视的 Three.js 钟楼场景。以下提示词根据成片整理，并非原始指令。
+
+【首帧构图】
+橙白条纹穹顶与巨大望远镜构成偏心轮廓，背景是干净的汽水蓝。
+
+【色彩与光照】
+采用卡通渲染，光照以日光为主。参考图取色：#29445B、#D9552D、#07D4E2、#F2A35C、#F6F3E4。把最清晰的形状留在主体，远景简化层次。
+
+【空间与交互】
+前景、钟楼和背景分开建模，保留转动时的遮挡关系。支持拖动环视、双指或滚轮缩放；视口变化时保留主要轮廓。静态零件共用几何和材质，离屏暂停渲染。
+```
+
+</details>
+
+<a name="starbell-35"></a>
+
+## 泡泡镇广场 · `starbell-35`
+
+[![泡泡镇广场](../images/starbell-35.webp)](https://neta.art/app/3d-skill-book?lang=zh-CN&model=starbell-35)
+
+[旋转查看](https://neta.art/app/3d-skill-book?lang=zh-CN&model=starbell-35) · 场景实验 / 实时 3D / 自然色 / 日光
+
+灵感来源：jiyuan · 星铃屿 35 · 场景实验
+
+<details>
+<summary>展开后点击代码块右上角复制</summary>
+
+```text
+参照《星铃屿》的实时场景「泡泡镇广场」，设计一个可环视的 Three.js 钟楼场景。以下提示词根据成片整理，并非原始指令。
+
+【首帧构图】
+青蓝浅水围住一圈粉彩房屋，圆鼓鼓的穹顶和糖果树围绕小广场展开。
+
+【色彩与光照】
+采用卡通渲染，光照以日光为主。参考图取色：#B46A53、#51B2AF、#63DAE3、#D7CA9B、#D7F3EE。把最清晰的形状留在主体，远景简化层次。
+
+【空间与交互】
+前景、钟楼和背景分开建模，保留转动时的遮挡关系。支持拖动环视、双指或滚轮缩放；视口变化时保留主要轮廓。静态零件共用几何和材质，离屏暂停渲染。
 ```
 
 </details>

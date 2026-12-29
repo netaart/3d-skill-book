@@ -2,11 +2,13 @@
 
 # 3D Skill Book
 
-[![Stars](https://img.shields.io/github/stars/netaart/3d-skill-book?style=social&label=Stars)](https://github.com/netaart/3d-skill-book) ![Prompts](https://img.shields.io/badge/prompts-100-16796c) ![Three.js](https://img.shields.io/badge/Three.js-WebGL2-222222)
+[![Stars](https://img.shields.io/github/stars/netaart/3d-skill-book?style=social&label=Stars)](https://github.com/netaart/3d-skill-book) ![Scenes](https://img.shields.io/badge/scenes-165-16796c) ![Three.js](https://img.shields.io/badge/Three.js-WebGL2-222222)
 
-[Chinese edition](README.zh-CN.md) · [Live gallery](https://neta.art/app/3d-skill-book?lang=en) · [Prompt data](prompts.json) · [Contribute](CONTRIBUTING.md)
+[Chinese edition](README.zh-CN.md) · [Live gallery](https://neta.art/app/3d-skill-book?lang=en) · [Prompt data](prompts.en.json) · [Contribute](CONTRIBUTING.md)
 
-One clocktower island, 100 ways to render it in Three.js. Each Chinese prompt describes the camera, geometry, materials and what to check in the first frame.
+Explore 165 orbitable Three.js scenes, from bold ink to paper craft. All 150 distinct prompts are available in English and Chinese. 15 Starbell entries reuse the prompts of their matching clocktower scenes.
+
+[English JSON](prompts.en.json) · [Chinese JSON](prompts.json) · [CC BY 4.0 / MIT](LICENSE)
 
 ## Featured · Click a preview for its prompt
 
@@ -24,13 +26,13 @@ Miniature Island | A Belated Sunday | Firefly Forest
 
 Style | Count | Examples
 ---|---:|---
-[Toon](docs/Toon.md) | 13 | Jewel Cove · Bold Ink Comics · Rhythmic Cel Shading
-[Painterly](docs/Painterly.md) | 14 | Belle Époque Fantasy in Oils · Starry Night · Autumn Maples in Ink
-[Materials](docs/Materials.md) | 20 | Ice Crystals · Snow Globe · Honey Roll Lantern Island
-[Lighting](docs/Lighting.md) | 27 | Rainy Forest Thriller · Cool Gray Silhouettes · Layered Glow
-[Retro](docs/Retro.md) | 9 | Neon Pixels · Chunky Pixels · Pixel Art in 3D
-[Geometry](docs/Geometry.md) | 9 | Brutalism · Jazz in Black, White and Gold · Vector Light Painting
-[Linework](docs/Linework.md) | 8 | Copperplate Engraving · Black-Figure Pottery · Lake District Travel Print
+[Toon](docs/Toon.md) | 17 | Jewel Cove · Bold Ink Comics · Rhythmic Cel Shading
+[Painterly](docs/Painterly.md) | 27 | Belle Époque Fantasy in Oils · Starry Night · Autumn Maples in Ink
+[Materials](docs/Materials.md) | 34 | Ice Crystals · Snow Globe · Honey Roll Lantern Island
+[Lighting](docs/Lighting.md) | 49 | Rainy Forest Thriller · Cool Gray Silhouettes · Layered Glow
+[Retro](docs/Retro.md) | 12 | Neon Pixels · Chunky Pixels · Pixel Art in 3D
+[Geometry](docs/Geometry.md) | 15 | Brutalism · Jazz in Black, White and Gold · Vector Light Painting
+[Linework](docs/Linework.md) | 11 | Copperplate Engraving · Black-Figure Pottery · Lake District Travel Print
 
 ## How to use
 
@@ -42,4 +44,4 @@ Style | Count | Examples
 
 Thanks to Xixi and the creators credited in each entry. This collection includes prompts and previews, not the player or models.
 
-Review draft. No redistribution license granted yet.
+Prompts, translations, previews and documentation: [CC BY 4.0](LICENSE). Original build tools: [MIT](tools/LICENSE). Retain entry credits and indicate changes. Third-party source works and trademarks are excluded.

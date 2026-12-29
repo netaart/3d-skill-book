@@ -1,12 +1,12 @@
 [← 首页](../README.zh-CN.md)
 
-# 线稿与版画 (8)
+# 线稿与版画 (11)
 
-[铜版画](#etch) · [黑绘陶器](#pottery) · [湖区旅行版画](#travel) · [蓝白线描漫画](#lab-blueink) · [哥特装饰线稿](#gothic) · [金色田野线描](#field) · [彩灯小犬](#pencil) · [中世纪手抄本](#manuscript)
+[铜版画](#etch) · [黑绘陶器](#pottery) · [湖区旅行版画](#travel) · [蓝白线描漫画](#lab-blueink) · [哥特装饰线稿](#gothic) · [金色田野线描](#field) · [彩灯小犬 · pencil](#pencil) · [中世纪手抄本](#manuscript) · [弯月斜街](#starbell-12) · [白城负片](#starbell-33) · [彩灯小犬 · starbell-59](#starbell-59)
 
 <a name="etch"></a>
 
-## 铜版画
+## 铜版画 · `etch`
 
 [![铜版画](../images/etch.jpg)](https://neta.art/app/3d-skill-book?lang=zh-CN&model=etch)
 
@@ -42,7 +42,7 @@ Y 轴向上，海面 y=0。沿角度 t 取岛岸半径 r=5.3+0.23sin(3t+0.24)+0.
 
 <a name="pottery"></a>
 
-## 黑绘陶器
+## 黑绘陶器 · `pottery`
 
 [![黑绘陶器](../images/pottery.jpg)](https://neta.art/app/3d-skill-book?lang=zh-CN&model=pottery)
 
@@ -78,7 +78,7 @@ Y 轴向上，海面 y=0。沿角度 t 取岛岸半径 r=5.3+0.23sin(3t+0.24)+0.
 
 <a name="travel"></a>
 
-## 湖区旅行版画
+## 湖区旅行版画 · `travel`
 
 [![湖区旅行版画](../images/travel.jpg)](https://neta.art/app/3d-skill-book?lang=zh-CN&model=travel)
 
@@ -114,7 +114,7 @@ Y 轴向上，海面 y=0。沿角度 t 取岛岸半径 r=5.3+0.23sin(3t+0.24)+0.
 
 <a name="lab-blueink"></a>
 
-## 蓝白线描漫画
+## 蓝白线描漫画 · `lab-blueink`
 
 [![蓝白线描漫画](../images/lab-blueink.jpg)](https://neta.art/app/3d-skill-book?lang=zh-CN&model=lab-blueink)
 
@@ -150,7 +150,7 @@ Y 轴向上，海面 y=0。沿角度 t 取岛岸半径 r=5.3+0.23sin(3t+0.24)+0.
 
 <a name="gothic"></a>
 
-## 哥特装饰线稿
+## 哥特装饰线稿 · `gothic`
 
 [![哥特装饰线稿](../images/gothic.jpg)](https://neta.art/app/3d-skill-book?lang=zh-CN&model=gothic)
 
@@ -186,7 +186,7 @@ Y 轴向上，海面 y=0。沿角度 t 取岛岸半径 r=5.3+0.23sin(3t+0.24)+0.
 
 <a name="field"></a>
 
-## 金色田野线描
+## 金色田野线描 · `field`
 
 [![金色田野线描](../images/field.jpg)](https://neta.art/app/3d-skill-book?lang=zh-CN&model=field)
 
@@ -222,7 +222,7 @@ Y 轴向上，海面 y=0。沿角度 t 取岛岸半径 r=5.3+0.23sin(3t+0.24)+0.
 
 <a name="pencil"></a>
 
-## 彩灯小犬
+## 彩灯小犬 · `pencil`
 
 [![彩灯小犬](../images/pencil.jpg)](https://neta.art/app/3d-skill-book?lang=zh-CN&model=pencil)
 
@@ -253,7 +253,7 @@ Y 轴向上，海面 y=0。沿角度 t 取岛岸半径 r=5.3+0.23sin(3t+0.24)+0.
 
 <a name="manuscript"></a>
 
-## 中世纪手抄本
+## 中世纪手抄本 · `manuscript`
 
 [![中世纪手抄本](../images/manuscript.jpg)](https://neta.art/app/3d-skill-book?lang=zh-CN&model=manuscript)
 
@@ -283,6 +283,93 @@ Y 轴向上，海面 y=0。沿角度 t 取岛岸半径 r=5.3+0.23sin(3t+0.24)+0.
 【对照验收】
 群青色海面衬着金箔般的屋瓦，朱砂只落在少数转角。小岛像一枚绘在手抄本页边的装饰首字母。
 在 390×844 首帧核对上述特征，再旋转 90° 检查背面、遮挡和倒影。若不符，先改机位与轮廓，再调光色，最后加细节。输出完整代码，不省略着色器或交互逻辑。
+```
+
+</details>
+
+<a name="starbell-12"></a>
+
+## 弯月斜街 · `starbell-12`
+
+[![弯月斜街](../images/starbell-12.webp)](https://neta.art/app/3d-skill-book?lang=zh-CN&model=starbell-12)
+
+[旋转查看](https://neta.art/app/3d-skill-book?lang=zh-CN&model=starbell-12) · 主题小岛 / 实时 3D / 暗调 / 夜景
+
+灵感来源：jiyuan · 星铃屿 12 · 主题小岛
+
+<details>
+<summary>展开后点击代码块右上角复制</summary>
+
+```text
+参照《星铃屿》的实时场景「弯月斜街」，设计一个可环视的 Three.js 钟楼场景。以下提示词根据成片整理，并非原始指令。
+
+【首帧构图】
+弯月照着倾斜的木屋和尖顶，黑白窗格与雪地形成强烈明暗反差。
+
+【色彩与光照】
+采用线稿与版画，光照以夜景为主。参考图取色：#181A21、#3C424D、#525760、#777F88、#D1D6DC。把最清晰的形状留在主体，远景简化层次。
+
+【空间与交互】
+前景、钟楼和背景分开建模，保留转动时的遮挡关系。支持拖动环视、双指或滚轮缩放；视口变化时保留主要轮廓。静态零件共用几何和材质，离屏暂停渲染。
+```
+
+</details>
+
+<a name="starbell-33"></a>
+
+## 白城负片 · `starbell-33`
+
+[![白城负片](../images/starbell-33.webp)](https://neta.art/app/3d-skill-book?lang=zh-CN&model=starbell-33)
+
+[旋转查看](https://neta.art/app/3d-skill-book?lang=zh-CN&model=starbell-33) · 场景实验 / 实时 3D / 单色 / 限色 / 日光
+
+灵感来源：jiyuan · 星铃屿 33 · 场景实验
+
+<details>
+<summary>展开后点击代码块右上角复制</summary>
+
+```text
+参照《星铃屿》的实时场景「白城负片」，设计一个可环视的 Three.js 钟楼场景。以下提示词根据成片整理，并非原始指令。
+
+【首帧构图】
+白色城墙从黑色负形中凸显，拱门与塔楼只留细线和断开的轮廓。
+
+【色彩与光照】
+采用线稿与版画，光照以日光为主。参考图取色：#020202、#5F5F5F、#ABABAB、#ECECEC、#F4F4F4。把最清晰的形状留在主体，远景简化层次。
+
+【空间与交互】
+前景、钟楼和背景分开建模，保留转动时的遮挡关系。支持拖动环视、双指或滚轮缩放；视口变化时保留主要轮廓。静态零件共用几何和材质，离屏暂停渲染。
+```
+
+</details>
+
+<a name="starbell-59"></a>
+
+## 彩灯小犬 · `starbell-59`
+
+[![彩灯小犬](../images/starbell-59.webp)](https://neta.art/app/3d-skill-book?lang=zh-CN&model=starbell-59)
+
+[旋转查看](https://neta.art/app/3d-skill-book?lang=zh-CN&model=starbell-59) · 72 岛精选 / 实时 3D / 低饱和 / 日光
+
+灵感来源：jiyuan · 星铃屿 59 · 72 岛精选 · K01
+
+<details>
+<summary>展开后点击代码块右上角复制</summary>
+
+```text
+用 Three.js 交付可直接打开、可环视的三维场景「彩灯小犬」。采用线稿与版画，以铅笔瓦檐 · 犬形灯饰为辨识点。不把参考图贴成背景，也不把模型压成平面。
+
+【首帧构图】
+纸白一直延伸到码头。褐色塔檐和粉色树梢由细碎铅笔线组成，转过一角就能看见岸边的小船。主体位于画面中间略偏上，留出底部操作区。竖屏保留完整的塔尖与岸线，横屏向两侧扩展环境，不横向拉伸模型。
+
+【造型与材质】
+用深棕细线交代木屋、塔楼、岸边小犬灯饰和船桅，暗部交叉排线；纸面留白，稀疏点染粉灰色树冠。近景、中景和远景独立建模。转动时应看得见构件的厚度、遮挡与视差，避免轮廓漂移。以#342920、#7F6450、#AE957C、#E6C3B2、#FDFBF5为主色，保持低饱和，照明以日光为准。
+
+【镜头和交互】
+单指水平拖动环视，垂直拖动调整俯角；滚轮或双指缩放，限制最近距离以免穿模。松手后平稳停住。调整画布时按主体包围盒校正取景，不裁掉主体。
+
+【性能】
+共享几何体与材质，重复物件实例化，合并静态网格。设定手机像素上限；离屏或隐藏时暂停，切换时释放不再使用的纹理和渲染目标。
 ```
 
 </details>

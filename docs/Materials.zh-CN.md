@@ -1,12 +1,12 @@
 [← 首页](../README.zh-CN.md)
 
-# 实物材质 (20)
+# 实物材质 (34)
 
-[冰雪水晶](#house-ice) · [雪景球](#lab-snowglobe) · [蜜卷灯屿](#house-cream) · [果冻软糖](#house-gummy) · [苔藓森林](#house-moss) · [青花瓷](#house-porcelain) · [双拍岛](#paper) · [大漆漆器](#lab-lacquer) · [发条湾](#house-wood) · [羊毛毡](#folio-wool) · [手工定格布景](#harold) · [白纸雕塑](#papetura) · [彩绘玻璃](#house-stained) · [竹篾编织](#lab-bamboo) · [花信屿 · 星铃邮局](#house-petal) · [美国南方定格童话](#southmidnight) · [微缩](#mini) · [虎灯守渡](#house-ginger) · [黏土](#clay) · [拼布绗缝](#house-quilt)
+[冰雪水晶](#house-ice) · [雪景球](#lab-snowglobe) · [蜜卷灯屿 · house-cream](#house-cream) · [果冻软糖](#house-gummy) · [苔藓森林](#house-moss) · [青花瓷](#house-porcelain) · [双拍岛 · paper](#paper) · [大漆漆器](#lab-lacquer) · [发条湾 · house-wood](#house-wood) · [羊毛毡](#folio-wool) · [手工定格布景](#harold) · [白纸雕塑](#papetura) · [彩绘玻璃](#house-stained) · [竹篾编织](#lab-bamboo) · [花信屿 · 星铃邮局 · house-petal](#house-petal) · [美国南方定格童话](#southmidnight) · [微缩](#mini) · [虎灯守渡 · house-ginger](#house-ginger) · [黏土](#clay) · [拼布绗缝](#house-quilt) · [金穗骑士集](#starbell-06) · [齿轮夜钟](#starbell-20) · [风纹珐琅](#starbell-30) · [花市游园](#starbell-32) · [午后模型镇](#starbell-40) · [锈管天街](#starbell-42) · [穹舱旧梦](#starbell-43) · [云海飞艇港](#starbell-44) · [空轨晨市](#starbell-45) · [双拍岛 · starbell-51](#starbell-51) · [虎灯守渡 · starbell-55](#starbell-55) · [蜜卷灯屿 · starbell-57](#starbell-57) · [发条湾 · starbell-58](#starbell-58) · [花信屿 · 星铃邮局 · starbell-64](#starbell-64)
 
 <a name="house-ice"></a>
 
-## 冰雪水晶
+## 冰雪水晶 · `house-ice`
 
 [![冰雪水晶](../images/house-ice.jpg)](https://neta.art/app/3d-skill-book?lang=zh-CN&model=house-ice)
 
@@ -42,7 +42,7 @@ Y 轴向上，海面 y=0。沿角度 t 取岛岸半径 r=5.3+0.23sin(3t+0.24)+0.
 
 <a name="lab-snowglobe"></a>
 
-## 雪景球
+## 雪景球 · `lab-snowglobe`
 
 [![雪景球](../images/lab-snowglobe.jpg)](https://neta.art/app/3d-skill-book?lang=zh-CN&model=lab-snowglobe)
 
@@ -78,7 +78,7 @@ Y 轴向上，海面 y=0。沿角度 t 取岛岸半径 r=5.3+0.23sin(3t+0.24)+0.
 
 <a name="house-cream"></a>
 
-## 蜜卷灯屿
+## 蜜卷灯屿 · `house-cream`
 
 [![蜜卷灯屿](../images/house-cream.jpg)](https://neta.art/app/3d-skill-book?lang=zh-CN&model=house-cream)
 
@@ -109,7 +109,7 @@ Y 轴向上，海面 y=0。沿角度 t 取岛岸半径 r=5.3+0.23sin(3t+0.24)+0.
 
 <a name="house-gummy"></a>
 
-## 果冻软糖
+## 果冻软糖 · `house-gummy`
 
 [![果冻软糖](../images/house-gummy.jpg)](https://neta.art/app/3d-skill-book?lang=zh-CN&model=house-gummy)
 
@@ -145,7 +145,7 @@ Y 轴向上，海面 y=0。沿角度 t 取岛岸半径 r=5.3+0.23sin(3t+0.24)+0.
 
 <a name="house-moss"></a>
 
-## 苔藓森林
+## 苔藓森林 · `house-moss`
 
 [![苔藓森林](../images/house-moss.jpg)](https://neta.art/app/3d-skill-book?lang=zh-CN&model=house-moss)
 
@@ -181,7 +181,7 @@ Y 轴向上，海面 y=0。沿角度 t 取岛岸半径 r=5.3+0.23sin(3t+0.24)+0.
 
 <a name="house-porcelain"></a>
 
-## 青花瓷
+## 青花瓷 · `house-porcelain`
 
 [![青花瓷](../images/house-porcelain.jpg)](https://neta.art/app/3d-skill-book?lang=zh-CN&model=house-porcelain)
 
@@ -217,7 +217,7 @@ Y 轴向上，海面 y=0。沿角度 t 取岛岸半径 r=5.3+0.23sin(3t+0.24)+0.
 
 <a name="paper"></a>
 
-## 双拍岛
+## 双拍岛 · `paper`
 
 [![双拍岛](../images/paper.jpg)](https://neta.art/app/3d-skill-book?lang=zh-CN&model=paper)
 
@@ -248,7 +248,7 @@ Y 轴向上，海面 y=0。沿角度 t 取岛岸半径 r=5.3+0.23sin(3t+0.24)+0.
 
 <a name="lab-lacquer"></a>
 
-## 大漆漆器
+## 大漆漆器 · `lab-lacquer`
 
 [![大漆漆器](../images/lab-lacquer.jpg)](https://neta.art/app/3d-skill-book?lang=zh-CN&model=lab-lacquer)
 
@@ -284,7 +284,7 @@ Y 轴向上，海面 y=0。沿角度 t 取岛岸半径 r=5.3+0.23sin(3t+0.24)+0.
 
 <a name="house-wood"></a>
 
-## 发条湾
+## 发条湾 · `house-wood`
 
 [![发条湾](../images/house-wood.jpg)](https://neta.art/app/3d-skill-book?lang=zh-CN&model=house-wood)
 
@@ -315,7 +315,7 @@ Y 轴向上，海面 y=0。沿角度 t 取岛岸半径 r=5.3+0.23sin(3t+0.24)+0.
 
 <a name="folio-wool"></a>
 
-## 羊毛毡
+## 羊毛毡 · `folio-wool`
 
 [![羊毛毡](../images/folio-wool.jpg)](https://neta.art/app/3d-skill-book?lang=zh-CN&model=folio-wool)
 
@@ -351,7 +351,7 @@ Y 轴向上，海面 y=0。沿角度 t 取岛岸半径 r=5.3+0.23sin(3t+0.24)+0.
 
 <a name="harold"></a>
 
-## 手工定格布景
+## 手工定格布景 · `harold`
 
 [![手工定格布景](../images/harold.jpg)](https://neta.art/app/3d-skill-book?lang=zh-CN&model=harold)
 
@@ -387,7 +387,7 @@ Y 轴向上，海面 y=0。沿角度 t 取岛岸半径 r=5.3+0.23sin(3t+0.24)+0.
 
 <a name="papetura"></a>
 
-## 白纸雕塑
+## 白纸雕塑 · `papetura`
 
 [![白纸雕塑](../images/papetura.jpg)](https://neta.art/app/3d-skill-book?lang=zh-CN&model=papetura)
 
@@ -423,7 +423,7 @@ Y 轴向上，海面 y=0。沿角度 t 取岛岸半径 r=5.3+0.23sin(3t+0.24)+0.
 
 <a name="house-stained"></a>
 
-## 彩绘玻璃
+## 彩绘玻璃 · `house-stained`
 
 [![彩绘玻璃](../images/house-stained.jpg)](https://neta.art/app/3d-skill-book?lang=zh-CN&model=house-stained)
 
@@ -459,7 +459,7 @@ Y 轴向上，海面 y=0。沿角度 t 取岛岸半径 r=5.3+0.23sin(3t+0.24)+0.
 
 <a name="lab-bamboo"></a>
 
-## 竹篾编织
+## 竹篾编织 · `lab-bamboo`
 
 [![竹篾编织](../images/lab-bamboo.jpg)](https://neta.art/app/3d-skill-book?lang=zh-CN&model=lab-bamboo)
 
@@ -495,7 +495,7 @@ Y 轴向上，海面 y=0。沿角度 t 取岛岸半径 r=5.3+0.23sin(3t+0.24)+0.
 
 <a name="house-petal"></a>
 
-## 花信屿 · 星铃邮局
+## 花信屿 · 星铃邮局 · `house-petal`
 
 [![花信屿 · 星铃邮局](../images/house-petal.jpg)](https://neta.art/app/3d-skill-book?lang=zh-CN&model=house-petal)
 
@@ -526,7 +526,7 @@ Y 轴向上，海面 y=0。沿角度 t 取岛岸半径 r=5.3+0.23sin(3t+0.24)+0.
 
 <a name="southmidnight"></a>
 
-## 美国南方定格童话
+## 美国南方定格童话 · `southmidnight`
 
 [![美国南方定格童话](../images/southmidnight.jpg)](https://neta.art/app/3d-skill-book?lang=zh-CN&model=southmidnight)
 
@@ -562,7 +562,7 @@ Y 轴向上，海面 y=0。沿角度 t 取岛岸半径 r=5.3+0.23sin(3t+0.24)+0.
 
 <a name="mini"></a>
 
-## 微缩
+## 微缩 · `mini`
 
 [![微缩](../images/mini.jpg)](https://neta.art/app/3d-skill-book?lang=zh-CN&model=mini)
 
@@ -598,7 +598,7 @@ Y 轴向上，海面 y=0。沿角度 t 取岛岸半径 r=5.3+0.23sin(3t+0.24)+0.
 
 <a name="house-ginger"></a>
 
-## 虎灯守渡
+## 虎灯守渡 · `house-ginger`
 
 [![虎灯守渡](../images/house-ginger.jpg)](https://neta.art/app/3d-skill-book?lang=zh-CN&model=house-ginger)
 
@@ -629,7 +629,7 @@ Y 轴向上，海面 y=0。沿角度 t 取岛岸半径 r=5.3+0.23sin(3t+0.24)+0.
 
 <a name="clay"></a>
 
-## 黏土
+## 黏土 · `clay`
 
 [![黏土](../images/clay.jpg)](https://neta.art/app/3d-skill-book?lang=zh-CN&model=clay)
 
@@ -665,7 +665,7 @@ Y 轴向上，海面 y=0。沿角度 t 取岛岸半径 r=5.3+0.23sin(3t+0.24)+0.
 
 <a name="house-quilt"></a>
 
-## 拼布绗缝
+## 拼布绗缝 · `house-quilt`
 
 [![拼布绗缝](../images/house-quilt.jpg)](https://neta.art/app/3d-skill-book?lang=zh-CN&model=house-quilt)
 
@@ -695,6 +695,413 @@ Y 轴向上，海面 y=0。沿角度 t 取岛岸半径 r=5.3+0.23sin(3t+0.24)+0.
 【对照验收】
 大块布片顺着塔身拼接，针脚在屋瓦边缘留下细小阴影。素麻的底色把不同花纹缝在了同一幅画里。
 在 390×844 首帧核对上述特征，再旋转 90° 检查背面、遮挡和倒影。若不符，先改机位与轮廓，再调光色，最后加细节。输出完整代码，不省略着色器或交互逻辑。
+```
+
+</details>
+
+<a name="starbell-06"></a>
+
+## 金穗骑士集 · `starbell-06`
+
+[![金穗骑士集](../images/starbell-06.webp)](https://neta.art/app/3d-skill-book?lang=zh-CN&model=starbell-06)
+
+[旋转查看](https://neta.art/app/3d-skill-book?lang=zh-CN&model=starbell-06) · 主题小岛 / 实时 3D / 自然色 / 日光
+
+灵感来源：jiyuan · 星铃屿 06 · 主题小岛
+
+<details>
+<summary>展开后点击代码块右上角复制</summary>
+
+```text
+参照《星铃屿》的实时场景「金穗骑士集」，设计一个可环视的 Three.js 钟楼场景。以下提示词根据成片整理，并非原始指令。
+
+【首帧构图】
+圆形浅滩围着金色穗丛与石塔，青蓝海面衬出赭橙色栈桥和旗帜。
+
+【色彩与光照】
+采用实物材质，光照以日光为主。参考图取色：#5F4B55、#AB6351、#4A95A4、#9E90A2、#CDAEA9。把最清晰的形状留在主体，远景简化层次。
+
+【空间与交互】
+前景、钟楼和背景分开建模，保留转动时的遮挡关系。支持拖动环视、双指或滚轮缩放；视口变化时保留主要轮廓。静态零件共用几何和材质，离屏暂停渲染。
+```
+
+</details>
+
+<a name="starbell-20"></a>
+
+## 齿轮夜钟 · `starbell-20`
+
+[![齿轮夜钟](../images/starbell-20.webp)](https://neta.art/app/3d-skill-book?lang=zh-CN&model=starbell-20)
+
+[旋转查看](https://neta.art/app/3d-skill-book?lang=zh-CN&model=starbell-20) · 建筑重构 / 实时 3D / 暗调 / 夜景
+
+灵感来源：jiyuan · 星铃屿 20 · 建筑重构 · V2
+
+<details>
+<summary>展开后点击代码块右上角复制</summary>
+
+```text
+参照《星铃屿》的实时场景「齿轮夜钟」，设计一个可环视的 Three.js 钟楼场景。以下提示词根据成片整理，并非原始指令。
+
+【首帧构图】
+巨大白色钟盘靠在机芯后方，暗黄铜齿轮、管道与小钟楼层层咬合。
+
+【色彩与光照】
+采用实物材质，光照以夜景为主。参考图取色：#242A26、#564A37、#8B6D4A、#968B70、#D6DCD7。把最清晰的形状留在主体，远景简化层次。
+
+【空间与交互】
+前景、钟楼和背景分开建模，保留转动时的遮挡关系。支持拖动环视、双指或滚轮缩放；视口变化时保留主要轮廓。静态零件共用几何和材质，离屏暂停渲染。
+```
+
+</details>
+
+<a name="starbell-30"></a>
+
+## 风纹珐琅 · `starbell-30`
+
+[![风纹珐琅](../images/starbell-30.webp)](https://neta.art/app/3d-skill-book?lang=zh-CN&model=starbell-30)
+
+[旋转查看](https://neta.art/app/3d-skill-book?lang=zh-CN&model=starbell-30) · 场景实验 / 实时 3D / 自然色 / 日光
+
+灵感来源：jiyuan · 星铃屿 30 · 场景实验
+
+<details>
+<summary>展开后点击代码块右上角复制</summary>
+
+```text
+参照《星铃屿》的实时场景「风纹珐琅」，设计一个可环视的 Three.js 钟楼场景。以下提示词根据成片整理，并非原始指令。
+
+【首帧构图】
+奶白底色上，珐琅般的粉蓝、朱红与金色翅片环绕小屋，海浪卷成细密花纹。
+
+【色彩与光照】
+采用实物材质，光照以日光为主。参考图取色：#5F6472、#6A97A1、#58BDD7、#92AEAD、#EEECD8。把最清晰的形状留在主体，远景简化层次。
+
+【空间与交互】
+前景、钟楼和背景分开建模，保留转动时的遮挡关系。支持拖动环视、双指或滚轮缩放；视口变化时保留主要轮廓。静态零件共用几何和材质，离屏暂停渲染。
+```
+
+</details>
+
+<a name="starbell-32"></a>
+
+## 花市游园 · `starbell-32`
+
+[![花市游园](../images/starbell-32.webp)](https://neta.art/app/3d-skill-book?lang=zh-CN&model=starbell-32)
+
+[旋转查看](https://neta.art/app/3d-skill-book?lang=zh-CN&model=starbell-32) · 场景实验 / 实时 3D / 自然色 / 日光
+
+灵感来源：jiyuan · 星铃屿 32 · 场景实验
+
+<details>
+<summary>展开后点击代码块右上角复制</summary>
+
+```text
+参照《星铃屿》的实时场景「花市游园」，设计一个可环视的 Three.js 钟楼场景。以下提示词根据成片整理，并非原始指令。
+
+【首帧构图】
+花市的小摊、缤纷伞面和树冠围成广场，从高处能看见蜿蜒的小路与摊位间隙。
+
+【色彩与光照】
+采用实物材质，光照以日光为主。参考图取色：#505348、#3B9BA0、#AB7282、#46A1A4、#EABB92。把最清晰的形状留在主体，远景简化层次。
+
+【空间与交互】
+前景、钟楼和背景分开建模，保留转动时的遮挡关系。支持拖动环视、双指或滚轮缩放；视口变化时保留主要轮廓。静态零件共用几何和材质，离屏暂停渲染。
+```
+
+</details>
+
+<a name="starbell-40"></a>
+
+## 午后模型镇 · `starbell-40`
+
+[![午后模型镇](../images/starbell-40.webp)](https://neta.art/app/3d-skill-book?lang=zh-CN&model=starbell-40)
+
+[旋转查看](https://neta.art/app/3d-skill-book?lang=zh-CN&model=starbell-40) · 平行世界 / 实时 3D / 自然色 / 日光
+
+灵感来源：jiyuan · 星铃屿 40 · 平行世界 · V3
+
+<details>
+<summary>展开后点击代码块右上角复制</summary>
+
+```text
+参照《星铃屿》的实时场景「午后模型镇」，设计一个可环视的 Three.js 钟楼场景。以下提示词根据成片整理，并非原始指令。
+
+【首帧构图】
+午后阳光落在青绿屋顶和浅色台阶上，微缩小镇边缘向淡蓝远景柔和虚化。
+
+【色彩与光照】
+采用实物材质，光照以日光为主。参考图取色：#76775D、#65ADAB、#BEA658、#CAC59D、#C5D7D5。把最清晰的形状留在主体，远景简化层次。
+
+【空间与交互】
+前景、钟楼和背景分开建模，保留转动时的遮挡关系。支持拖动环视、双指或滚轮缩放；视口变化时保留主要轮廓。静态零件共用几何和材质，离屏暂停渲染。
+```
+
+</details>
+
+<a name="starbell-42"></a>
+
+## 锈管天街 · `starbell-42`
+
+[![锈管天街](../images/starbell-42.webp)](https://neta.art/app/3d-skill-book?lang=zh-CN&model=starbell-42)
+
+[旋转查看](https://neta.art/app/3d-skill-book?lang=zh-CN&model=starbell-42) · 平行世界 / 实时 3D / 自然色 / 日光
+
+灵感来源：jiyuan · 星铃屿 42 · 平行世界 · V3
+
+<details>
+<summary>展开后点击代码块右上角复制</summary>
+
+```text
+参照《星铃屿》的实时场景「锈管天街」，设计一个可环视的 Three.js 钟楼场景。以下提示词根据成片整理，并非原始指令。
+
+【首帧构图】
+弯曲锈管缠住粉红屋顶的建筑，半空中的天街向外伸展，天空呈明亮青蓝色。
+
+【色彩与光照】
+采用实物材质，光照以日光为主。参考图取色：#634047、#679B9B、#66D2D4、#CAB199、#E7F4E4。把最清晰的形状留在主体，远景简化层次。
+
+【空间与交互】
+前景、钟楼和背景分开建模，保留转动时的遮挡关系。支持拖动环视、双指或滚轮缩放；视口变化时保留主要轮廓。静态零件共用几何和材质，离屏暂停渲染。
+```
+
+</details>
+
+<a name="starbell-43"></a>
+
+## 穹舱旧梦 · `starbell-43`
+
+[![穹舱旧梦](../images/starbell-43.webp)](https://neta.art/app/3d-skill-book?lang=zh-CN&model=starbell-43)
+
+[旋转查看](https://neta.art/app/3d-skill-book?lang=zh-CN&model=starbell-43) · 平行世界 / 实时 3D / 暗调 / 夜景
+
+灵感来源：jiyuan · 星铃屿 43 · 平行世界 · V3
+
+<details>
+<summary>展开后点击代码块右上角复制</summary>
+
+```text
+参照《星铃屿》的实时场景「穹舱旧梦」，设计一个可环视的 Three.js 钟楼场景。以下提示词根据成片整理，并非原始指令。
+
+【首帧构图】
+复古金属舱体与圆形观察窗层层叠放，几盏暖灯照亮暗绿的黄铜表面。
+
+【色彩与光照】
+采用实物材质，光照以夜景为主。参考图取色：#26332F、#354A44、#536051、#827D5E、#C4C29B。把最清晰的形状留在主体，远景简化层次。
+
+【空间与交互】
+前景、钟楼和背景分开建模，保留转动时的遮挡关系。支持拖动环视、双指或滚轮缩放；视口变化时保留主要轮廓。静态零件共用几何和材质，离屏暂停渲染。
+```
+
+</details>
+
+<a name="starbell-44"></a>
+
+## 云海飞艇港 · `starbell-44`
+
+[![云海飞艇港](../images/starbell-44.webp)](https://neta.art/app/3d-skill-book?lang=zh-CN&model=starbell-44)
+
+[旋转查看](https://neta.art/app/3d-skill-book?lang=zh-CN&model=starbell-44) · 平行世界 / 实时 3D / 自然色 / 日光
+
+灵感来源：jiyuan · 星铃屿 44 · 平行世界 · V3
+
+<details>
+<summary>展开后点击代码块右上角复制</summary>
+
+```text
+参照《星铃屿》的实时场景「云海飞艇港」，设计一个可环视的 Three.js 钟楼场景。以下提示词根据成片整理，并非原始指令。
+
+【首帧构图】
+粉紫云海中浮着红顶飞艇港，甲板、系索与小飞艇沿码头向天空延伸。
+
+【色彩与光照】
+采用实物材质，光照以日光为主。参考图取色：#604451、#A97880、#A9ABCD、#CAB7D2、#EAD2D4。把最清晰的形状留在主体，远景简化层次。
+
+【空间与交互】
+前景、钟楼和背景分开建模，保留转动时的遮挡关系。支持拖动环视、双指或滚轮缩放；视口变化时保留主要轮廓。静态零件共用几何和材质，离屏暂停渲染。
+```
+
+</details>
+
+<a name="starbell-45"></a>
+
+## 空轨晨市 · `starbell-45`
+
+[![空轨晨市](../images/starbell-45.webp)](https://neta.art/app/3d-skill-book?lang=zh-CN&model=starbell-45)
+
+[旋转查看](https://neta.art/app/3d-skill-book?lang=zh-CN&model=starbell-45) · 平行世界 / 实时 3D / 自然色 / 日光
+
+灵感来源：jiyuan · 星铃屿 45 · 平行世界 · V3
+
+<details>
+<summary>展开后点击代码块右上角复制</summary>
+
+```text
+参照《星铃屿》的实时场景「空轨晨市」，设计一个可环视的 Three.js 钟楼场景。以下提示词根据成片整理，并非原始指令。
+
+【首帧构图】
+浅色空轨与市集围绕钟楼盘绕，头顶飞艇穿过晨光，悬空平台下露出云层。
+
+【色彩与光照】
+采用实物材质，光照以日光为主。参考图取色：#574F46、#7589A8、#6698CF、#9FAEC9、#DCD3CE。把最清晰的形状留在主体，远景简化层次。
+
+【空间与交互】
+前景、钟楼和背景分开建模，保留转动时的遮挡关系。支持拖动环视、双指或滚轮缩放；视口变化时保留主要轮廓。静态零件共用几何和材质，离屏暂停渲染。
+```
+
+</details>
+
+<a name="starbell-51"></a>
+
+## 双拍岛 · `starbell-51`
+
+[![双拍岛](../images/starbell-51.webp)](https://neta.art/app/3d-skill-book?lang=zh-CN&model=starbell-51)
+
+[旋转查看](https://neta.art/app/3d-skill-book?lang=zh-CN&model=starbell-51) · 03 号系列 / 实时 3D / 单色 / 限色 / 日光
+
+灵感来源：jiyuan · 星铃屿 51 · 03 号系列 · A03
+
+<details>
+<summary>展开后点击代码块右上角复制</summary>
+
+```text
+用 Three.js 交付可直接打开、可环视的三维场景「双拍岛」。采用实物材质，以红黑剪影 · 海鸟灯塔为辨识点。不把参考图贴成背景，也不把模型压成平面。
+
+【首帧构图】
+象牙纸面上，一只黑白小犬与朱红灯塔背靠背。黑色环岸收紧轮廓，几只飞鸟把视线带回塔尖。主体位于画面中间略偏上，留出底部操作区。竖屏保留完整的塔尖与岸线，横屏向两侧扩展环境，不横向拉伸模型。
+
+【造型与材质】
+用扁圆与圆锥拼出小犬、塔楼和环形基座，保留两个体块之间的负形；海鸟沿岸线错相振翅，塔身明暗硬切。近景、中景和远景独立建模。转动时应看得见构件的厚度、遮挡与视差，避免轮廓漂移。以#241C1A、#A85332、#E23F22、#E6C8A1、#F5EADB为主色，保持单色 / 限色，照明以日光为准。
+
+【镜头和交互】
+单指水平拖动环视，垂直拖动调整俯角；滚轮或双指缩放，限制最近距离以免穿模。松手后平稳停住。调整画布时按主体包围盒校正取景，不裁掉主体。
+
+【性能】
+共享几何体与材质，重复物件实例化，合并静态网格。设定手机像素上限；离屏或隐藏时暂停，切换时释放不再使用的纹理和渲染目标。
+```
+
+</details>
+
+<a name="starbell-55"></a>
+
+## 虎灯守渡 · `starbell-55`
+
+[![虎灯守渡](../images/starbell-55.webp)](https://neta.art/app/3d-skill-book?lang=zh-CN&model=starbell-55)
+
+[旋转查看](https://neta.art/app/3d-skill-book?lang=zh-CN&model=starbell-55) · 03 号系列 / 实时 3D / 高饱和 / 日光
+
+灵感来源：jiyuan · 星铃屿 55 · 03 号系列 · E03
+
+<details>
+<summary>展开后点击代码块右上角复制</summary>
+
+```text
+用 Three.js 交付可直接打开、可环视的三维场景「虎灯守渡」。采用实物材质，以虎纹纸灯 · 红绸渡口为辨识点。不把参考图贴成背景，也不把模型压成平面。
+
+【首帧构图】
+一对虎灯守在红白相间的塔下。胭脂色长绸折出弯钩，末端轻得像剪纸。主体位于画面中间略偏上，留出底部操作区。竖屏保留完整的塔尖与岸线，横屏向两侧扩展环境，不横向拉伸模型。
+
+【造型与材质】
+用层叠纸片拼出虎头、眉纹、耳朵和灯罩，黑线勾边；两条绸带沿三维曲线展开，根部固定、末端随风弯折。近景、中景和远景独立建模。转动时应看得见构件的厚度、遮挡与视差，避免轮廓漂移。以#281916、#992443、#E83C73、#EFB76F、#F8E8D4为主色，保持高饱和，照明以日光为准。
+
+【镜头和交互】
+单指水平拖动环视，垂直拖动调整俯角；滚轮或双指缩放，限制最近距离以免穿模。松手后平稳停住。调整画布时按主体包围盒校正取景，不裁掉主体。
+
+【性能】
+共享几何体与材质，重复物件实例化，合并静态网格。设定手机像素上限；离屏或隐藏时暂停，切换时释放不再使用的纹理和渲染目标。
+```
+
+</details>
+
+<a name="starbell-57"></a>
+
+## 蜜卷灯屿 · `starbell-57`
+
+[![蜜卷灯屿](../images/starbell-57.webp)](https://neta.art/app/3d-skill-book?lang=zh-CN&model=starbell-57)
+
+[旋转查看](https://neta.art/app/3d-skill-book?lang=zh-CN&model=starbell-57) · 03 号系列 / 实时 3D / 明亮粉彩 / 黄昏暖光
+
+灵感来源：jiyuan · 星铃屿 57 · 03 号系列 · G03
+
+<details>
+<summary>展开后点击代码块右上角复制</summary>
+
+```text
+用 Three.js 交付可直接打开、可环视的三维场景「蜜卷灯屿」。采用实物材质，以卷纸林冠 · 蜜糖夕照为辨识点。不把参考图贴成背景，也不把模型压成平面。
+
+【首帧构图】
+橘红树冠围着一座奶白色的塔，背后的黄日像一枚圆纸片，弧形纸条一圈圈汇到水边。主体位于画面中间略偏上，留出底部操作区。竖屏保留完整的塔尖与岸线，横屏向两侧扩展环境，不横向拉伸模型。
+
+【造型与材质】
+用弯曲纸条和卷筒建立树冠、灯塔与圆山，边缘突出纸层厚度，低角度暖光刻画纤维和接触阴影。近景、中景和远景独立建模。转动时应看得见构件的厚度、遮挡与视差，避免轮廓漂移。以#21515B、#468B88、#E88045、#F8D86E、#F8EBC3为主色，保持明亮粉彩，照明以黄昏暖光为准。
+
+【镜头和交互】
+单指水平拖动环视，垂直拖动调整俯角；滚轮或双指缩放，限制最近距离以免穿模。松手后平稳停住。调整画布时按主体包围盒校正取景，不裁掉主体。
+
+【性能】
+共享几何体与材质，重复物件实例化，合并静态网格。设定手机像素上限；离屏或隐藏时暂停，切换时释放不再使用的纹理和渲染目标。
+```
+
+</details>
+
+<a name="starbell-58"></a>
+
+## 发条湾 · `starbell-58`
+
+[![发条湾](../images/starbell-58.webp)](https://neta.art/app/3d-skill-book?lang=zh-CN&model=starbell-58)
+
+[旋转查看](https://neta.art/app/3d-skill-book?lang=zh-CN&model=starbell-58) · 03 号系列 / 实时 3D / 高饱和 / 日光
+
+灵感来源：jiyuan · 星铃屿 58 · 03 号系列 · H03
+
+<details>
+<summary>展开后点击代码块右上角复制</summary>
+
+```text
+用 Three.js 交付可直接打开、可环视的三维场景「发条湾」。采用实物材质，以彩漆圆顶 · 发条机芯为辨识点。不把参考图贴成背景，也不把模型压成平面。
+
+【首帧构图】
+大大小小的窗孔嵌在鲜红塔身上。黄铜穹顶下绕着一圈深色齿轮，脚边是一艘小船。主体位于画面中间略偏上，留出底部操作区。竖屏保留完整的塔尖与岸线，横屏向两侧扩展环境，不横向拉伸模型。
+
+【造型与材质】
+用彩漆圆柱、拱窗、铆钉和齿轮搭出玩具工厂；齿环沿塔轴低速转动，蓝色背景与暖黄部件分开。近景、中景和远景独立建模。转动时应看得见构件的厚度、遮挡与视差，避免轮廓漂移。以#202037、#B3352A、#F58F1A、#E8C641、#729AC9为主色，保持高饱和，照明以日光为准。
+
+【镜头和交互】
+单指水平拖动环视，垂直拖动调整俯角；滚轮或双指缩放，限制最近距离以免穿模。松手后平稳停住。调整画布时按主体包围盒校正取景，不裁掉主体。
+
+【性能】
+共享几何体与材质，重复物件实例化，合并静态网格。设定手机像素上限；离屏或隐藏时暂停，切换时释放不再使用的纹理和渲染目标。
+```
+
+</details>
+
+<a name="starbell-64"></a>
+
+## 花信屿 · 星铃邮局 · `starbell-64`
+
+[![花信屿 · 星铃邮局](../images/starbell-64.webp)](https://neta.art/app/3d-skill-book?lang=zh-CN&model=starbell-64)
+
+[旋转查看](https://neta.art/app/3d-skill-book?lang=zh-CN&model=starbell-64) · 72 岛精选 / 实时 3D / 明亮粉彩 / 日光
+
+灵感来源：jiyuan · 星铃屿 64 · 72 岛精选 · R03
+
+<details>
+<summary>展开后点击代码块右上角复制</summary>
+
+```text
+用 Three.js 交付可直接打开、可环视的三维场景「花信屿 · 星铃邮局」。采用实物材质，以桃红树冠 · 糖果水岸为辨识点。不把参考图贴成背景，也不把模型压成平面。
+
+【首帧构图】
+粉色灯塔和圆鼓鼓的花树像一排软糖。浅蓝水面把红色屋顶和绿色树叶拉成了短短的倒影。主体位于画面中间略偏上，留出底部操作区。竖屏保留完整的塔尖与岸线，横屏向两侧扩展环境，不横向拉伸模型。
+
+【造型与材质】
+用饱满圆角体块构建明黄码头、粉红灯塔、树冠与邮筒，水面横向短线稀疏错动，材质呈哑光糖衣质感。近景、中景和远景独立建模。转动时应看得见构件的厚度、遮挡与视差，避免轮廓漂移。以#245569、#DA225C、#FF7FAB、#FBC745、#8EDBED为主色，保持明亮粉彩，照明以日光为准。
+
+【镜头和交互】
+单指水平拖动环视，垂直拖动调整俯角；滚轮或双指缩放，限制最近距离以免穿模。松手后平稳停住。调整画布时按主体包围盒校正取景，不裁掉主体。
+
+【性能】
+共享几何体与材质，重复物件实例化，合并静态网格。设定手机像素上限；离屏或隐藏时暂停，切换时释放不再使用的纹理和渲染目标。
 ```
 
 </details>
