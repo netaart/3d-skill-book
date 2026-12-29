@@ -1,7 +1,8 @@
 import { toLab, de00 } from './color.js';
 const $ = (id) => document.getElementById(id);
 const params = new URLSearchParams(location.search);
-const zh = params.get('lang')?.startsWith('zh');
+const locale = params.get('lang')?.trim() || navigator.language || navigator.languages?.[0] || 'en';
+const zh = /^zh(?:[-_]|$)/i.test(locale);
 const text = (en, cn) => (zh ? cn : en);
 document.documentElement.lang = text('en', 'zh-CN');
 if (zh) {
